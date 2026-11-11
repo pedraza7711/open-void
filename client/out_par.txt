@@ -1,0 +1,30 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== Parte 1: relieve crudo (comparar a mano contra node) ===
+0.000000 -1.000000 0.000000 -> 7112.500000
+1.000000 0.000000 0.000000 -> 7112.500000
+0.000000 0.000000 1.000000 -> 7112.500000
+0.352315 0.301985 0.885821 -> 7112.500000
+-0.618610 0.508856 -0.598655 -> 7251.649599
+0.110028 -0.930233 0.350088 -> 7177.110960
+
+=== Parte 2: el suelo de una vivienda ===
+[NetworkManager] Conectando a ws://127.0.0.1:8080
+--- Dentro de la plataforma manda la cubierta ---
+  OK   a 0.0 del centro el suelo es la cubierta   7042.000
+  OK   a 6.5 del centro el suelo es la cubierta   7042.000
+  OK   a 13.0 del centro el suelo es la cubierta   7042.000
+  OK   a 23.4 del centro el suelo es la cubierta   7042.000
+
+--- Fuera manda el terreno ---
+  OK   a 28.6 del centro el suelo es el terreno   7269.519
+  OK   a 52.0 del centro el suelo es el terreno   7276.697
+  OK   a 260.0 del centro el suelo es el terreno   7263.201
+
+--- El borde cae donde dice platformRadius ---
+  OK   el borde cae cerca de platformRadius   corte en 26.00, radio 26.0
+
+--- Una ciudad sigue mandando sobre una casa intrusa ---
+  OK   sobre el solape manda la ciudad, no la casa   7090.000
+
+TODO CORRECTO

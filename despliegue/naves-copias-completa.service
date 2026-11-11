@@ -1,0 +1,8 @@
+[Unit]
+Description=Copia completa de la partida de Open Void (con las voces)
+
+[Service]
+Type=oneshot
+ExecStart=/opt/naves/copias_partida.sh completa
+Nice=10
+IOSchedulingClass=idle

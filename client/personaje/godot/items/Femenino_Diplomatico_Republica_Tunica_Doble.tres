@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Diplomatico_Republica_Tunica_Doble"
+cuerpo = "Femenino"
+slot = "Chaqueta"
+nodo_malla = "Femenino_Diplomatico_Republica_Tunica_Doble"
+escena_suelta = "res://personaje/exportados/prendas/Femenino/Diplomatico_Republica_Tunica_Doble.glb"
+oculta_partes = PackedStringArray("Torso", "Brazos")
+capa = "superpuesta"
+oculta_slots = PackedStringArray()
+conjunto = "Diplomatico_Republica"

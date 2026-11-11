@@ -1,0 +1,4864 @@
+{
+ "voces": {
+  "Masculino": [
+   "Diego",
+   "Fede"
+  ],
+  "Femenino": [
+   "Laura",
+   "andrea"
+  ]
+ },
+ "ajustes": {
+  "velocidad": 1,
+  "pasos": 32,
+  "semilla": 1717
+ },
+ "generado": "2026-11-03T21:25:33.869Z",
+ "frases": [
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Eso fue un poco brusco, pero siga, siga.",
+   "archivo": "263e744d6dc03f6a.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Mi café acaba de cambiar de asiento.",
+   "archivo": "2c5758ed4ee1bc33.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Bueno, al menos vamos rápido.",
+   "archivo": "64d48200f49c724b.mp3",
+   "ms": 1440
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Se me ha borrado medio informe con ese bote.",
+   "archivo": "15182407c48ae30c.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Tengo una reunión, no un rodeo.",
+   "archivo": "aa9322f58ff6a65c.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Vale, vale, pero sin romper nada.",
+   "archivo": "da5b9e6a2c6259ee.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "¡Más despacio, por favor!",
+   "archivo": "202fe003300c39c5.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "¿Es normal que se mueva tanto?",
+   "archivo": "f2c2b32ce4decee2.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Creo que voy a vomitar.",
+   "archivo": "1885e0ba31b8df19.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Por favor, por favor, por favor...",
+   "archivo": "c44a30d4168ce31f.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Me prometí no volver a volar. Me lo prometí.",
+   "archivo": "317f1b8edab7af8e.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "¿Eso que sonó era importante?",
+   "archivo": "cb4a6340b56019a4.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "No miro. No miro. No miro.",
+   "archivo": "707e31e32c80814d.mp3",
+   "ms": 1272
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "¡Uy! Casi se me cae la cámara.",
+   "archivo": "48b236df58c91193.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "¿Esto está incluido en el precio?",
+   "archivo": "a354445e33cb047d.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Más suave, que no salen las fotos.",
+   "archivo": "c0db22e9b9c2485e.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Me ha salido todo movido.",
+   "archivo": "175d72c4adbb55d6.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "¡Eh, que el paisaje no se va a ningún lado!",
+   "archivo": "d5bc9dbcc2ffd5aa.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Ejem.",
+   "archivo": "a3f5d663fe66662c.mp3",
+   "ms": 288
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Eso se sintió.",
+   "archivo": "2213981c03a36dcd.mp3",
+   "ms": 744
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Vaya meneo.",
+   "archivo": "aa070c9b43d4cb2f.mp3",
+   "ms": 576
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Bueno, bueno.",
+   "archivo": "60b7b18547fb924e.mp3",
+   "ms": 672
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Ahí se me fue el estómago un poco.",
+   "archivo": "1493cd948dd2a447.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Llegar rápido, dije. No llegar en pedazos.",
+   "archivo": "6a454c36d4be8980.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "¡Oiga, que quiero llegar vivo!",
+   "archivo": "eabcbd46e58d6342.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Esto se lo descuento de la tarifa.",
+   "archivo": "5bbddc6bc8ea3b64.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "¡Bájeme! ¡Bájeme ya!",
+   "archivo": "a65d25a5c4d57dfe.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Esto es el fin. Díganle a mi madre que la quise.",
+   "archivo": "2b7cdbd92c015c6b.mp3",
+   "ms": 2328
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "¡Socorro!",
+   "archivo": "023ea2fd2c56341d.mp3",
+   "ms": 528
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Señor de los cielos, si salgo de esta prometo no volver a quejarme.",
+   "archivo": "91c2c6e08704df15.mp3",
+   "ms": 3192
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Respira. Uno, dos... ¡ay!",
+   "archivo": "b74ac7e6db44e00e.mp3",
+   "ms": 1272
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Esta reseña se va a hacer famosa, y no para bien.",
+   "archivo": "520d19deb1005f56.mp3",
+   "ms": 2376
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "¡Esto no salía en el folleto!",
+   "archivo": "d9c3882a9c627a91.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Pedí un paseo, no una centrifugadora.",
+   "archivo": "8efe2f419daeea1e.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Bueno, ya está bien, ¿no?",
+   "archivo": "96b78d6ed8499d79.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Hasta yo tengo un límite.",
+   "archivo": "1f0ede9941abed51.mp3",
+   "ms": 1272
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Oiga, ¿lo hace a propósito?",
+   "archivo": "f78ff0d667ea6fda.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "lento",
+   "texto": "¿Falta mucho?",
+   "archivo": "f4648f7fb68778ef.mp3",
+   "ms": 720
+  },
+  {
+   "voz": "Diego",
+   "momento": "lento",
+   "texto": "¿No puede ir más rápido?",
+   "archivo": "357238e760ad4646.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "lento",
+   "texto": "A este paso llego para el entierro de mi reunión.",
+   "archivo": "612626828d2e7095.mp3",
+   "ms": 2376
+  },
+  {
+   "voz": "Diego",
+   "momento": "lento",
+   "texto": "Le pago por llegar, no por pasear.",
+   "archivo": "f599c4424e58cb65.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "Diego",
+   "momento": "lento",
+   "texto": "Mi abuela con muletas iría más rápido.",
+   "archivo": "633945e9ee3d1534.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "Diego",
+   "momento": "lento",
+   "texto": "Esto lo podría haber hecho en speeder.",
+   "archivo": "f7a709d8d445123f.mp3",
+   "ms": 1872
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "¡Bravo, piloto!",
+   "archivo": "286c7c7b4578807d.mp3",
+   "ms": 816
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "¡Qué aterrizaje!",
+   "archivo": "7c3c240ef8d3b874.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "Ni lo sentí. ¡Aplausos!",
+   "archivo": "ea9b7021acad58df.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "¡Así se aterriza!",
+   "archivo": "6b658c0621b797eb.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "¡Bravo, bravo!",
+   "archivo": "efac832a02f8927a.mp3",
+   "ms": 744
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "Como una pluma. ¡Bravo!",
+   "archivo": "3a04c1ed1bae50d8.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "¡Eso es pilotar!",
+   "archivo": "69a68dccf0609b3f.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "Aplausos para el de delante.",
+   "archivo": "59141b16bf3c90a3.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Diego",
+   "momento": "aterrizaje_duro",
+   "texto": "¡Ay! Mi espalda.",
+   "archivo": "870609069f11baf9.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Diego",
+   "momento": "aterrizaje_duro",
+   "texto": "¿Eso fue aterrizar o caerse?",
+   "archivo": "fab7a2f8203e4685.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "aterrizaje_duro",
+   "texto": "Creo que dejé un diente en el asiento.",
+   "archivo": "5b7ce632f7eb63bc.mp3",
+   "ms": 1872
+  },
+  {
+   "voz": "Diego",
+   "momento": "aterrizaje_duro",
+   "texto": "¡Ay! ¿Ya hemos llegado, o nos han derribado?",
+   "archivo": "2e06f83ff272ec75.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Diego",
+   "momento": "aterrizaje_duro",
+   "texto": "Mis rodillas no le perdonan esto.",
+   "archivo": "86fb7ac360897a92.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "¿Qué fue eso? ¡¿Qué fue eso?!",
+   "archivo": "e16506bf278792c9.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "Siento el estómago en la garganta.",
+   "archivo": "9834bb5997714e49.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "Avisen antes, ¡por el amor de todo!",
+   "archivo": "a46342f06bf186ac.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "¡Eh, que así no se ve nada!",
+   "archivo": "6430e0d235032b2d.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "Todo rayas. Qué bonito. Qué inútil.",
+   "archivo": "49b80c001ec2727c.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "¡Eso, eso! ¡Más rápido!",
+   "archivo": "d3266eead4420b2f.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "Así me gusta.",
+   "archivo": "fb868d16bae38b0b.mp3",
+   "ms": 720
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "Uf, la curvatura.",
+   "archivo": "c1aa80f96f9b8fb2.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "Esto siempre me da cosquillas.",
+   "archivo": "f43b03a1ec2e3271.mp3",
+   "ms": 1440
+  },
+  {
+   "voz": "Diego",
+   "momento": "maravilla",
+   "texto": "¡Mira eso! ¡Valió cada crédito!",
+   "archivo": "8b0e62441fb0e686.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "maravilla",
+   "texto": "Qué maravilla... literalmente.",
+   "archivo": "beafd993996a1cfc.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "maravilla",
+   "texto": "¡Foto, foto, foto!",
+   "archivo": "c90e5e8f8e6f95a1.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Diego",
+   "momento": "maravilla",
+   "texto": "Esto no lo cuenta ninguna guía.",
+   "archivo": "0937e01926b3fba0.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Diego",
+   "momento": "desvio_no",
+   "texto": "Bueno. Lo anoto.",
+   "archivo": "df033e7f7da3f9d7.mp3",
+   "ms": 816
+  },
+  {
+   "voz": "Diego",
+   "momento": "desvio_no",
+   "texto": "Qué poca flexibilidad.",
+   "archivo": "b41c6b0c105d8280.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Diego",
+   "momento": "desvio_no",
+   "texto": "Ya veo cómo es esto.",
+   "archivo": "fd02d37def1e6e81.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Todo bien, pero cuanto antes salgamos, mejor.",
+   "archivo": "7e0a0e732ddc3c6a.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Hasta ahora, puntual. Siga así.",
+   "archivo": "85772e18a417cf3d.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Tengo una reunión en destino. Confío en usted.",
+   "archivo": "de519a42f7749b75.mp3",
+   "ms": 2280
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Cómodo, sí. Ahora, a correr.",
+   "archivo": "652cdbaa60e2798c.mp3",
+   "ms": 1440
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "De momento, bien. De momento.",
+   "archivo": "0f8477561d56f8cf.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Usted vuela con cuidado, ¿verdad? Dígame que sí.",
+   "archivo": "636703dd862d84c8.mp3",
+   "ms": 2424
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Me he tomado una pastilla. Estoy... tranquilo.",
+   "archivo": "ff532ab885df66f5.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Me gusta este asiento. Tiene cinturón. Dos cinturones sería mejor.",
+   "archivo": "871e51736e45bcb1.mp3",
+   "ms": 3192
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "¿Pasaremos cerca de algo bonito?",
+   "archivo": "20cca714982a2bb7.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "¡Qué nave más curiosa! ¿Le puedo hacer una foto?",
+   "archivo": "ac7600f6840f723e.mp3",
+   "ms": 2472
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Dicen que hay vistas preciosas por esta ruta.",
+   "archivo": "b49fb3f1f5354c5c.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Estoy guardando batería para lo mejor.",
+   "archivo": "09b32c7f7b61efc2.mp3",
+   "ms": 1872
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Todo en orden por aquí.",
+   "archivo": "3b5797b355e1624e.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Buen asiento. Buen viaje.",
+   "archivo": "4d1ab48385cc037c.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "No se preocupe por mí.",
+   "archivo": "95c2bce462ba23ae.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Lo que usted diga, capitán.",
+   "archivo": "ddfd6da711fd338f.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Vamos justos de tiempo, ¿lo sabe?",
+   "archivo": "2e29690c2c5fadf4.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Menos paradas y más motor, por favor.",
+   "archivo": "19970fd5a345269a.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Mi reloj y yo empezamos a ponernos nerviosos.",
+   "archivo": "78689a8dc8f5676c.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Ese último meneo... ¿era necesario?",
+   "archivo": "bd27f86b9d70b751.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Tengo las manos sudando.",
+   "archivo": "71ef789975e52155.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "¿Cuánto falta? Pregunto por nada.",
+   "archivo": "f5fef141ac81eade.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Las fotos de antes salieron movidas.",
+   "archivo": "7fb1df1f7a99a60f.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Esperaba un poco más de paisaje y un poco menos de meneo.",
+   "archivo": "e4e5fc36a1f50a9b.mp3",
+   "ms": 2736
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Bueno, bueno, se puede mejorar.",
+   "archivo": "e2557fe15c70aadd.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Ha habido días mejores.",
+   "archivo": "6ce13cfde0b6ae9b.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Aguanto, aguanto.",
+   "archivo": "c65501b53fac277a.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Algún bache, pero nada grave.",
+   "archivo": "d3498b68e4e30ab0.mp3",
+   "ms": 1440
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Pienso reclamar.",
+   "archivo": "f53c97d1874d1280.mp3",
+   "ms": 816
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Ni rápido ni cómodo. Enhorabuena.",
+   "archivo": "60b20d97d55c28d1.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "No me hable. Solo vuele.",
+   "archivo": "d024117da545d8a3.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "No puedo más. De verdad que no puedo más.",
+   "archivo": "da42400f90db9e03.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Quiero bajarme. Ahora.",
+   "archivo": "6db8ca948e948c0b.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Si sobrevivo, me hago agricultor.",
+   "archivo": "feabe2764620f188.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Esto no se parece en nada al folleto.",
+   "archivo": "9ccd4e3eaee39b97.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Voy a escribir una reseña larguísima.",
+   "archivo": "0d64a372deec336c.mp3",
+   "ms": 1872
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Devuélvame el dinero y las fotos.",
+   "archivo": "df7b22dc5c06d7ef.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Mire, ya no estoy tan tranquilo.",
+   "archivo": "d3bcba6b9fe0cc8d.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Hasta aquí he llegado.",
+   "archivo": "224b0ca6021a09e1.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Esto ha sido demasiado, incluso para mí.",
+   "archivo": "441dde2c7a78519a.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "Diego",
+   "momento": "bajada_no",
+   "texto": "Pues nada, hasta el final.",
+   "archivo": "ac10d0fa25ea8737.mp3",
+   "ms": 1272
+  },
+  {
+   "voz": "Diego",
+   "momento": "bajada_no",
+   "texto": "Vale. Ya volveré andando.",
+   "archivo": "18276949ad6f00f9.mp3",
+   "ms": 1272
+  },
+  {
+   "voz": "Diego",
+   "momento": "bajada_no",
+   "texto": "Tampoco costaba tanto.",
+   "archivo": "e16633c61cdff037.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia",
+   "texto": "Me... me encuentro fatal. Necesito un médico.",
+   "archivo": "0c1d1380683fc292.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia",
+   "texto": "¡Que alguien me ayude! ¡El pecho!",
+   "archivo": "b5bf6d6d4bab043f.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia",
+   "texto": "Creo que me voy a desmayar...",
+   "archivo": "db6a086fb8c30ad5.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia",
+   "texto": "¡Rompí aguas! ¡Que viene! ¡Que viene ya!",
+   "archivo": "2b8baddf6c0d6cb1.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia",
+   "texto": "No veo bien... todo da vueltas...",
+   "archivo": "59b7a2fb1b31a7f0.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "¿Otro rodeo? Bueno... es por una buena causa, supongo.",
+   "archivo": "c0cb8570be75005e.mp3",
+   "ms": 2592
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "Mi reunión puede esperar. Supongo.",
+   "archivo": "bb947f13da7bcd87.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "¡Ay, que se nos muere! ¡Que se nos muere!",
+   "archivo": "a4355ca9c5be6b45.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "Ahora yo también me encuentro mal.",
+   "archivo": "692362e537215b64.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "¡Rápido, piloto!",
+   "archivo": "6ca37f3accc56366.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "Ánimo, que ya casi llegamos.",
+   "archivo": "c4fdb422a58b1bd6.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "Tranquilo, que el piloto sabe lo que hace.",
+   "archivo": "9591d33e3ffab4ef.mp3",
+   "ms": 1992
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "Respire hondo. Ya falta poco.",
+   "archivo": "a8dfe0c4979f239b.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_no",
+   "texto": "¡¿Cómo que no?!",
+   "archivo": "beb0349f71527a63.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_no",
+   "texto": "No me lo puedo creer.",
+   "archivo": "ea875a0f5adcb2e4.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_no",
+   "texto": "Esto lo va a saber todo el mundo.",
+   "archivo": "521bbed3448bfc4c.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_ok",
+   "texto": "¡Llegamos a tiempo! Gracias, piloto.",
+   "archivo": "e9e8becb18dfee29.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_ok",
+   "texto": "Me ha salvado la vida.",
+   "archivo": "1ecb660c29cf4bd2.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_ok",
+   "texto": "Gracias. De verdad, gracias.",
+   "archivo": "161617112e9c7fa9.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_tarde",
+   "texto": "Eso ha estado muy justo. Demasiado.",
+   "archivo": "0f9af6b058f568f2.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_tarde",
+   "texto": "Me atienden, pero por los pelos.",
+   "archivo": "5d788b1063416e4e.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla",
+   "texto": "¡Mirad eso! ¡Por la ventanilla!",
+   "archivo": "dfc6cc84b4fd6feb.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla",
+   "texto": "¡Todos a este lado, que se ve todo!",
+   "archivo": "6013104d06bd4b3c.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla",
+   "texto": "¡Foto de grupo con el paisaje!",
+   "archivo": "f756672968da6752.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla",
+   "texto": "¡Ahí, ahí, mirad!",
+   "archivo": "da8ce3e78cbbad6d.mp3",
+   "ms": 984
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_vuelve",
+   "texto": "Vaaale, ya vuelvo.",
+   "archivo": "2b10ffec38e95cde.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_vuelve",
+   "texto": "Qué aguafiestas.",
+   "archivo": "c8b9683bf2326fbe.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_vuelve",
+   "texto": "Bueno, bueno, a mi sitio.",
+   "archivo": "07b7731f034597e8.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_corta",
+   "texto": "¡Pero si no he hecho la foto!",
+   "archivo": "4d0b4be790d04349.mp3",
+   "ms": 1440
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_corta",
+   "texto": "¡Un segundo más! ¡Uno!",
+   "archivo": "5f906612ea76f7a0.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_corta",
+   "texto": "Ni una foto. Ni una.",
+   "archivo": "0159dd8af469368e.mp3",
+   "ms": 984
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_miedo",
+   "texto": "¿Por qué se inclina la nave?",
+   "archivo": "9843f59458bffc5e.mp3",
+   "ms": 1440
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_miedo",
+   "texto": "¡Que se sienten, que volcamos!",
+   "archivo": "02afd1db0b85d2ef.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_miedo",
+   "texto": "Por favor, que vuelvan a sus sitios.",
+   "archivo": "c1d7a9f8bdf8d9c2.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_fin",
+   "texto": "Qué vistas. Valen cada crédito.",
+   "archivo": "d79cb66c780cdd05.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_fin",
+   "texto": "Ya está, ya vuelvo a mi sitio.",
+   "archivo": "04f3a2b81385a977.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_fin",
+   "texto": "Ha salido preciosa. Gracias, piloto.",
+   "archivo": "f5b9a0713c91d31d.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "¡Las estrellas se estiran! ¡Se estiran!",
+   "archivo": "839708e8597b1f32.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "Dios mío, Dios mío, Dios mío...",
+   "archivo": "1823912c88e2e20a.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "No vuelvo a salir de mi planeta. Nunca.",
+   "archivo": "97bd15cdd34612f5.mp3",
+   "ms": 1872
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "¡Mira eso! ¡El hiperespacio!",
+   "archivo": "ace02c3e0d06b042.mp3",
+   "ms": 1440
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "¡Esto sí que es un viaje!",
+   "archivo": "da2f0b51ee7b9bc5.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "¡Ni en las postales!",
+   "archivo": "f25fd1c3f3e13ece.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "¡Eso! ¡Atajo!",
+   "archivo": "2ee4ab23421f68be.mp3",
+   "ms": 744
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "Por fin, algo de prisa.",
+   "archivo": "c8cbd0f0493f01ac.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "Así sí se llega a tiempo.",
+   "archivo": "7065ae752e318f9d.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "Siempre me revuelve el estómago, esto.",
+   "archivo": "20f7113e1e8f086a.mp3",
+   "ms": 1872
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "Ya está. Ya pasó.",
+   "archivo": "0aa2b1e159bb67ed.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "Uf. Otro sistema.",
+   "archivo": "555d53f97cbe461e.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Diego",
+   "momento": "se_queda",
+   "texto": "¡Eh! ¡Que no he subido!",
+   "archivo": "b9aad59c45d8f805.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "Diego",
+   "momento": "se_queda",
+   "texto": "¿Se va sin mí? ¡Oiga!",
+   "archivo": "c6d7e2d573748904.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Diego",
+   "momento": "se_queda",
+   "texto": "¡Espere! ¡Mi billete!",
+   "archivo": "69fb22b3d9cd1028.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Diego",
+   "momento": "de_pie",
+   "texto": "¡Que estoy de pie! ¡Que estoy de pie!",
+   "archivo": "b348ed20e91d0238.mp3",
+   "ms": 1872
+  },
+  {
+   "voz": "Diego",
+   "momento": "de_pie",
+   "texto": "¡Ay! ¡Avise, hombre!",
+   "archivo": "c24d96e2d61e00ad.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Diego",
+   "momento": "de_pie",
+   "texto": "¡Casi me caigo!",
+   "archivo": "4e164dcff761ac82.mp3",
+   "ms": 816
+  },
+  {
+   "voz": "Diego",
+   "momento": "vuelve_asiento",
+   "texto": "¿Otra vez arriba? Pues vale.",
+   "archivo": "44a5294e142c7c30.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "vuelve_asiento",
+   "texto": "¿Ya nos vamos? Pero si estaba bajando.",
+   "archivo": "d653b7a6ca9985ba.mp3",
+   "ms": 1872
+  },
+  {
+   "voz": "Diego",
+   "momento": "vuelve_asiento",
+   "texto": "Esto es un secuestro.",
+   "archivo": "006030940bda8ab1.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Eso fue un poco brusco, pero siga, siga.",
+   "archivo": "52d9daa13acbdaa9.mp3",
+   "ms": 1704
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Mi café acaba de cambiar de asiento.",
+   "archivo": "964e4a0ff3e04f42.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Bueno, al menos vamos rápido.",
+   "archivo": "048d8b65a7ed4ea7.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Se me ha borrado medio informe con ese bote.",
+   "archivo": "073c0a32f6da03fa.mp3",
+   "ms": 1872
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Tengo una reunión, no un rodeo.",
+   "archivo": "23b6e37199deb0e1.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Vale, vale, pero sin romper nada.",
+   "archivo": "1c52c42c100999a4.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "¡Más despacio, por favor!",
+   "archivo": "a3fa2056eeada996.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "¿Es normal que se mueva tanto?",
+   "archivo": "860b565ae7b10a83.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Creo que voy a vomitar.",
+   "archivo": "c4ba519f51ba9e3a.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Por favor, por favor, por favor...",
+   "archivo": "9ef88d3ef16ea518.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Me prometí no volver a volar. Me lo prometí.",
+   "archivo": "f0228a5cdb19808e.mp3",
+   "ms": 1944
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "¿Eso que sonó era importante?",
+   "archivo": "fd7f0832e93b8d6b.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "No miro. No miro. No miro.",
+   "archivo": "df259cd7a7c310a5.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "¡Uy! Casi se me cae la cámara.",
+   "archivo": "d6922e1116f06eba.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "¿Esto está incluido en el precio?",
+   "archivo": "99c2ff76fb2b53eb.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Más suave, que no salen las fotos.",
+   "archivo": "74e71e2332dae82c.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Me ha salido todo movido.",
+   "archivo": "01d5a8bb0fcbf988.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "¡Eh, que el paisaje no se va a ningún lado!",
+   "archivo": "70b4236228b972ca.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Ejem.",
+   "archivo": "0d57f991cd00e224.mp3",
+   "ms": 264
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Eso se sintió.",
+   "archivo": "82cbbe02835bb26c.mp3",
+   "ms": 672
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Vaya meneo.",
+   "archivo": "67489a1893381039.mp3",
+   "ms": 528
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Bueno, bueno.",
+   "archivo": "8db24a407d7fc475.mp3",
+   "ms": 600
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Ahí se me fue el estómago un poco.",
+   "archivo": "a5c15d7678efce60.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Llegar rápido, dije. No llegar en pedazos.",
+   "archivo": "680aa98959c8a9f9.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "¡Oiga, que quiero llegar vivo!",
+   "archivo": "a37358f25c813ed7.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Esto se lo descuento de la tarifa.",
+   "archivo": "2cfdef014635bc0c.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "¡Bájeme! ¡Bájeme ya!",
+   "archivo": "deb66d61b450d474.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Esto es el fin. Díganle a mi madre que la quise.",
+   "archivo": "e2d31536050836d9.mp3",
+   "ms": 2064
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "¡Socorro!",
+   "archivo": "a82a116d5907da1a.mp3",
+   "ms": 480
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Señor de los cielos, si salgo de esta prometo no volver a quejarme.",
+   "archivo": "529391f4699bf368.mp3",
+   "ms": 2856
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Respira. Uno, dos... ¡ay!",
+   "archivo": "75c30917b6a572ff.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Esta reseña se va a hacer famosa, y no para bien.",
+   "archivo": "3834e77a880473ff.mp3",
+   "ms": 2112
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "¡Esto no salía en el folleto!",
+   "archivo": "0161b8275de24f5f.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Pedí un paseo, no una centrifugadora.",
+   "archivo": "7433e2440bf18d59.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Bueno, ya está bien, ¿no?",
+   "archivo": "b586700f04fd744a.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Hasta yo tengo un límite.",
+   "archivo": "3c1abad95bb7e8e4.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Oiga, ¿lo hace a propósito?",
+   "archivo": "84edb00fb44bbfd7.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "lento",
+   "texto": "¿Falta mucho?",
+   "archivo": "00eb50e4570253ae.mp3",
+   "ms": 648
+  },
+  {
+   "voz": "Fede",
+   "momento": "lento",
+   "texto": "¿No puede ir más rápido?",
+   "archivo": "7c2d68e4cb112b54.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "lento",
+   "texto": "A este paso llego para el entierro de mi reunión.",
+   "archivo": "1fe0d04ae3194c5f.mp3",
+   "ms": 2112
+  },
+  {
+   "voz": "Fede",
+   "momento": "lento",
+   "texto": "Le pago por llegar, no por pasear.",
+   "archivo": "218daeb4efa843b7.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Fede",
+   "momento": "lento",
+   "texto": "Mi abuela con muletas iría más rápido.",
+   "archivo": "df2b9b7e31a1b9d0.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Fede",
+   "momento": "lento",
+   "texto": "Esto lo podría haber hecho en speeder.",
+   "archivo": "f2f99de9165fc4d2.mp3",
+   "ms": 1656
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "¡Bravo, piloto!",
+   "archivo": "38009acd2833b9c8.mp3",
+   "ms": 720
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "¡Qué aterrizaje!",
+   "archivo": "4ba0456f0b7e65a2.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "Ni lo sentí. ¡Aplausos!",
+   "archivo": "1678f5c912649402.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "¡Así se aterriza!",
+   "archivo": "678b2c776bdf35f5.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "¡Bravo, bravo!",
+   "archivo": "e98fad56d71d6eb7.mp3",
+   "ms": 672
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "Como una pluma. ¡Bravo!",
+   "archivo": "9bd80414ab8d9098.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "¡Eso es pilotar!",
+   "archivo": "bdf60d87f8d88881.mp3",
+   "ms": 768
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "Aplausos para el de delante.",
+   "archivo": "c55e601372d1c7dc.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "Fede",
+   "momento": "aterrizaje_duro",
+   "texto": "¡Ay! Mi espalda.",
+   "archivo": "e89a46e6b2349cf2.mp3",
+   "ms": 768
+  },
+  {
+   "voz": "Fede",
+   "momento": "aterrizaje_duro",
+   "texto": "¿Eso fue aterrizar o caerse?",
+   "archivo": "14b2c6690815b88d.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "aterrizaje_duro",
+   "texto": "Creo que dejé un diente en el asiento.",
+   "archivo": "c071512dd4b3c9bd.mp3",
+   "ms": 1656
+  },
+  {
+   "voz": "Fede",
+   "momento": "aterrizaje_duro",
+   "texto": "¡Ay! ¿Ya hemos llegado, o nos han derribado?",
+   "archivo": "0ac6b9dc0fe8d058.mp3",
+   "ms": 1944
+  },
+  {
+   "voz": "Fede",
+   "momento": "aterrizaje_duro",
+   "texto": "Mis rodillas no le perdonan esto.",
+   "archivo": "f768cfe149dd819d.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "¿Qué fue eso? ¡¿Qué fue eso?!",
+   "archivo": "771dd0a35fb2d5a4.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "Siento el estómago en la garganta.",
+   "archivo": "d8bd2d9d40c563a7.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "Avisen antes, ¡por el amor de todo!",
+   "archivo": "8d209cc22816fcec.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "¡Eh, que así no se ve nada!",
+   "archivo": "03a0edc1c7ea38b2.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "Todo rayas. Qué bonito. Qué inútil.",
+   "archivo": "0e4f9ab8bde589c3.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "¡Eso, eso! ¡Más rápido!",
+   "archivo": "d3ab20b88247bd15.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "Así me gusta.",
+   "archivo": "f47e4d118b08eb2e.mp3",
+   "ms": 648
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "Uf, la curvatura.",
+   "archivo": "88d6a32d2a7e8ca8.mp3",
+   "ms": 768
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "Esto siempre me da cosquillas.",
+   "archivo": "4d8c4c019d1756dd.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "Fede",
+   "momento": "maravilla",
+   "texto": "¡Mira eso! ¡Valió cada crédito!",
+   "archivo": "2a7ec7be900ee3ad.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "maravilla",
+   "texto": "Qué maravilla... literalmente.",
+   "archivo": "fe8c6581b868d696.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "maravilla",
+   "texto": "¡Foto, foto, foto!",
+   "archivo": "c088b310684f0530.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Fede",
+   "momento": "maravilla",
+   "texto": "Esto no lo cuenta ninguna guía.",
+   "archivo": "2e232df575c201b3.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Fede",
+   "momento": "desvio_no",
+   "texto": "Bueno. Lo anoto.",
+   "archivo": "8913c840da0e028b.mp3",
+   "ms": 720
+  },
+  {
+   "voz": "Fede",
+   "momento": "desvio_no",
+   "texto": "Qué poca flexibilidad.",
+   "archivo": "c3b025c0c7406cc0.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Fede",
+   "momento": "desvio_no",
+   "texto": "Ya veo cómo es esto.",
+   "archivo": "6edad3062f356ec8.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Todo bien, pero cuanto antes salgamos, mejor.",
+   "archivo": "12293b9175308bb6.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Hasta ahora, puntual. Siga así.",
+   "archivo": "90366309aeff573c.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Tengo una reunión en destino. Confío en usted.",
+   "archivo": "203e245cd68240f5.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Cómodo, sí. Ahora, a correr.",
+   "archivo": "6d26d0f265540a84.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "De momento, bien. De momento.",
+   "archivo": "d0f62d4283689ec4.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Usted vuela con cuidado, ¿verdad? Dígame que sí.",
+   "archivo": "a046be7b07578c83.mp3",
+   "ms": 2160
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Me he tomado una pastilla. Estoy... tranquilo.",
+   "archivo": "c0131c88e22584ba.mp3",
+   "ms": 1944
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Me gusta este asiento. Tiene cinturón. Dos cinturones sería mejor.",
+   "archivo": "c8b540d8e08cff4d.mp3",
+   "ms": 2856
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "¿Pasaremos cerca de algo bonito?",
+   "archivo": "f43a9e79886200df.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "¡Qué nave más curiosa! ¿Le puedo hacer una foto?",
+   "archivo": "756eca122ce190be.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Dicen que hay vistas preciosas por esta ruta.",
+   "archivo": "3bd755fa76548b59.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Estoy guardando batería para lo mejor.",
+   "archivo": "1b17f23021cbd8c1.mp3",
+   "ms": 1656
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Todo en orden por aquí.",
+   "archivo": "2b68c573191ebfb6.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Buen asiento. Buen viaje.",
+   "archivo": "b4a5707511faea3b.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "No se preocupe por mí.",
+   "archivo": "f7c0e1fbfe4b6c19.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Lo que usted diga, capitán.",
+   "archivo": "80ac7e8114deb414.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Vamos justos de tiempo, ¿lo sabe?",
+   "archivo": "e29d2a068788568d.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Menos paradas y más motor, por favor.",
+   "archivo": "d2a693729ec49ed4.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Mi reloj y yo empezamos a ponernos nerviosos.",
+   "archivo": "308f3cc2ee8d22ae.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Ese último meneo... ¿era necesario?",
+   "archivo": "a29fbfded48abeab.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Tengo las manos sudando.",
+   "archivo": "bfe265ff810fc478.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "¿Cuánto falta? Pregunto por nada.",
+   "archivo": "848ab31d315bd07f.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Las fotos de antes salieron movidas.",
+   "archivo": "f210e28496df3b39.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Esperaba un poco más de paisaje y un poco menos de meneo.",
+   "archivo": "6803d4f967cb8f60.mp3",
+   "ms": 2424
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Bueno, bueno, se puede mejorar.",
+   "archivo": "e39f4a912364dfbb.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Ha habido días mejores.",
+   "archivo": "59516f6b2c8bfc14.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Aguanto, aguanto.",
+   "archivo": "79258f9319a1983c.mp3",
+   "ms": 768
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Algún bache, pero nada grave.",
+   "archivo": "8ff4ced374ee7899.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Pienso reclamar.",
+   "archivo": "e2f04a67215c5ec0.mp3",
+   "ms": 720
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Ni rápido ni cómodo. Enhorabuena.",
+   "archivo": "93c38095793ad099.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "No me hable. Solo vuele.",
+   "archivo": "9fec2ffa19399827.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "No puedo más. De verdad que no puedo más.",
+   "archivo": "092a2da3d9cf39b3.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Quiero bajarme. Ahora.",
+   "archivo": "b25bcf35a8851e07.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Si sobrevivo, me hago agricultor.",
+   "archivo": "0b8e568e2ac81cce.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Esto no se parece en nada al folleto.",
+   "archivo": "2c4be8775bff690a.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Voy a escribir una reseña larguísima.",
+   "archivo": "f4934837c7a96817.mp3",
+   "ms": 1656
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Devuélvame el dinero y las fotos.",
+   "archivo": "d0c1a1eb3d62bbe2.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Mire, ya no estoy tan tranquilo.",
+   "archivo": "50a3cfacd8472cb6.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Hasta aquí he llegado.",
+   "archivo": "f0a3fcb403fc7f3e.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Esto ha sido demasiado, incluso para mí.",
+   "archivo": "ca629094eb6328eb.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Fede",
+   "momento": "bajada_no",
+   "texto": "Pues nada, hasta el final.",
+   "archivo": "663c6c11f223d85a.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Fede",
+   "momento": "bajada_no",
+   "texto": "Vale. Ya volveré andando.",
+   "archivo": "c24d45078731c08e.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Fede",
+   "momento": "bajada_no",
+   "texto": "Tampoco costaba tanto.",
+   "archivo": "8dac27d7d05077bd.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia",
+   "texto": "Me... me encuentro fatal. Necesito un médico.",
+   "archivo": "2446996e9d62d171.mp3",
+   "ms": 1944
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia",
+   "texto": "¡Que alguien me ayude! ¡El pecho!",
+   "archivo": "f8f4a09dad0421a0.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia",
+   "texto": "Creo que me voy a desmayar...",
+   "archivo": "b8bf824dde92a851.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia",
+   "texto": "¡Rompí aguas! ¡Que viene! ¡Que viene ya!",
+   "archivo": "bc74f74d6a6c2819.mp3",
+   "ms": 1872
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia",
+   "texto": "No veo bien... todo da vueltas...",
+   "archivo": "d5cd134f1c48f67a.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "¿Otro rodeo? Bueno... es por una buena causa, supongo.",
+   "archivo": "1ddb10fef8395f5c.mp3",
+   "ms": 2304
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "Mi reunión puede esperar. Supongo.",
+   "archivo": "c4cd1f9c3d951f70.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "¡Ay, que se nos muere! ¡Que se nos muere!",
+   "archivo": "c198bccbec1e227f.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "Ahora yo también me encuentro mal.",
+   "archivo": "49258ffc3b6215ca.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "¡Rápido, piloto!",
+   "archivo": "10f14ec957528601.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "Ánimo, que ya casi llegamos.",
+   "archivo": "95001c65e9cb3db6.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "Tranquilo, que el piloto sabe lo que hace.",
+   "archivo": "6a54388107ebe846.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "Respire hondo. Ya falta poco.",
+   "archivo": "f881da3cb3142fab.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_no",
+   "texto": "¡¿Cómo que no?!",
+   "archivo": "5f39b79d79bfe44c.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_no",
+   "texto": "No me lo puedo creer.",
+   "archivo": "95a02f2b50be4d78.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_no",
+   "texto": "Esto lo va a saber todo el mundo.",
+   "archivo": "eb4488a8c1051884.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_ok",
+   "texto": "¡Llegamos a tiempo! Gracias, piloto.",
+   "archivo": "18124b3b0b105ee5.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_ok",
+   "texto": "Me ha salvado la vida.",
+   "archivo": "800dee00815662d1.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_ok",
+   "texto": "Gracias. De verdad, gracias.",
+   "archivo": "2146d5c10ed1a512.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_tarde",
+   "texto": "Eso ha estado muy justo. Demasiado.",
+   "archivo": "b29743fa16e8f496.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_tarde",
+   "texto": "Me atienden, pero por los pelos.",
+   "archivo": "a92d54ad97bdb4d9.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla",
+   "texto": "¡Mirad eso! ¡Por la ventanilla!",
+   "archivo": "ffea047b4c6538f5.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla",
+   "texto": "¡Todos a este lado, que se ve todo!",
+   "archivo": "337cffb7bb8c112a.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla",
+   "texto": "¡Foto de grupo con el paisaje!",
+   "archivo": "cfe843ac2fdbd251.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla",
+   "texto": "¡Ahí, ahí, mirad!",
+   "archivo": "5839282d61cd6a63.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_vuelve",
+   "texto": "Vaaale, ya vuelvo.",
+   "archivo": "c56e1c4c6712d664.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_vuelve",
+   "texto": "Qué aguafiestas.",
+   "archivo": "1efe3c7fc62a18d3.mp3",
+   "ms": 768
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_vuelve",
+   "texto": "Bueno, bueno, a mi sitio.",
+   "archivo": "db939909c1382acb.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_corta",
+   "texto": "¡Pero si no he hecho la foto!",
+   "archivo": "88562a1b321b83b6.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_corta",
+   "texto": "¡Un segundo más! ¡Uno!",
+   "archivo": "b50a7e3505457b3f.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_corta",
+   "texto": "Ni una foto. Ni una.",
+   "archivo": "79db044ff5435706.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_miedo",
+   "texto": "¿Por qué se inclina la nave?",
+   "archivo": "cba39587b935a56c.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_miedo",
+   "texto": "¡Que se sienten, que volcamos!",
+   "archivo": "de5c286145b1c886.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_miedo",
+   "texto": "Por favor, que vuelvan a sus sitios.",
+   "archivo": "1c4a9e9c388b8c44.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_fin",
+   "texto": "Qué vistas. Valen cada crédito.",
+   "archivo": "961a9331dcfc7e97.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_fin",
+   "texto": "Ya está, ya vuelvo a mi sitio.",
+   "archivo": "022dfd9aa7a52277.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_fin",
+   "texto": "Ha salido preciosa. Gracias, piloto.",
+   "archivo": "a5d57f4c62bbf54a.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "¡Las estrellas se estiran! ¡Se estiran!",
+   "archivo": "914bb841d57959e8.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "Dios mío, Dios mío, Dios mío...",
+   "archivo": "8434f246d0ebe335.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "No vuelvo a salir de mi planeta. Nunca.",
+   "archivo": "1a086c7fe21189c8.mp3",
+   "ms": 1656
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "¡Mira eso! ¡El hiperespacio!",
+   "archivo": "7825890b2c0429e6.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "¡Esto sí que es un viaje!",
+   "archivo": "e8173ba05054141d.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "¡Ni en las postales!",
+   "archivo": "f2237740a099dba5.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "¡Eso! ¡Atajo!",
+   "archivo": "086d4428b4bcaa9e.mp3",
+   "ms": 672
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "Por fin, algo de prisa.",
+   "archivo": "e60cae1e54d6e237.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "Así sí se llega a tiempo.",
+   "archivo": "8a513001fb8e55f5.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "Siempre me revuelve el estómago, esto.",
+   "archivo": "66e709920bb37c58.mp3",
+   "ms": 1656
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "Ya está. Ya pasó.",
+   "archivo": "c555a4d1bfa27c43.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "Uf. Otro sistema.",
+   "archivo": "3df267bce4f93374.mp3",
+   "ms": 768
+  },
+  {
+   "voz": "Fede",
+   "momento": "se_queda",
+   "texto": "¡Eh! ¡Que no he subido!",
+   "archivo": "78c0ae54243a9b60.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Fede",
+   "momento": "se_queda",
+   "texto": "¿Se va sin mí? ¡Oiga!",
+   "archivo": "b9a0a2986deadae5.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Fede",
+   "momento": "se_queda",
+   "texto": "¡Espere! ¡Mi billete!",
+   "archivo": "bfc458a435832005.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Fede",
+   "momento": "de_pie",
+   "texto": "¡Que estoy de pie! ¡Que estoy de pie!",
+   "archivo": "10473286c91d71c0.mp3",
+   "ms": 1656
+  },
+  {
+   "voz": "Fede",
+   "momento": "de_pie",
+   "texto": "¡Ay! ¡Avise, hombre!",
+   "archivo": "4305ad85d0fd348a.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "Fede",
+   "momento": "de_pie",
+   "texto": "¡Casi me caigo!",
+   "archivo": "1bf45e188220ba35.mp3",
+   "ms": 720
+  },
+  {
+   "voz": "Fede",
+   "momento": "vuelve_asiento",
+   "texto": "¿Otra vez arriba? Pues vale.",
+   "archivo": "20d388f9d46d1ec9.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "vuelve_asiento",
+   "texto": "¿Ya nos vamos? Pero si estaba bajando.",
+   "archivo": "9aa5ca2f776f5106.mp3",
+   "ms": 1656
+  },
+  {
+   "voz": "Fede",
+   "momento": "vuelve_asiento",
+   "texto": "Esto es un secuestro.",
+   "archivo": "1e46e7aff19fbfec.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Eso fue un poco brusco, pero siga, siga.",
+   "archivo": "88219b308c4b88c5.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Mi café acaba de cambiar de asiento.",
+   "archivo": "648c1145c1b45e78.mp3",
+   "ms": 1992
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Bueno, al menos vamos rápido.",
+   "archivo": "dc6334b762c1210c.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Se me ha borrado medio informe con ese bote.",
+   "archivo": "278e9fee306491e7.mp3",
+   "ms": 2352
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Tengo una reunión, no un rodeo.",
+   "archivo": "c62e19d8b528ab94.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Vale, vale, pero sin romper nada.",
+   "archivo": "ef78d29729903dea.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "¡Más despacio, por favor!",
+   "archivo": "fd910a14a5ad551b.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "¿Es normal que se mueva tanto?",
+   "archivo": "68839d4b3e6ae29e.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Creo que voy a vomitar.",
+   "archivo": "b32b5c8acf8b3fa1.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Por favor, por favor, por favor...",
+   "archivo": "b8eb1cebb882e59a.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Me prometí no volver a volar. Me lo prometí.",
+   "archivo": "965877a880aa08a9.mp3",
+   "ms": 2448
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "¿Eso que sonó era importante?",
+   "archivo": "7f78c0a295003b02.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "No miro. No miro. No miro.",
+   "archivo": "ff7f3b61ab0a20b8.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "¡Uy! Casi se me cae la cámara.",
+   "archivo": "9786851a353b4458.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "¿Esto está incluido en el precio?",
+   "archivo": "03e8b6d29b6d2005.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Más suave, que no salen las fotos.",
+   "archivo": "8c807d55de608e10.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Me ha salido todo movido.",
+   "archivo": "18b797402bf3f9d1.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "¡Eh, que el paisaje no se va a ningún lado!",
+   "archivo": "40fd4aad5a984eb6.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Ejem.",
+   "archivo": "4620544cf9ff2b15.mp3",
+   "ms": 336
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Eso se sintió.",
+   "archivo": "b017c75e6174e151.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Vaya meneo.",
+   "archivo": "4ab87606e4988c45.mp3",
+   "ms": 648
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Bueno, bueno.",
+   "archivo": "311144ad378236b7.mp3",
+   "ms": 744
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Ahí se me fue el estómago un poco.",
+   "archivo": "237e49cf7f81c29c.mp3",
+   "ms": 1920
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Llegar rápido, dije. No llegar en pedazos.",
+   "archivo": "63f065579ea2861a.mp3",
+   "ms": 2280
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "¡Oiga, que quiero llegar vivo!",
+   "archivo": "ff32416259223543.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Esto se lo descuento de la tarifa.",
+   "archivo": "fe9e0ba8be27ac17.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "¡Bájeme! ¡Bájeme ya!",
+   "archivo": "733b943c3da6a4f7.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Esto es el fin. Díganle a mi madre que la quise.",
+   "archivo": "c41a9806115431e6.mp3",
+   "ms": 2616
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "¡Socorro!",
+   "archivo": "6714a84c8ec66031.mp3",
+   "ms": 576
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Señor de los cielos, si salgo de esta prometo no volver a quejarme.",
+   "archivo": "1573fe01bb3af450.mp3",
+   "ms": 3600
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Respira. Uno, dos... ¡ay!",
+   "archivo": "9229219c74ee92b5.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Esta reseña se va a hacer famosa, y no para bien.",
+   "archivo": "131350146dc1c8fa.mp3",
+   "ms": 2664
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "¡Esto no salía en el folleto!",
+   "archivo": "f711582c7399532a.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Pedí un paseo, no una centrifugadora.",
+   "archivo": "a1b576f4663c2553.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Bueno, ya está bien, ¿no?",
+   "archivo": "2a9c6f7290fa52ae.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Hasta yo tengo un límite.",
+   "archivo": "a163c256ea440e05.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Oiga, ¿lo hace a propósito?",
+   "archivo": "4fd483685f176a11.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "lento",
+   "texto": "¿Falta mucho?",
+   "archivo": "d4d579590d3d8be0.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "Laura",
+   "momento": "lento",
+   "texto": "¿No puede ir más rápido?",
+   "archivo": "774e786ed503a4af.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "lento",
+   "texto": "A este paso llego para el entierro de mi reunión.",
+   "archivo": "6aace01572062f20.mp3",
+   "ms": 2664
+  },
+  {
+   "voz": "Laura",
+   "momento": "lento",
+   "texto": "Le pago por llegar, no por pasear.",
+   "archivo": "fd046ac70bbac95a.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Laura",
+   "momento": "lento",
+   "texto": "Mi abuela con muletas iría más rápido.",
+   "archivo": "b7e79d2df77a5099.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Laura",
+   "momento": "lento",
+   "texto": "Esto lo podría haber hecho en speeder.",
+   "archivo": "e0e44814d9723e45.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "¡Bravo, piloto!",
+   "archivo": "0a5a5e8f526f922b.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "¡Qué aterrizaje!",
+   "archivo": "21e6524119f19845.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "Ni lo sentí. ¡Aplausos!",
+   "archivo": "b7b77e75a0b1a834.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "¡Así se aterriza!",
+   "archivo": "7cbcd7b2129e4e70.mp3",
+   "ms": 1056
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "¡Bravo, bravo!",
+   "archivo": "0c0307597061401d.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "Como una pluma. ¡Bravo!",
+   "archivo": "bbbb9ab1ed01e5c5.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "¡Eso es pilotar!",
+   "archivo": "6afd9c256dce015f.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "Aplausos para el de delante.",
+   "archivo": "1821d48b377c67ea.mp3",
+   "ms": 1512
+  },
+  {
+   "voz": "Laura",
+   "momento": "aterrizaje_duro",
+   "texto": "¡Ay! Mi espalda.",
+   "archivo": "7ec463c2d6c32e02.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Laura",
+   "momento": "aterrizaje_duro",
+   "texto": "¿Eso fue aterrizar o caerse?",
+   "archivo": "bbb4b5d77c240b3f.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "aterrizaje_duro",
+   "texto": "Creo que dejé un diente en el asiento.",
+   "archivo": "abc8afa2ff68fc48.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "Laura",
+   "momento": "aterrizaje_duro",
+   "texto": "¡Ay! ¿Ya hemos llegado, o nos han derribado?",
+   "archivo": "5bd833ed770ca297.mp3",
+   "ms": 2448
+  },
+  {
+   "voz": "Laura",
+   "momento": "aterrizaje_duro",
+   "texto": "Mis rodillas no le perdonan esto.",
+   "archivo": "bc5e400ee470f00a.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "¿Qué fue eso? ¡¿Qué fue eso?!",
+   "archivo": "c6558e10de06100c.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "Siento el estómago en la garganta.",
+   "archivo": "258f4c5784df5039.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "Avisen antes, ¡por el amor de todo!",
+   "archivo": "36638c690f007e63.mp3",
+   "ms": 1920
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "¡Eh, que así no se ve nada!",
+   "archivo": "df2010e6513b6406.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "Todo rayas. Qué bonito. Qué inútil.",
+   "archivo": "9cae34fa9378e2b0.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "¡Eso, eso! ¡Más rápido!",
+   "archivo": "e9604dfb27633e12.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "Así me gusta.",
+   "archivo": "0f706e5d2aee964a.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "Uf, la curvatura.",
+   "archivo": "ce540aec66329dc3.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "Esto siempre me da cosquillas.",
+   "archivo": "4e4a46394f491283.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Laura",
+   "momento": "maravilla",
+   "texto": "¡Mira eso! ¡Valió cada crédito!",
+   "archivo": "856c99a50eefb7c4.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "maravilla",
+   "texto": "Qué maravilla... literalmente.",
+   "archivo": "a7872a6300f0cd4b.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "maravilla",
+   "texto": "¡Foto, foto, foto!",
+   "archivo": "5cdc0eaa512548e4.mp3",
+   "ms": 1056
+  },
+  {
+   "voz": "Laura",
+   "momento": "maravilla",
+   "texto": "Esto no lo cuenta ninguna guía.",
+   "archivo": "0cd396ff270c3045.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Laura",
+   "momento": "desvio_no",
+   "texto": "Bueno. Lo anoto.",
+   "archivo": "65498aa156f013eb.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Laura",
+   "momento": "desvio_no",
+   "texto": "Qué poca flexibilidad.",
+   "archivo": "726f7b26f5489a1a.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Laura",
+   "momento": "desvio_no",
+   "texto": "Ya veo cómo es esto.",
+   "archivo": "7214e53f50f8305f.mp3",
+   "ms": 1152
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Todo bien, pero cuanto antes salgamos, mejor.",
+   "archivo": "560dba8ad74d6f46.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Hasta ahora, puntual. Siga así.",
+   "archivo": "57ee961999880fcf.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Tengo una reunión en destino. Confío en usted.",
+   "archivo": "ed39793ae8d2e3f1.mp3",
+   "ms": 2568
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Cómodo, sí. Ahora, a correr.",
+   "archivo": "e9e76ce0a4c0ea21.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "De momento, bien. De momento.",
+   "archivo": "bb0db07708e3d5fb.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Usted vuela con cuidado, ¿verdad? Dígame que sí.",
+   "archivo": "d8d929b54e043a45.mp3",
+   "ms": 2712
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Me he tomado una pastilla. Estoy... tranquilo.",
+   "archivo": "b446e85d1c327c87.mp3",
+   "ms": 2448
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Me gusta este asiento. Tiene cinturón. Dos cinturones sería mejor.",
+   "archivo": "4e0e689232504d12.mp3",
+   "ms": 3600
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "¿Pasaremos cerca de algo bonito?",
+   "archivo": "ac6438ed79bf8c8b.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "¡Qué nave más curiosa! ¿Le puedo hacer una foto?",
+   "archivo": "a671f51422ee8cab.mp3",
+   "ms": 2760
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Dicen que hay vistas preciosas por esta ruta.",
+   "archivo": "9b12937f65d79528.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Estoy guardando batería para lo mejor.",
+   "archivo": "adf3b209902a0be2.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Todo en orden por aquí.",
+   "archivo": "6eb2f02d61eccf48.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Buen asiento. Buen viaje.",
+   "archivo": "c4f30b38e74bf895.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "No se preocupe por mí.",
+   "archivo": "f42493ad42cd9db5.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Lo que usted diga, capitán.",
+   "archivo": "3995693daf79099f.mp3",
+   "ms": 1512
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Vamos justos de tiempo, ¿lo sabe?",
+   "archivo": "8adec16223eee30b.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Menos paradas y más motor, por favor.",
+   "archivo": "5075b13aac1d1e10.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Mi reloj y yo empezamos a ponernos nerviosos.",
+   "archivo": "36f147093d955f56.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Ese último meneo... ¿era necesario?",
+   "archivo": "2f43dad43ef574dc.mp3",
+   "ms": 1992
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Tengo las manos sudando.",
+   "archivo": "f2e824c8a2f17ca1.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "¿Cuánto falta? Pregunto por nada.",
+   "archivo": "43895a3b881f5b20.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Las fotos de antes salieron movidas.",
+   "archivo": "7f0c59848b9facb0.mp3",
+   "ms": 1920
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Esperaba un poco más de paisaje y un poco menos de meneo.",
+   "archivo": "57db9e616ec7cf19.mp3",
+   "ms": 3072
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Bueno, bueno, se puede mejorar.",
+   "archivo": "2e018865c41c3226.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Ha habido días mejores.",
+   "archivo": "0a3bbeb04c5e7ec0.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Aguanto, aguanto.",
+   "archivo": "d441702568a3b597.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Algún bache, pero nada grave.",
+   "archivo": "e8283579415b4c6b.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Pienso reclamar.",
+   "archivo": "1668de99d565feae.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Ni rápido ni cómodo. Enhorabuena.",
+   "archivo": "f7a68a051362dae2.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "No me hable. Solo vuele.",
+   "archivo": "fb0c89ed1e72a002.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "No puedo más. De verdad que no puedo más.",
+   "archivo": "b273c73b11aaeb70.mp3",
+   "ms": 2280
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Quiero bajarme. Ahora.",
+   "archivo": "b71e1bcb0fcc40f0.mp3",
+   "ms": 1200
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Si sobrevivo, me hago agricultor.",
+   "archivo": "e0a36d1b18e43c44.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Esto no se parece en nada al folleto.",
+   "archivo": "f358f34a53998cc9.mp3",
+   "ms": 1992
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Voy a escribir una reseña larguísima.",
+   "archivo": "4cbd3004fbe501d7.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Devuélvame el dinero y las fotos.",
+   "archivo": "cbd48312d7f616c7.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Mire, ya no estoy tan tranquilo.",
+   "archivo": "5016090b5b3f064d.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Hasta aquí he llegado.",
+   "archivo": "c4ba39366efcd198.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Esto ha sido demasiado, incluso para mí.",
+   "archivo": "52dc152a338bfef0.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Laura",
+   "momento": "bajada_no",
+   "texto": "Pues nada, hasta el final.",
+   "archivo": "fb443adec34af9ab.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Laura",
+   "momento": "bajada_no",
+   "texto": "Vale. Ya volveré andando.",
+   "archivo": "38fb943fae720b76.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Laura",
+   "momento": "bajada_no",
+   "texto": "Tampoco costaba tanto.",
+   "archivo": "68ca77e50cf7a516.mp3",
+   "ms": 1200
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia",
+   "texto": "Me... me encuentro fatal. Necesito un médico.",
+   "archivo": "82f99cb4b4c7946f.mp3",
+   "ms": 2448
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia",
+   "texto": "¡Que alguien me ayude! ¡El pecho!",
+   "archivo": "8d1d8a47be40948d.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia",
+   "texto": "Creo que me voy a desmayar...",
+   "archivo": "f24cb507bad1a42c.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia",
+   "texto": "¡Rompí aguas! ¡Que viene! ¡Que viene ya!",
+   "archivo": "b4f4405a1bc07ba1.mp3",
+   "ms": 2352
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia",
+   "texto": "No veo bien... todo da vueltas...",
+   "archivo": "c3e61e1241d0487e.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "¿Otro rodeo? Bueno... es por una buena causa, supongo.",
+   "archivo": "cd83a30d0bc59fba.mp3",
+   "ms": 2928
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "Mi reunión puede esperar. Supongo.",
+   "archivo": "1984ec4bdb03a47c.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "¡Ay, que se nos muere! ¡Que se nos muere!",
+   "archivo": "a783b7ae22cc42dc.mp3",
+   "ms": 2280
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "Ahora yo también me encuentro mal.",
+   "archivo": "d28bcc280389e836.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "¡Rápido, piloto!",
+   "archivo": "3dacf718bdc9e943.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "Ánimo, que ya casi llegamos.",
+   "archivo": "46fce344d8bd9f59.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "Tranquilo, que el piloto sabe lo que hace.",
+   "archivo": "ce26cb904435dfc5.mp3",
+   "ms": 2256
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "Respire hondo. Ya falta poco.",
+   "archivo": "bef53eac31344589.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_no",
+   "texto": "¡¿Cómo que no?!",
+   "archivo": "15c342dcef9ae579.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_no",
+   "texto": "No me lo puedo creer.",
+   "archivo": "b216484c1095e723.mp3",
+   "ms": 1152
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_no",
+   "texto": "Esto lo va a saber todo el mundo.",
+   "archivo": "8fc699155839d3ba.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_ok",
+   "texto": "¡Llegamos a tiempo! Gracias, piloto.",
+   "archivo": "39ad63e27339cf45.mp3",
+   "ms": 1992
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_ok",
+   "texto": "Me ha salvado la vida.",
+   "archivo": "cbee6c5d2b2dbe02.mp3",
+   "ms": 1200
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_ok",
+   "texto": "Gracias. De verdad, gracias.",
+   "archivo": "7002de6cd12f7459.mp3",
+   "ms": 1512
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_tarde",
+   "texto": "Eso ha estado muy justo. Demasiado.",
+   "archivo": "4dbe32846ac4007c.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_tarde",
+   "texto": "Me atienden, pero por los pelos.",
+   "archivo": "028fc3a6aefdb05e.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla",
+   "texto": "¡Mirad eso! ¡Por la ventanilla!",
+   "archivo": "ebc6da5858e22084.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla",
+   "texto": "¡Todos a este lado, que se ve todo!",
+   "archivo": "9f1f1732f8d73d40.mp3",
+   "ms": 1920
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla",
+   "texto": "¡Foto de grupo con el paisaje!",
+   "archivo": "f29abdba23219f23.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla",
+   "texto": "¡Ahí, ahí, mirad!",
+   "archivo": "e252b14cdfe81c9f.mp3",
+   "ms": 1104
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_vuelve",
+   "texto": "Vaaale, ya vuelvo.",
+   "archivo": "17d7bf0b697d893a.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_vuelve",
+   "texto": "Qué aguafiestas.",
+   "archivo": "ba43f2662adcfd38.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_vuelve",
+   "texto": "Bueno, bueno, a mi sitio.",
+   "archivo": "7e5a94f46c4bb65e.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_corta",
+   "texto": "¡Pero si no he hecho la foto!",
+   "archivo": "d0d6a87cad822f89.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_corta",
+   "texto": "¡Un segundo más! ¡Uno!",
+   "archivo": "00011231b4246cdf.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_corta",
+   "texto": "Ni una foto. Ni una.",
+   "archivo": "18b7a7d4a87a6e03.mp3",
+   "ms": 1104
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_miedo",
+   "texto": "¿Por qué se inclina la nave?",
+   "archivo": "41944b924b4bb8a1.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_miedo",
+   "texto": "¡Que se sienten, que volcamos!",
+   "archivo": "b81b11f11ab04fee.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_miedo",
+   "texto": "Por favor, que vuelvan a sus sitios.",
+   "archivo": "7b17c4c056715e17.mp3",
+   "ms": 1920
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_fin",
+   "texto": "Qué vistas. Valen cada crédito.",
+   "archivo": "46e6f059289a7d6e.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_fin",
+   "texto": "Ya está, ya vuelvo a mi sitio.",
+   "archivo": "dbd83a299715735c.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_fin",
+   "texto": "Ha salido preciosa. Gracias, piloto.",
+   "archivo": "46a72e83a1bd54fa.mp3",
+   "ms": 1920
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "¡Las estrellas se estiran! ¡Se estiran!",
+   "archivo": "205d0b7068f98108.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "Dios mío, Dios mío, Dios mío...",
+   "archivo": "87f0b8a8067fdb8c.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "No vuelvo a salir de mi planeta. Nunca.",
+   "archivo": "40ffba8f6c3a4dce.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "¡Mira eso! ¡El hiperespacio!",
+   "archivo": "e6f8f6d75ee89374.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "¡Esto sí que es un viaje!",
+   "archivo": "ed9c230e666e0e50.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "¡Ni en las postales!",
+   "archivo": "a6bf73f3607b4440.mp3",
+   "ms": 1152
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "¡Eso! ¡Atajo!",
+   "archivo": "84de8c6372d72116.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "Por fin, algo de prisa.",
+   "archivo": "979272a20b6187c8.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "Así sí se llega a tiempo.",
+   "archivo": "317599d0fe1660a8.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "Siempre me revuelve el estómago, esto.",
+   "archivo": "ef45a2cd8043da0f.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "Ya está. Ya pasó.",
+   "archivo": "df0b3c81d776e352.mp3",
+   "ms": 1056
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "Uf. Otro sistema.",
+   "archivo": "e8cb1042395c8afb.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Laura",
+   "momento": "se_queda",
+   "texto": "¡Eh! ¡Que no he subido!",
+   "archivo": "1e19e103b85ecd57.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Laura",
+   "momento": "se_queda",
+   "texto": "¿Se va sin mí? ¡Oiga!",
+   "archivo": "deb8a74e69f49bf9.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Laura",
+   "momento": "se_queda",
+   "texto": "¡Espere! ¡Mi billete!",
+   "archivo": "e25bae17733de738.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Laura",
+   "momento": "de_pie",
+   "texto": "¡Que estoy de pie! ¡Que estoy de pie!",
+   "archivo": "f3b8a7140d927f7f.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "Laura",
+   "momento": "de_pie",
+   "texto": "¡Ay! ¡Avise, hombre!",
+   "archivo": "537165c6199004e7.mp3",
+   "ms": 1200
+  },
+  {
+   "voz": "Laura",
+   "momento": "de_pie",
+   "texto": "¡Casi me caigo!",
+   "archivo": "a581aa723166b45d.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Laura",
+   "momento": "vuelve_asiento",
+   "texto": "¿Otra vez arriba? Pues vale.",
+   "archivo": "a9e4ae49b1f8741b.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "vuelve_asiento",
+   "texto": "¿Ya nos vamos? Pero si estaba bajando.",
+   "archivo": "d51b8930bfe106c5.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "Laura",
+   "momento": "vuelve_asiento",
+   "texto": "Esto es un secuestro.",
+   "archivo": "3dc037c8c7ae12cb.mp3",
+   "ms": 1152
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Eso fue un poco brusco, pero siga, siga.",
+   "archivo": "b66520b603fa5903.mp3",
+   "ms": 2304
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Mi café acaba de cambiar de asiento.",
+   "archivo": "b353e730bc56d51b.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Bueno, al menos vamos rápido.",
+   "archivo": "3ef9ac428415ccfb.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Se me ha borrado medio informe con ese bote.",
+   "archivo": "fe81f4b17655cdac.mp3",
+   "ms": 2520
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Tengo una reunión, no un rodeo.",
+   "archivo": "948707a23e6d07a3.mp3",
+   "ms": 1848
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Vale, vale, pero sin romper nada.",
+   "archivo": "20375321e2f842b4.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "¡Más despacio, por favor!",
+   "archivo": "0058636ffb0faf7b.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "¿Es normal que se mueva tanto?",
+   "archivo": "72d9d2d5840e50bd.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Creo que voy a vomitar.",
+   "archivo": "a28d200fd0b2af9b.mp3",
+   "ms": 1344
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Por favor, por favor, por favor...",
+   "archivo": "750dd99ae0c0e226.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Me prometí no volver a volar. Me lo prometí.",
+   "archivo": "80e328b71db1fc0d.mp3",
+   "ms": 2640
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "¿Eso que sonó era importante?",
+   "archivo": "32ef89acfd3ee289.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "No miro. No miro. No miro.",
+   "archivo": "a3b66029fe25bf29.mp3",
+   "ms": 1512
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "¡Uy! Casi se me cae la cámara.",
+   "archivo": "658bd2554e1567f5.mp3",
+   "ms": 1848
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "¿Esto está incluido en el precio?",
+   "archivo": "df0c075957249331.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Más suave, que no salen las fotos.",
+   "archivo": "70ff61b8e85c3be7.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Me ha salido todo movido.",
+   "archivo": "06360efcc801c033.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "¡Eh, que el paisaje no se va a ningún lado!",
+   "archivo": "aa4f13fe3bc9e566.mp3",
+   "ms": 2568
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Ejem.",
+   "archivo": "8e6bd8eac2395d6f.mp3",
+   "ms": 360
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Eso se sintió.",
+   "archivo": "640b742d65088b36.mp3",
+   "ms": 912
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Vaya meneo.",
+   "archivo": "0965ccd3e5b8ea73.mp3",
+   "ms": 672
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Bueno, bueno.",
+   "archivo": "b901d50219ab3990.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Ahí se me fue el estómago un poco.",
+   "archivo": "c5a06d1d2fe40f29.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Llegar rápido, dije. No llegar en pedazos.",
+   "archivo": "0eca7f48b70fbc8d.mp3",
+   "ms": 2472
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "¡Oiga, que quiero llegar vivo!",
+   "archivo": "f1543f9a6c6ef5b5.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Esto se lo descuento de la tarifa.",
+   "archivo": "740cdd11da2f1f09.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "¡Bájeme! ¡Bájeme ya!",
+   "archivo": "765bd7b41ec40e8c.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Esto es el fin. Díganle a mi madre que la quise.",
+   "archivo": "55c3ec5843c10897.mp3",
+   "ms": 2808
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "¡Socorro!",
+   "archivo": "ba6b974f44ea3a68.mp3",
+   "ms": 624
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Señor de los cielos, si salgo de esta prometo no volver a quejarme.",
+   "archivo": "67956214be4009c4.mp3",
+   "ms": 3864
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Respira. Uno, dos... ¡ay!",
+   "archivo": "d5613d4ec18dd3ee.mp3",
+   "ms": 1512
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Esta reseña se va a hacer famosa, y no para bien.",
+   "archivo": "594d5a229afe0875.mp3",
+   "ms": 2856
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "¡Esto no salía en el folleto!",
+   "archivo": "b40b9805705f382c.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Pedí un paseo, no una centrifugadora.",
+   "archivo": "36f976c2929c8c49.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Bueno, ya está bien, ¿no?",
+   "archivo": "62e671ace3f7e8ec.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Hasta yo tengo un límite.",
+   "archivo": "099aac1fca8cf15f.mp3",
+   "ms": 1512
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Oiga, ¿lo hace a propósito?",
+   "archivo": "958cc7fe0b91cf7c.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "lento",
+   "texto": "¿Falta mucho?",
+   "archivo": "16287982a0ce14a4.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "andrea",
+   "momento": "lento",
+   "texto": "¿No puede ir más rápido?",
+   "archivo": "fccacb0ceb6d77af.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "lento",
+   "texto": "A este paso llego para el entierro de mi reunión.",
+   "archivo": "8d2916ea1ec94925.mp3",
+   "ms": 2856
+  },
+  {
+   "voz": "andrea",
+   "momento": "lento",
+   "texto": "Le pago por llegar, no por pasear.",
+   "archivo": "6af8009c3af73249.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "andrea",
+   "momento": "lento",
+   "texto": "Mi abuela con muletas iría más rápido.",
+   "archivo": "325ee54019ffe04f.mp3",
+   "ms": 2352
+  },
+  {
+   "voz": "andrea",
+   "momento": "lento",
+   "texto": "Esto lo podría haber hecho en speeder.",
+   "archivo": "b19a2c117aea1b23.mp3",
+   "ms": 2256
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "¡Bravo, piloto!",
+   "archivo": "f61ab6991ee6d853.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "¡Qué aterrizaje!",
+   "archivo": "4a075306b5e06712.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "Ni lo sentí. ¡Aplausos!",
+   "archivo": "bc0a5d699d1d6fd8.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "¡Así se aterriza!",
+   "archivo": "2b6577bd97f797d8.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "¡Bravo, bravo!",
+   "archivo": "1c1f117af4db6d5a.mp3",
+   "ms": 912
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "Como una pluma. ¡Bravo!",
+   "archivo": "f74c3c2776e00a34.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "¡Eso es pilotar!",
+   "archivo": "34a52598af9ededf.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "Aplausos para el de delante.",
+   "archivo": "b9ef18a1ae6f6af0.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "andrea",
+   "momento": "aterrizaje_duro",
+   "texto": "¡Ay! Mi espalda.",
+   "archivo": "e3494190ae8a0222.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "andrea",
+   "momento": "aterrizaje_duro",
+   "texto": "¿Eso fue aterrizar o caerse?",
+   "archivo": "a8fa841441953fa7.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "aterrizaje_duro",
+   "texto": "Creo que dejé un diente en el asiento.",
+   "archivo": "739578f51647a554.mp3",
+   "ms": 2256
+  },
+  {
+   "voz": "andrea",
+   "momento": "aterrizaje_duro",
+   "texto": "¡Ay! ¿Ya hemos llegado, o nos han derribado?",
+   "archivo": "c13af964d769194d.mp3",
+   "ms": 2640
+  },
+  {
+   "voz": "andrea",
+   "momento": "aterrizaje_duro",
+   "texto": "Mis rodillas no le perdonan esto.",
+   "archivo": "4c60b6d14751da8f.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "¿Qué fue eso? ¡¿Qué fue eso?!",
+   "archivo": "7861379d3771176a.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "Siento el estómago en la garganta.",
+   "archivo": "41989644ee53d3d6.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "Avisen antes, ¡por el amor de todo!",
+   "archivo": "34c857f7cce2c284.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "¡Eh, que así no se ve nada!",
+   "archivo": "9054d2cc2a13190e.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "Todo rayas. Qué bonito. Qué inútil.",
+   "archivo": "ec50d0e63d8c813f.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "¡Eso, eso! ¡Más rápido!",
+   "archivo": "d8fc8d92d70cf0ae.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "Así me gusta.",
+   "archivo": "4e77bc036d4fc9fe.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "Uf, la curvatura.",
+   "archivo": "9b58723dc6a841e8.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "Esto siempre me da cosquillas.",
+   "archivo": "222b7925bc3d4269.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "andrea",
+   "momento": "maravilla",
+   "texto": "¡Mira eso! ¡Valió cada crédito!",
+   "archivo": "c03f0adf237c98ee.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "maravilla",
+   "texto": "Qué maravilla... literalmente.",
+   "archivo": "3f03647b02c7bcf0.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "maravilla",
+   "texto": "¡Foto, foto, foto!",
+   "archivo": "72dbc5e3dcb44d8d.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "andrea",
+   "momento": "maravilla",
+   "texto": "Esto no lo cuenta ninguna guía.",
+   "archivo": "514678a4f4c09c8e.mp3",
+   "ms": 1848
+  },
+  {
+   "voz": "andrea",
+   "momento": "desvio_no",
+   "texto": "Bueno. Lo anoto.",
+   "archivo": "c1852db3e11d18b6.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "andrea",
+   "momento": "desvio_no",
+   "texto": "Qué poca flexibilidad.",
+   "archivo": "616cfbfcdbd8b066.mp3",
+   "ms": 1344
+  },
+  {
+   "voz": "andrea",
+   "momento": "desvio_no",
+   "texto": "Ya veo cómo es esto.",
+   "archivo": "cc4abd62ea792587.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Todo bien, pero cuanto antes salgamos, mejor.",
+   "archivo": "9bfb811a2178ca2b.mp3",
+   "ms": 2568
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Hasta ahora, puntual. Siga así.",
+   "archivo": "6ede124d6c11225d.mp3",
+   "ms": 1848
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Tengo una reunión en destino. Confío en usted.",
+   "archivo": "8234ecabde49fdac.mp3",
+   "ms": 2760
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Cómodo, sí. Ahora, a correr.",
+   "archivo": "89976386f0da2198.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "De momento, bien. De momento.",
+   "archivo": "28b6ef10c851a57d.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Usted vuela con cuidado, ¿verdad? Dígame que sí.",
+   "archivo": "6cf2f691c2ca40ed.mp3",
+   "ms": 2904
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Me he tomado una pastilla. Estoy... tranquilo.",
+   "archivo": "3e2745620f680e6e.mp3",
+   "ms": 2640
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Me gusta este asiento. Tiene cinturón. Dos cinturones sería mejor.",
+   "archivo": "095a624a79ab7939.mp3",
+   "ms": 3864
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "¿Pasaremos cerca de algo bonito?",
+   "archivo": "d3aab8e786b1bc41.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "¡Qué nave más curiosa! ¿Le puedo hacer una foto?",
+   "archivo": "bbe4939aa706598f.mp3",
+   "ms": 2976
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Dicen que hay vistas preciosas por esta ruta.",
+   "archivo": "ec2e2b9203138dfc.mp3",
+   "ms": 2568
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Estoy guardando batería para lo mejor.",
+   "archivo": "4721ee3516921f84.mp3",
+   "ms": 2256
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Todo en orden por aquí.",
+   "archivo": "43b78ad141504344.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Buen asiento. Buen viaje.",
+   "archivo": "e94f52e80c0e12b9.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "No se preocupe por mí.",
+   "archivo": "a76a4f60cf3ec446.mp3",
+   "ms": 1344
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Lo que usted diga, capitán.",
+   "archivo": "edef8488f5dd3b88.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Vamos justos de tiempo, ¿lo sabe?",
+   "archivo": "6cdcd982942b0c1c.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Menos paradas y más motor, por favor.",
+   "archivo": "466fddcdae6a4d53.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Mi reloj y yo empezamos a ponernos nerviosos.",
+   "archivo": "345fb957c621b099.mp3",
+   "ms": 2568
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Ese último meneo... ¿era necesario?",
+   "archivo": "4ffdb716a16a7c98.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Tengo las manos sudando.",
+   "archivo": "ef354526881d58c1.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "¿Cuánto falta? Pregunto por nada.",
+   "archivo": "28a00a7f3ad5fe42.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Las fotos de antes salieron movidas.",
+   "archivo": "b448887e59ca8d8b.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Esperaba un poco más de paisaje y un poco menos de meneo.",
+   "archivo": "07df325550e94b7a.mp3",
+   "ms": 3312
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Bueno, bueno, se puede mejorar.",
+   "archivo": "5783d1716cc2b696.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Ha habido días mejores.",
+   "archivo": "691eaed505d74bdc.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Aguanto, aguanto.",
+   "archivo": "4cf0ffba0a483e79.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Algún bache, pero nada grave.",
+   "archivo": "6984aa30f94b3d2a.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Pienso reclamar.",
+   "archivo": "08520e6ce0fc08f6.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Ni rápido ni cómodo. Enhorabuena.",
+   "archivo": "cafdfd7bffec05b1.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "No me hable. Solo vuele.",
+   "archivo": "cb52045aa48c18b7.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "No puedo más. De verdad que no puedo más.",
+   "archivo": "6a98da6e8627f3bc.mp3",
+   "ms": 2472
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Quiero bajarme. Ahora.",
+   "archivo": "7fa584ee1f201c0f.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Si sobrevivo, me hago agricultor.",
+   "archivo": "456b32cfd409cb6e.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Esto no se parece en nada al folleto.",
+   "archivo": "190cfc41b0cdf3e4.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Voy a escribir una reseña larguísima.",
+   "archivo": "10e4733fa2c4d85f.mp3",
+   "ms": 2256
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Devuélvame el dinero y las fotos.",
+   "archivo": "eb1ad98e9d00d756.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Mire, ya no estoy tan tranquilo.",
+   "archivo": "d1803b861797a9b8.mp3",
+   "ms": 1848
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Hasta aquí he llegado.",
+   "archivo": "1a35c17054b873dd.mp3",
+   "ms": 1344
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Esto ha sido demasiado, incluso para mí.",
+   "archivo": "b6fd5de7e5a4ea07.mp3",
+   "ms": 2352
+  },
+  {
+   "voz": "andrea",
+   "momento": "bajada_no",
+   "texto": "Pues nada, hasta el final.",
+   "archivo": "6094817c5841f2c1.mp3",
+   "ms": 1512
+  },
+  {
+   "voz": "andrea",
+   "momento": "bajada_no",
+   "texto": "Vale. Ya volveré andando.",
+   "archivo": "5219410c7b79c964.mp3",
+   "ms": 1512
+  },
+  {
+   "voz": "andrea",
+   "momento": "bajada_no",
+   "texto": "Tampoco costaba tanto.",
+   "archivo": "59c6bba8792ff24a.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia",
+   "texto": "Me... me encuentro fatal. Necesito un médico.",
+   "archivo": "40b2de717c513f6d.mp3",
+   "ms": 2640
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia",
+   "texto": "¡Que alguien me ayude! ¡El pecho!",
+   "archivo": "01731045f2b01fba.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia",
+   "texto": "Creo que me voy a desmayar...",
+   "archivo": "523ab932fd8f8592.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia",
+   "texto": "¡Rompí aguas! ¡Que viene! ¡Que viene ya!",
+   "archivo": "c2b458c6c59fc401.mp3",
+   "ms": 2520
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia",
+   "texto": "No veo bien... todo da vueltas...",
+   "archivo": "8b5431ae904194ce.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "¿Otro rodeo? Bueno... es por una buena causa, supongo.",
+   "archivo": "994811923efdecf7.mp3",
+   "ms": 3144
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "Mi reunión puede esperar. Supongo.",
+   "archivo": "2dcc33411a2ccc4b.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "¡Ay, que se nos muere! ¡Que se nos muere!",
+   "archivo": "625600581fd1e89f.mp3",
+   "ms": 2472
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "Ahora yo también me encuentro mal.",
+   "archivo": "0d4dce70ab1637cc.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "¡Rápido, piloto!",
+   "archivo": "a2f05637af31591d.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "Ánimo, que ya casi llegamos.",
+   "archivo": "db458c9fc3f339a7.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "Tranquilo, que el piloto sabe lo que hace.",
+   "archivo": "db4fc1e7fa0b8ea6.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "Respire hondo. Ya falta poco.",
+   "archivo": "95cc448b30248db4.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_no",
+   "texto": "¡¿Cómo que no?!",
+   "archivo": "cccfee21b93032e4.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_no",
+   "texto": "No me lo puedo creer.",
+   "archivo": "17eee9d887db243e.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_no",
+   "texto": "Esto lo va a saber todo el mundo.",
+   "archivo": "3827d13c649b4252.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_ok",
+   "texto": "¡Llegamos a tiempo! Gracias, piloto.",
+   "archivo": "c7fb7ca9f5b5306e.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_ok",
+   "texto": "Me ha salvado la vida.",
+   "archivo": "04b3fbe9a04f5fe1.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_ok",
+   "texto": "Gracias. De verdad, gracias.",
+   "archivo": "53edd983d5ce58a8.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_tarde",
+   "texto": "Eso ha estado muy justo. Demasiado.",
+   "archivo": "dfa47168155b3e41.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_tarde",
+   "texto": "Me atienden, pero por los pelos.",
+   "archivo": "225579916f9128af.mp3",
+   "ms": 1848
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla",
+   "texto": "¡Mirad eso! ¡Por la ventanilla!",
+   "archivo": "142d7076ca1b28a7.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla",
+   "texto": "¡Todos a este lado, que se ve todo!",
+   "archivo": "36e9e740eeb1cb8f.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla",
+   "texto": "¡Foto de grupo con el paisaje!",
+   "archivo": "c5696c54e0b0442b.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla",
+   "texto": "¡Ahí, ahí, mirad!",
+   "archivo": "e5b34596b3ebec0f.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_vuelve",
+   "texto": "Vaaale, ya vuelvo.",
+   "archivo": "d43e844f8907a0e3.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_vuelve",
+   "texto": "Qué aguafiestas.",
+   "archivo": "efe72d852cb19678.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_vuelve",
+   "texto": "Bueno, bueno, a mi sitio.",
+   "archivo": "09f2f528aa5ce60d.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_corta",
+   "texto": "¡Pero si no he hecho la foto!",
+   "archivo": "648a3db983eb561f.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_corta",
+   "texto": "¡Un segundo más! ¡Uno!",
+   "archivo": "14961f6c91882f06.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_corta",
+   "texto": "Ni una foto. Ni una.",
+   "archivo": "9189e3b47aa88d10.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_miedo",
+   "texto": "¿Por qué se inclina la nave?",
+   "archivo": "013993f2c6f8c04b.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_miedo",
+   "texto": "¡Que se sienten, que volcamos!",
+   "archivo": "3b269c6ab6da89e6.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_miedo",
+   "texto": "Por favor, que vuelvan a sus sitios.",
+   "archivo": "657d47cb51d468cd.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_fin",
+   "texto": "Qué vistas. Valen cada crédito.",
+   "archivo": "dfeff7415ae325e4.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_fin",
+   "texto": "Ya está, ya vuelvo a mi sitio.",
+   "archivo": "7a84a757b2e2415e.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_fin",
+   "texto": "Ha salido preciosa. Gracias, piloto.",
+   "archivo": "c0aeece45e0697e7.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "¡Las estrellas se estiran! ¡Se estiran!",
+   "archivo": "e7de6a540c8c2010.mp3",
+   "ms": 2352
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "Dios mío, Dios mío, Dios mío...",
+   "archivo": "1990bf4762957921.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "No vuelvo a salir de mi planeta. Nunca.",
+   "archivo": "1f7c08ffccbb3828.mp3",
+   "ms": 2256
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "¡Mira eso! ¡El hiperespacio!",
+   "archivo": "7b22435ec54b274a.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "¡Esto sí que es un viaje!",
+   "archivo": "4220ce9a44509226.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "¡Ni en las postales!",
+   "archivo": "83281cef495044de.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "¡Eso! ¡Atajo!",
+   "archivo": "c5965c6824f7c276.mp3",
+   "ms": 912
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "Por fin, algo de prisa.",
+   "archivo": "b0faebacf4158034.mp3",
+   "ms": 1344
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "Así sí se llega a tiempo.",
+   "archivo": "36de8da4f1e15411.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "Siempre me revuelve el estómago, esto.",
+   "archivo": "392953ce25469596.mp3",
+   "ms": 2256
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "Ya está. Ya pasó.",
+   "archivo": "d694b660fa86aeeb.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "Uf. Otro sistema.",
+   "archivo": "57af3653cd11ee85.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "andrea",
+   "momento": "se_queda",
+   "texto": "¡Eh! ¡Que no he subido!",
+   "archivo": "c55a8716d925aa39.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "andrea",
+   "momento": "se_queda",
+   "texto": "¿Se va sin mí? ¡Oiga!",
+   "archivo": "07e2205f3a58a985.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "andrea",
+   "momento": "se_queda",
+   "texto": "¡Espere! ¡Mi billete!",
+   "archivo": "8a6e5983a03fe3ef.mp3",
+   "ms": 1344
+  },
+  {
+   "voz": "andrea",
+   "momento": "de_pie",
+   "texto": "¡Que estoy de pie! ¡Que estoy de pie!",
+   "archivo": "5ae7a48a7783fc47.mp3",
+   "ms": 2256
+  },
+  {
+   "voz": "andrea",
+   "momento": "de_pie",
+   "texto": "¡Ay! ¡Avise, hombre!",
+   "archivo": "3f1595c1abed813f.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "andrea",
+   "momento": "de_pie",
+   "texto": "¡Casi me caigo!",
+   "archivo": "3c941a02e252b8bc.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "andrea",
+   "momento": "vuelve_asiento",
+   "texto": "¿Otra vez arriba? Pues vale.",
+   "archivo": "18d183f4904dd6ba.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "vuelve_asiento",
+   "texto": "¿Ya nos vamos? Pero si estaba bajando.",
+   "archivo": "8d844c3c80dd4f17.mp3",
+   "ms": 2256
+  },
+  {
+   "voz": "andrea",
+   "momento": "vuelve_asiento",
+   "texto": "Esto es un secuestro.",
+   "archivo": "8574a5b46f595827.mp3",
+   "ms": 1224
+  }
+ ]
+}

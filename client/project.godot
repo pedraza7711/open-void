@@ -1,0 +1,71 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+boot_splash/bg_color=Color(0.082, 0.09, 0.11, 1)
+boot_splash/stretch_mode=1
+boot_splash/image="res://splash_logo.png"
+config/name="Open Void"
+; Los datos del jugador siguen en la carpeta del nombre antiguo (opciones, sesion).
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Godot/app_userdata/Naves MMO Espacial"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+
+[autoload]
+
+Paquetes="*res://scripts/Paquetes.gd"
+Idioma="*res://scripts/Idioma.gd"
+NetworkManager="*res://scripts/NetworkManager.gd"
+MapaEditado="*res://scripts/MapaEditado.gd"
+RelojOlas="*res://scripts/RelojOlas.gd"
+Precalentado="*res://scripts/Precalentado.gd"
+GamepadNodo="*res://scripts/Gamepad.gd"
+TeclasNodo="*res://scripts/Teclas.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/godot-codely/plugin.cfg")
+
+[gui]
+
+theme/custom_font="res://assets/fuentes/Exo2_normal.tres"
+
+[rendering]
+
+anti_aliasing/quality/msaa_3d=0
+anti_aliasing/quality/screen_space_aa=1
+scaling_3d/mode=1
+scaling_3d/scale=0.75
+
+[shader_globals]
+
+olas_tiempo={
+"type": "float",
+"value": 0.0
+}
+olas_sin_recorte={
+"type": "float",
+"value": 0.0
+}
+
+[internationalization]
+
+locale/fallback="es"

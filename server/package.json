@@ -1,0 +1,12 @@
+{
+  "name": "naves-mmo-server",
+  "version": "1.0.0",
+  "description": "Servidor de simulación espacial autoritativa estilo EVE Online",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

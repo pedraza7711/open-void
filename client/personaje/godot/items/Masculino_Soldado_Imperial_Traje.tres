@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Soldado_Imperial_Traje"
+cuerpo = "Masculino"
+slot = "Torso"
+nodo_malla = "Masculino_Soldado_Imperial_Traje"
+escena_suelta = "res://personaje/exportados/prendas/Masculino/Soldado_Imperial_Traje.glb"
+oculta_partes = PackedStringArray("Torso", "Brazos")
+capa = "reemplazo"
+oculta_slots = PackedStringArray()
+conjunto = "Soldado_Imperial"

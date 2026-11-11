@@ -1,0 +1,1965 @@
+{
+ "voz": "Daniel",
+ "ajustes": {
+  "voz": "Daniel",
+  "velocidad": 1.05,
+  "pasos": 32,
+  "semilla": 4242
+ },
+ "generado": "2026-11-04T13:16:55.719Z",
+ "frases": [
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Good evening, ladies and gentlemen, and welcome to another race. Betting is open, and your savings are in danger.",
+   "archivo": "a24f8a6e35df84aa.mp3",
+   "ms": 6264
+  },
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "The window is open. Remember that betting is an extreme sport. Especially for your wallet.",
+   "archivo": "607150f1c6307516.mp3",
+   "ms": 4992
+  },
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Attention in the cantina, betting is now open. The house wishes you the best of luck. The house is lying.",
+   "archivo": "c6c230c3aa177a2a.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Here we go. The machines are now accepting your money, which is what they do best.",
+   "archivo": "2574b06b04a6cf06.mp3",
+   "ms": 4560
+  },
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Good evening, fans. We have a grid, we have a track, and we have your money about to change hands.",
+   "archivo": "bdcdada9d7ac2096.mp3",
+   "ms": 5448
+  },
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Betting is open. If you've ever wondered where your paycheck goes, stick around, we'll show you.",
+   "archivo": "c94276c42ffd4867.mp3",
+   "ms": 5328
+  },
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Ladies and gentlemen, the race is served. The odds are on the board. The regret comes later.",
+   "archivo": "6d596398721c5eb8.mp3",
+   "ms": 5112
+  },
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Betting is now open. As always, this is a game of skill. The house's skill.",
+   "archivo": "9b2afa39c9c92699.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "favorito_jugador",
+   "piloto": "",
+   "texto": "The bookmakers' favorite is a flesh-and-blood racer. The house doesn't know whether to be pleased or worried.",
+   "archivo": "90afaf43b80950e4.mp3",
+   "ms": 6024
+  },
+  {
+   "evento": "favorito_jugador",
+   "piloto": "",
+   "texto": "The odds have a real racer as the favorite. We'll see if they can handle the pressure of an audience.",
+   "archivo": "f5ba1b1087217b4b.mp3",
+   "ms": 5592
+  },
+  {
+   "evento": "favorito_jugador",
+   "piloto": "",
+   "texto": "Today the favorite isn't one of the house's. An outside racer, who looks like they know what they're doing. So say the odds, which are never wrong, except when they are.",
+   "archivo": "5089b9fe9f78ac34.mp3",
+   "ms": 9312
+  },
+  {
+   "evento": "cuota_alta_jugador",
+   "piloto": "",
+   "texto": "And the longest odds go to an outside racer. For the romantics, and for those with nothing to lose.",
+   "archivo": "dba68bfec63d29fd.mp3",
+   "ms": 5496
+  },
+  {
+   "evento": "cuota_alta_jugador",
+   "piloto": "",
+   "texto": "The biggest payout is a brave soul in off the street. If they win, the whole cantina buys a round. If they lose, so does it, but less happily.",
+   "archivo": "cc1e59e8c16df49b.mp3",
+   "ms": 7848
+  },
+  {
+   "evento": "cuota_alta_jugador",
+   "piloto": "",
+   "texto": "At the bottom of the odds, a racer with no house contract. The machines pay out like it's a miracle. Miracles, here, are priced accordingly.",
+   "archivo": "8734f9147800c7bc.mp3",
+   "ms": 7728
+  },
+  {
+   "evento": "salida",
+   "piloto": "",
+   "texto": "Racers to the grid. Five seconds to the start. Close your bets and open your eyes.",
+   "archivo": "a187f703aa81737c.mp3",
+   "ms": 4560
+  },
+  {
+   "evento": "salida",
+   "piloto": "",
+   "texto": "They line up on the grid. Engines running, nerves showing, and someone already praying.",
+   "archivo": "34a89f715e75ef42.mp3",
+   "ms": 4824
+  },
+  {
+   "evento": "salida",
+   "piloto": "",
+   "texto": "The grid is set. Now, gentlemen, there's no turning back. Not for them, and not for your money.",
+   "archivo": "482f03d8b03d2a9c.mp3",
+   "ms": 5256
+  },
+  {
+   "evento": "salida",
+   "piloto": "",
+   "texto": "Everyone in position. The lights are thinking it over, and so are we.",
+   "archivo": "679741a061613dcf.mp3",
+   "ms": 3840
+  },
+  {
+   "evento": "salida",
+   "piloto": "",
+   "texto": "A tense moment on the grid. Someone looks to the sky. Nobody up there is going to help.",
+   "archivo": "4b802c3025436394.mp3",
+   "ms": 4824
+  },
+  {
+   "evento": "salida",
+   "piloto": "",
+   "texto": "The windows are closed. Now the engines do the talking.",
+   "archivo": "73837b295a84e5ae.mp3",
+   "ms": 3072
+  },
+  {
+   "evento": "verde",
+   "piloto": "",
+   "texto": "Green. They're off.",
+   "archivo": "4974bf3195ac2df0.mp3",
+   "ms": 1104
+  },
+  {
+   "evento": "verde",
+   "piloto": "",
+   "texto": "And the red goes out. They all get away, some more eagerly than others.",
+   "archivo": "d5abcf9b8a8f439f.mp3",
+   "ms": 3960
+  },
+  {
+   "evento": "verde",
+   "piloto": "",
+   "texto": "A clean start. Well, clean by the standards of this place.",
+   "archivo": "b00b8bce38b358df.mp3",
+   "ms": 3240
+  },
+  {
+   "evento": "verde",
+   "piloto": "",
+   "texto": "They're off, and the cantina holds its breath. And its drink.",
+   "archivo": "7a4f9ecd88404feb.mp3",
+   "ms": 3408
+  },
+  {
+   "evento": "verde",
+   "piloto": "",
+   "texto": "The lights go and away they go, as if the debt collector were after them.",
+   "archivo": "e2eaef718f96cfa3.mp3",
+   "ms": 4056
+  },
+  {
+   "evento": "verde",
+   "piloto": "",
+   "texto": "Green on the track. Let the show begin, and may the suffering end soon.",
+   "archivo": "3ddf708c6fb8fa53.mp3",
+   "ms": 3960
+  },
+  {
+   "evento": "lider_generico",
+   "piloto": "",
+   "texto": "A change at the front. There's a new leader, and it's not one of the house's. Someone around here is sweating.",
+   "archivo": "4979881d407f1a1b.mp3",
+   "ms": 6096
+  },
+  {
+   "evento": "lider_generico",
+   "piloto": "",
+   "texto": "An outside racer takes the lead. The house racers look at each other.",
+   "archivo": "b6e1c2564f256362.mp3",
+   "ms": 3840
+  },
+  {
+   "evento": "lider_generico",
+   "piloto": "",
+   "texto": "Watch out, a real racer is leading. The board didn't see that coming, and neither did I.",
+   "archivo": "729e351c65040674.mp3",
+   "ms": 4872
+  },
+  {
+   "evento": "lider_generico",
+   "piloto": "",
+   "texto": "New leader. The odds said otherwise, but the odds don't drive.",
+   "archivo": "0a0ddffea071216b.mp3",
+   "ms": 3456
+  },
+  {
+   "evento": "adelanta_generico",
+   "piloto": "",
+   "texto": "An overtake among the leaders. Things are moving.",
+   "archivo": "3cde543f5e6f3779.mp3",
+   "ms": 2760
+  },
+  {
+   "evento": "adelanta_generico",
+   "piloto": "",
+   "texto": "A change of positions at the front. Someone fell asleep in the corner.",
+   "archivo": "cc7b4f4794453ee7.mp3",
+   "ms": 3912
+  },
+  {
+   "evento": "adelanta_generico",
+   "piloto": "",
+   "texto": "There's movement up front. Some gain a place and others lose money.",
+   "archivo": "51f448730cf90115.mp3",
+   "ms": 3720
+  },
+  {
+   "evento": "adelanta_generico",
+   "piloto": "",
+   "texto": "An outside racer overtakes, and does it with cheek. I like it.",
+   "archivo": "f352f818f6f57081.mp3",
+   "ms": 3456
+  },
+  {
+   "evento": "ultima_generico",
+   "piloto": "",
+   "texto": "The bell. Final lap. Whatever they haven't done yet, they won't do now.",
+   "archivo": "fceaa069418f77b3.mp3",
+   "ms": 3960
+  },
+  {
+   "evento": "ultima_generico",
+   "piloto": "",
+   "texto": "Final lap, ladies and gentlemen. Grip your glasses.",
+   "archivo": "f867f256b8c84ced.mp3",
+   "ms": 2856
+  },
+  {
+   "evento": "ultima_generico",
+   "piloto": "",
+   "texto": "We enter the final lap with an outside racer in front. The house has its hand on its heart.",
+   "archivo": "b25ab3d548976fe7.mp3",
+   "ms": 5064
+  },
+  {
+   "evento": "ultima_generico",
+   "piloto": "",
+   "texto": "There's the bell. Final lap, and nobody here is leaving their seat.",
+   "archivo": "0ef898e89e16d5b2.mp3",
+   "ms": 3720
+  },
+  {
+   "evento": "gana_jugador",
+   "piloto": "",
+   "texto": "And a flesh-and-blood racer wins. The house applauds, because it has no choice.",
+   "archivo": "b9b79339aba8a6c0.mp3",
+   "ms": 4392
+  },
+  {
+   "evento": "gana_jugador",
+   "piloto": "",
+   "texto": "Victory for an outside racer. The house racers are already looking for excuses, and they have plenty.",
+   "archivo": "88c5f898b10ce505.mp3",
+   "ms": 5592
+  },
+  {
+   "evento": "gana_jugador",
+   "piloto": "",
+   "texto": "Checkered flag for a real racer. Today the money didn't go where it usually does.",
+   "archivo": "b90a0df8f0622c5a.mp3",
+   "ms": 4488
+  },
+  {
+   "evento": "gana_jugador",
+   "piloto": "",
+   "texto": "An outside racer wins. Someone buy them a drink before they spend it on another race.",
+   "archivo": "499edce00a7a9c66.mp3",
+   "ms": 4728
+  },
+  {
+   "evento": "premio_nadie",
+   "piloto": "",
+   "texto": "And at the machines, nobody got it right. The house keeps everything. As planned.",
+   "archivo": "89fbe361aa9f8c0f.mp3",
+   "ms": 4488
+  },
+  {
+   "evento": "premio_nadie",
+   "piloto": "",
+   "texto": "No winners. The money stays with the house, which is where it's happiest.",
+   "archivo": "4e042499ade5e582.mp3",
+   "ms": 4056
+  },
+  {
+   "evento": "premio_nadie",
+   "piloto": "",
+   "texto": "Nobody gets paid today. Don't take it badly: think of it as a donation to the sport.",
+   "archivo": "a0ba655a8dc1a852.mp3",
+   "ms": 4680
+  },
+  {
+   "evento": "premio_nadie",
+   "piloto": "",
+   "texto": "Zero winners. The house thanks you for your generosity and looks forward to the next one.",
+   "archivo": "e12c80a95399c8bb.mp3",
+   "ms": 4944
+  },
+  {
+   "evento": "premio_nadie",
+   "piloto": "",
+   "texto": "Not a single winner. If it's any consolation, the house didn't expect it either. Well, it did.",
+   "archivo": "45f5f346ce2654a5.mp3",
+   "ms": 5208
+  },
+  {
+   "evento": "premio_uno",
+   "piloto": "",
+   "texto": "And we have a winner in the cantina. Congratulations. Enjoy it, it won't happen again.",
+   "archivo": "49e9575d9fe8d7df.mp3",
+   "ms": 4776
+  },
+  {
+   "evento": "premio_uno",
+   "piloto": "",
+   "texto": "Somebody gets paid today. Nobody go near their table asking for a loan.",
+   "archivo": "1552a443ce601c90.mp3",
+   "ms": 3960
+  },
+  {
+   "evento": "premio_uno",
+   "piloto": "",
+   "texto": "One lucky soul takes the prize. The house adds them to its list of people to watch.",
+   "archivo": "b152116f4ca2f194.mp3",
+   "ms": 4608
+  },
+  {
+   "evento": "premio_uno",
+   "piloto": "",
+   "texto": "A prize for one of you. The rest, watch and learn. Or bet again.",
+   "archivo": "1bd02fd3c9b03323.mp3",
+   "ms": 3576
+  },
+  {
+   "evento": "premio_uno",
+   "piloto": "",
+   "texto": "We have a winner at the machines. You'll see them smile. It's a rare phenomenon, enjoy it.",
+   "archivo": "333d9355dcf6e8c2.mp3",
+   "ms": 4992
+  },
+  {
+   "evento": "premio_varios",
+   "piloto": "",
+   "texto": "Several winners in the cantina. Today the house loses, and says so very quietly.",
+   "archivo": "e86a3a6bbfe8c17c.mp3",
+   "ms": 4440
+  },
+  {
+   "evento": "premio_varios",
+   "piloto": "",
+   "texto": "A few of you get paid. The next round is on them, just so they know.",
+   "archivo": "63a0f5e086ffd750.mp3",
+   "ms": 3792
+  },
+  {
+   "evento": "premio_varios",
+   "piloto": "",
+   "texto": "Prizes all round. A bad day for the house, a good day for the bar.",
+   "archivo": "e8cb538949dcb2d0.mp3",
+   "ms": 3672
+  },
+  {
+   "evento": "premio_varios",
+   "piloto": "",
+   "texto": "Several lucky winners. For once, the money is traveling in the right direction.",
+   "archivo": "df4be1da936cf8d0.mp3",
+   "ms": 4392
+  },
+  {
+   "evento": "premio_varios",
+   "piloto": "",
+   "texto": "A few of you collect. The house is already reviewing the odds, just in case.",
+   "archivo": "18c6491bf73bac93.mp3",
+   "ms": 4224
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "A blistering pace on the track. And at the bar, too.",
+   "archivo": "95b6fc151c0f3e00.mp3",
+   "ms": 2904
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "A reminder to those present that shouting at the screen doesn't make the speeder go faster. We've checked.",
+   "archivo": "129c5db8f3322a12.mp3",
+   "ms": 5880
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "What a way to scrape the walls. Someone is going to have a serious conversation with their mechanic.",
+   "archivo": "9a5fe4300c3e25ac.mp3",
+   "ms": 5544
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "The stands are packed. Well, packed with dust.",
+   "archivo": "9f7e70051f902f3f.mp3",
+   "ms": 2592
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "From here you can see someone taking the corners on faith. Faith alone.",
+   "archivo": "ced5c121b87f6c13.mp3",
+   "ms": 3960
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "If the circuit could talk, it would ask to be left alone.",
+   "archivo": "66bc33fd66070306.mp3",
+   "ms": 3192
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "An intense race. The betting, even more intense.",
+   "archivo": "03e7cf0844fdfb81.mp3",
+   "ms": 2688
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "We can see the drone struggling to keep up. The drone, by the way, doesn't get overtime.",
+   "archivo": "df68137f28b06ef4.mp3",
+   "ms": 4872
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "There are racers who drive and racers who survive. Today we have both.",
+   "archivo": "c8f369254ea40d81.mp3",
+   "ms": 3912
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "A note for those just arriving: no, it's not too late to regret your bet.",
+   "archivo": "09838d7e208aa7b2.mp3",
+   "ms": 4056
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Top speed on the straight. If anyone is wondering whether this is safe, the answer is no.",
+   "archivo": "c2ad5ba53bd42c15.mp3",
+   "ms": 4944
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "We're still live. The racers, hearts in their mouths. The audience, drinks in their hands.",
+   "archivo": "afdda6da5fd7bcfb.mp3",
+   "ms": 4992
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Telemetry says they're going very fast. Thank you, telemetry.",
+   "archivo": "0527e9f3eee203b2.mp3",
+   "ms": 3408
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "A lovely race. Shame only one of you will get paid. And it won't be you.",
+   "archivo": "0e1795a46824f416.mp3",
+   "ms": 4008
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Rook Varela",
+   "texto": "The bookmakers' favorite is Rook Varela. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "47613bdd5becf873.mp3",
+   "ms": 5880
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Rook Varela",
+   "texto": "The odds are clear: Rook Varela, known in the paddock as the Mole, starts as the favorite.",
+   "archivo": "ae7665c5a2900c70.mp3",
+   "ms": 4992
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Rook Varela",
+   "texto": "And the longest odds are on Rook Varela. If they win, you retire. If not, the usual.",
+   "archivo": "23dfdcd2ed7d58a1.mp3",
+   "ms": 4680
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Rook Varela",
+   "texto": "For those who live on the edge, Rook Varela, the Mole, pays what nobody else dares to. There must be a reason.",
+   "archivo": "55ba297a30299746.mp3",
+   "ms": 6096
+  },
+  {
+   "evento": "lider",
+   "piloto": "Rook Varela",
+   "texto": "Rook Varela takes the lead. And the cantina is on its feet.",
+   "archivo": "489f965d8f5322a0.mp3",
+   "ms": 3288
+  },
+  {
+   "evento": "lider",
+   "piloto": "Rook Varela",
+   "texto": "New leader: Rook Varela. The Mole is running the race, for now at least.",
+   "archivo": "6ebc5252e6e1adbb.mp3",
+   "ms": 4008
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Rook Varela",
+   "texto": "Rook Varela overtakes. Clean, fast and without asking permission.",
+   "archivo": "78ceb6af06057ab2.mp3",
+   "ms": 3624
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Rook Varela",
+   "texto": "Watch Rook Varela, going through a gap that wasn't there. The Mole means business.",
+   "archivo": "7e10dc830d1cdfcc.mp3",
+   "ms": 4560
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Rook Varela",
+   "texto": "The bell. Final lap, and Rook Varela is in front.",
+   "archivo": "8a1f3cfdccce5d54.mp3",
+   "ms": 2760
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Rook Varela",
+   "texto": "Final lap. Rook Varela leads, and the Mole won't give anything away.",
+   "archivo": "ea8241f41e560ef2.mp3",
+   "ms": 3792
+  },
+  {
+   "evento": "gana",
+   "piloto": "Rook Varela",
+   "texto": "Checkered flag. Rook Varela wins. Some celebrate, and most of you pay.",
+   "archivo": "62b2dffa0891f868.mp3",
+   "ms": 3912
+  },
+  {
+   "evento": "gana",
+   "piloto": "Rook Varela",
+   "texto": "Rook Varela crosses the line first. The Mole takes the race, and some of you take a beating.",
+   "archivo": "d1b6b7236fdcdd80.mp3",
+   "ms": 5112
+  },
+  {
+   "evento": "gana",
+   "piloto": "Rook Varela",
+   "texto": "Victory for Rook Varela. The odds said so, or didn't, depending on your bet.",
+   "archivo": "55d6e6d13d338774.mp3",
+   "ms": 4224
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Nia Calder",
+   "texto": "The bookmakers' favorite is Nia Calder. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "d5295c8cd68a24ab.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Nia Calder",
+   "texto": "The odds are clear: Nia Calder, known in the paddock as Spark, starts as the favorite.",
+   "archivo": "c29aa8e523c6f1bf.mp3",
+   "ms": 4776
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Nia Calder",
+   "texto": "And the longest odds are on Nia Calder. If they win, you retire. If not, the usual.",
+   "archivo": "6ee641d604d96b48.mp3",
+   "ms": 4608
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Nia Calder",
+   "texto": "For those who live on the edge, Nia Calder, Spark, pays what nobody else dares to. There must be a reason.",
+   "archivo": "436da502d511b647.mp3",
+   "ms": 5880
+  },
+  {
+   "evento": "lider",
+   "piloto": "Nia Calder",
+   "texto": "Nia Calder takes the lead. And the cantina is on its feet.",
+   "archivo": "0b55a5941f8d3b64.mp3",
+   "ms": 3240
+  },
+  {
+   "evento": "lider",
+   "piloto": "Nia Calder",
+   "texto": "New leader: Nia Calder. Spark is running the race, for now at least.",
+   "archivo": "9ff5847912c6dc39.mp3",
+   "ms": 3792
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Nia Calder",
+   "texto": "Nia Calder overtakes. Clean, fast and without asking permission.",
+   "archivo": "0c88a97ce514ed36.mp3",
+   "ms": 3576
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Nia Calder",
+   "texto": "Watch Nia Calder, going through a gap that wasn't there. Spark means business.",
+   "archivo": "69a299084d9633dc.mp3",
+   "ms": 4344
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Nia Calder",
+   "texto": "The bell. Final lap, and Nia Calder is in front.",
+   "archivo": "b233a0af4d3aac76.mp3",
+   "ms": 2688
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Nia Calder",
+   "texto": "Final lap. Nia Calder leads, and Spark won't give anything away.",
+   "archivo": "c57e8dc301464d1f.mp3",
+   "ms": 3576
+  },
+  {
+   "evento": "gana",
+   "piloto": "Nia Calder",
+   "texto": "Checkered flag. Nia Calder wins. Some celebrate, and most of you pay.",
+   "archivo": "36327d984f584690.mp3",
+   "ms": 3840
+  },
+  {
+   "evento": "gana",
+   "piloto": "Nia Calder",
+   "texto": "Nia Calder crosses the line first. Spark takes the race, and some of you take a beating.",
+   "archivo": "73ed7f8206a38a8c.mp3",
+   "ms": 4872
+  },
+  {
+   "evento": "gana",
+   "piloto": "Nia Calder",
+   "texto": "Victory for Nia Calder. The odds said so, or didn't, depending on your bet.",
+   "archivo": "2f59200c7f307aa9.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Brann Okafor",
+   "texto": "The bookmakers' favorite is Brann Okafor. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "e143a10a4c608082.mp3",
+   "ms": 5928
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Brann Okafor",
+   "texto": "The odds are clear: Brann Okafor, known in the paddock as the Hammer, starts as the favorite.",
+   "archivo": "c51de931f64fbdf9.mp3",
+   "ms": 5160
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Brann Okafor",
+   "texto": "And the longest odds are on Brann Okafor. If they win, you retire. If not, the usual.",
+   "archivo": "245a7924ebe5c112.mp3",
+   "ms": 4728
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Brann Okafor",
+   "texto": "For those who live on the edge, Brann Okafor, the Hammer, pays what nobody else dares to. There must be a reason.",
+   "archivo": "560bfee8fea2877c.mp3",
+   "ms": 6264
+  },
+  {
+   "evento": "lider",
+   "piloto": "Brann Okafor",
+   "texto": "Brann Okafor takes the lead. And the cantina is on its feet.",
+   "archivo": "e5b9da9a3c6a3702.mp3",
+   "ms": 3336
+  },
+  {
+   "evento": "lider",
+   "piloto": "Brann Okafor",
+   "texto": "New leader: Brann Okafor. The Hammer is running the race, for now at least.",
+   "archivo": "d2c006ae661ad848.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Brann Okafor",
+   "texto": "Brann Okafor overtakes. Clean, fast and without asking permission.",
+   "archivo": "1bbf68095d22491c.mp3",
+   "ms": 3672
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Brann Okafor",
+   "texto": "Watch Brann Okafor, going through a gap that wasn't there. The Hammer means business.",
+   "archivo": "770ea24d66674839.mp3",
+   "ms": 4728
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Brann Okafor",
+   "texto": "The bell. Final lap, and Brann Okafor is in front.",
+   "archivo": "5a74bcb1336887ba.mp3",
+   "ms": 2808
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Brann Okafor",
+   "texto": "Final lap. Brann Okafor leads, and the Hammer won't give anything away.",
+   "archivo": "0858a9ec89193322.mp3",
+   "ms": 3960
+  },
+  {
+   "evento": "gana",
+   "piloto": "Brann Okafor",
+   "texto": "Checkered flag. Brann Okafor wins. Some celebrate, and most of you pay.",
+   "archivo": "beae7adc9121ef5c.mp3",
+   "ms": 3960
+  },
+  {
+   "evento": "gana",
+   "piloto": "Brann Okafor",
+   "texto": "Brann Okafor crosses the line first. The Hammer takes the race, and some of you take a beating.",
+   "archivo": "f17b0e40eedc6297.mp3",
+   "ms": 5256
+  },
+  {
+   "evento": "gana",
+   "piloto": "Brann Okafor",
+   "texto": "Victory for Brann Okafor. The odds said so, or didn't, depending on your bet.",
+   "archivo": "787269d960d539b4.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Sela Moru",
+   "texto": "The bookmakers' favorite is Sela Moru. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "8e500ec32d25e291.mp3",
+   "ms": 5760
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Sela Moru",
+   "texto": "The odds are clear: Sela Moru, known in the paddock as the Widow, starts as the favorite.",
+   "archivo": "ee835e1b4e77d41f.mp3",
+   "ms": 4944
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Sela Moru",
+   "texto": "And the longest odds are on Sela Moru. If they win, you retire. If not, the usual.",
+   "archivo": "9dd064810bc5932c.mp3",
+   "ms": 4560
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Sela Moru",
+   "texto": "For those who live on the edge, Sela Moru, the Widow, pays what nobody else dares to. There must be a reason.",
+   "archivo": "15eb1565de74e5f7.mp3",
+   "ms": 6024
+  },
+  {
+   "evento": "lider",
+   "piloto": "Sela Moru",
+   "texto": "Sela Moru takes the lead. And the cantina is on its feet.",
+   "archivo": "06a1d0ab1878d813.mp3",
+   "ms": 3192
+  },
+  {
+   "evento": "lider",
+   "piloto": "Sela Moru",
+   "texto": "New leader: Sela Moru. The Widow is running the race, for now at least.",
+   "archivo": "9b15791c24320e83.mp3",
+   "ms": 3960
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Sela Moru",
+   "texto": "Sela Moru overtakes. Clean, fast and without asking permission.",
+   "archivo": "90ac36952e32aa9f.mp3",
+   "ms": 3528
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Sela Moru",
+   "texto": "Watch Sela Moru, going through a gap that wasn't there. The Widow means business.",
+   "archivo": "34ed878ebe9912fc.mp3",
+   "ms": 4488
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Sela Moru",
+   "texto": "The bell. Final lap, and Sela Moru is in front.",
+   "archivo": "bb4e04cf4161bc83.mp3",
+   "ms": 2640
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Sela Moru",
+   "texto": "Final lap. Sela Moru leads, and the Widow won't give anything away.",
+   "archivo": "d8560256ab05117b.mp3",
+   "ms": 3720
+  },
+  {
+   "evento": "gana",
+   "piloto": "Sela Moru",
+   "texto": "Checkered flag. Sela Moru wins. Some celebrate, and most of you pay.",
+   "archivo": "fcc9d0272255e3c6.mp3",
+   "ms": 3792
+  },
+  {
+   "evento": "gana",
+   "piloto": "Sela Moru",
+   "texto": "Sela Moru crosses the line first. The Widow takes the race, and some of you take a beating.",
+   "archivo": "d66f7b429bff59d1.mp3",
+   "ms": 5064
+  },
+  {
+   "evento": "gana",
+   "piloto": "Sela Moru",
+   "texto": "Victory for Sela Moru. The odds said so, or didn't, depending on your bet.",
+   "archivo": "75fb7b38989a8db9.mp3",
+   "ms": 4104
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Tobi Ferro",
+   "texto": "The bookmakers' favorite is Tobi Ferro. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "fd33784528d1ff98.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Tobi Ferro",
+   "texto": "The odds are clear: Tobi Ferro, known in the paddock as Nuts, starts as the favorite.",
+   "archivo": "f73f1ecc58a73770.mp3",
+   "ms": 4728
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Tobi Ferro",
+   "texto": "And the longest odds are on Tobi Ferro. If they win, you retire. If not, the usual.",
+   "archivo": "65d633c1475f3dd9.mp3",
+   "ms": 4608
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Tobi Ferro",
+   "texto": "For those who live on the edge, Tobi Ferro, Nuts, pays what nobody else dares to. There must be a reason.",
+   "archivo": "e4737cbc55adb67c.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "lider",
+   "piloto": "Tobi Ferro",
+   "texto": "Tobi Ferro takes the lead. And the cantina is on its feet.",
+   "archivo": "424b4d2a67d3cb49.mp3",
+   "ms": 3240
+  },
+  {
+   "evento": "lider",
+   "piloto": "Tobi Ferro",
+   "texto": "New leader: Tobi Ferro. Nuts is running the race, for now at least.",
+   "archivo": "c968b74439164b0b.mp3",
+   "ms": 3720
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Tobi Ferro",
+   "texto": "Tobi Ferro overtakes. Clean, fast and without asking permission.",
+   "archivo": "2e644c403eb48528.mp3",
+   "ms": 3576
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Tobi Ferro",
+   "texto": "Watch Tobi Ferro, going through a gap that wasn't there. Nuts means business.",
+   "archivo": "1e40263b3e3d8461.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Tobi Ferro",
+   "texto": "The bell. Final lap, and Tobi Ferro is in front.",
+   "archivo": "87d052b0a192708a.mp3",
+   "ms": 2688
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Tobi Ferro",
+   "texto": "Final lap. Tobi Ferro leads, and Nuts won't give anything away.",
+   "archivo": "fedd7f137093d2d9.mp3",
+   "ms": 3528
+  },
+  {
+   "evento": "gana",
+   "piloto": "Tobi Ferro",
+   "texto": "Checkered flag. Tobi Ferro wins. Some celebrate, and most of you pay.",
+   "archivo": "5842803e053b7664.mp3",
+   "ms": 3840
+  },
+  {
+   "evento": "gana",
+   "piloto": "Tobi Ferro",
+   "texto": "Tobi Ferro crosses the line first. Nuts takes the race, and some of you take a beating.",
+   "archivo": "b3af80e0e55dfb32.mp3",
+   "ms": 4824
+  },
+  {
+   "evento": "gana",
+   "piloto": "Tobi Ferro",
+   "texto": "Victory for Tobi Ferro. The odds said so, or didn't, depending on your bet.",
+   "archivo": "87dbf865056483cc.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Ilya Dross",
+   "texto": "The bookmakers' favorite is Ilya Dross. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "9f46f9fe178c8131.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Ilya Dross",
+   "texto": "The odds are clear: Ilya Dross, known in the paddock as the Fox, starts as the favorite.",
+   "archivo": "3ac0c813e35847dd.mp3",
+   "ms": 4872
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Ilya Dross",
+   "texto": "And the longest odds are on Ilya Dross. If they win, you retire. If not, the usual.",
+   "archivo": "3812f0893fb43869.mp3",
+   "ms": 4608
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Ilya Dross",
+   "texto": "For those who live on the edge, Ilya Dross, the Fox, pays what nobody else dares to. There must be a reason.",
+   "archivo": "2b223467003f1ce7.mp3",
+   "ms": 5976
+  },
+  {
+   "evento": "lider",
+   "piloto": "Ilya Dross",
+   "texto": "Ilya Dross takes the lead. And the cantina is on its feet.",
+   "archivo": "b39aff0bd82295a1.mp3",
+   "ms": 3240
+  },
+  {
+   "evento": "lider",
+   "piloto": "Ilya Dross",
+   "texto": "New leader: Ilya Dross. The Fox is running the race, for now at least.",
+   "archivo": "1c6911b5bc740bbe.mp3",
+   "ms": 3912
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Ilya Dross",
+   "texto": "Ilya Dross overtakes. Clean, fast and without asking permission.",
+   "archivo": "ffa359b719e88e07.mp3",
+   "ms": 3576
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Ilya Dross",
+   "texto": "Watch Ilya Dross, going through a gap that wasn't there. The Fox means business.",
+   "archivo": "c488e4842e8b60e4.mp3",
+   "ms": 4440
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Ilya Dross",
+   "texto": "The bell. Final lap, and Ilya Dross is in front.",
+   "archivo": "2f6a50a3e300289b.mp3",
+   "ms": 2688
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Ilya Dross",
+   "texto": "Final lap. Ilya Dross leads, and the Fox won't give anything away.",
+   "archivo": "cbbd4cf077c6fecb.mp3",
+   "ms": 3672
+  },
+  {
+   "evento": "gana",
+   "piloto": "Ilya Dross",
+   "texto": "Checkered flag. Ilya Dross wins. Some celebrate, and most of you pay.",
+   "archivo": "59acb7cfd9409804.mp3",
+   "ms": 3840
+  },
+  {
+   "evento": "gana",
+   "piloto": "Ilya Dross",
+   "texto": "Ilya Dross crosses the line first. The Fox takes the race, and some of you take a beating.",
+   "archivo": "f37f9d400dbd5616.mp3",
+   "ms": 4992
+  },
+  {
+   "evento": "gana",
+   "piloto": "Ilya Dross",
+   "texto": "Victory for Ilya Dross. The odds said so, or didn't, depending on your bet.",
+   "archivo": "e4a78feb8373c113.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Mara Quist",
+   "texto": "The bookmakers' favorite is Mara Quist. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "e930169b10918d59.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Mara Quist",
+   "texto": "The odds are clear: Mara Quist, known in the paddock as Firecracker, starts as the favorite.",
+   "archivo": "a1e4de39a643a921.mp3",
+   "ms": 5112
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Mara Quist",
+   "texto": "And the longest odds are on Mara Quist. If they win, you retire. If not, the usual.",
+   "archivo": "b00aff3dfed57927.mp3",
+   "ms": 4608
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Mara Quist",
+   "texto": "For those who live on the edge, Mara Quist, Firecracker, pays what nobody else dares to. There must be a reason.",
+   "archivo": "a0cfd2974d181eb2.mp3",
+   "ms": 6192
+  },
+  {
+   "evento": "lider",
+   "piloto": "Mara Quist",
+   "texto": "Mara Quist takes the lead. And the cantina is on its feet.",
+   "archivo": "064aab7bad65db45.mp3",
+   "ms": 3240
+  },
+  {
+   "evento": "lider",
+   "piloto": "Mara Quist",
+   "texto": "New leader: Mara Quist. Firecracker is running the race, for now at least.",
+   "archivo": "16ebb05f5b083083.mp3",
+   "ms": 4104
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Mara Quist",
+   "texto": "Mara Quist overtakes. Clean, fast and without asking permission.",
+   "archivo": "c8747a683559a7d7.mp3",
+   "ms": 3576
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Mara Quist",
+   "texto": "Watch Mara Quist, going through a gap that wasn't there. Firecracker means business.",
+   "archivo": "d7e5d1a6f825f812.mp3",
+   "ms": 4680
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Mara Quist",
+   "texto": "The bell. Final lap, and Mara Quist is in front.",
+   "archivo": "74bf956790952688.mp3",
+   "ms": 2688
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Mara Quist",
+   "texto": "Final lap. Mara Quist leads, and Firecracker won't give anything away.",
+   "archivo": "561633a5b30adae0.mp3",
+   "ms": 3912
+  },
+  {
+   "evento": "gana",
+   "piloto": "Mara Quist",
+   "texto": "Checkered flag. Mara Quist wins. Some celebrate, and most of you pay.",
+   "archivo": "1ba56a39b380b8d2.mp3",
+   "ms": 3840
+  },
+  {
+   "evento": "gana",
+   "piloto": "Mara Quist",
+   "texto": "Mara Quist crosses the line first. Firecracker takes the race, and some of you take a beating.",
+   "archivo": "a685f5078c9ca74b.mp3",
+   "ms": 5208
+  },
+  {
+   "evento": "gana",
+   "piloto": "Mara Quist",
+   "texto": "Victory for Mara Quist. The odds said so, or didn't, depending on your bet.",
+   "archivo": "78a04c15b464078b.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Juno Teske",
+   "texto": "The bookmakers' favorite is Juno Teske. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "d2dcd726bcae2c46.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Juno Teske",
+   "texto": "The odds are clear: Juno Teske, known in the paddock as the Hyena, starts as the favorite.",
+   "archivo": "65f0582fb88f17e4.mp3",
+   "ms": 4992
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Juno Teske",
+   "texto": "And the longest odds are on Juno Teske. If they win, you retire. If not, the usual.",
+   "archivo": "60ca1653df7f7ccc.mp3",
+   "ms": 4608
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Juno Teske",
+   "texto": "For those who live on the edge, Juno Teske, the Hyena, pays what nobody else dares to. There must be a reason.",
+   "archivo": "3b0a8469503329a1.mp3",
+   "ms": 6096
+  },
+  {
+   "evento": "lider",
+   "piloto": "Juno Teske",
+   "texto": "Juno Teske takes the lead. And the cantina is on its feet.",
+   "archivo": "75608b19b2d5dd00.mp3",
+   "ms": 3240
+  },
+  {
+   "evento": "lider",
+   "piloto": "Juno Teske",
+   "texto": "New leader: Juno Teske. The Hyena is running the race, for now at least.",
+   "archivo": "2be967589945a2b2.mp3",
+   "ms": 4008
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Juno Teske",
+   "texto": "Juno Teske overtakes. Clean, fast and without asking permission.",
+   "archivo": "435500a0b7c0b954.mp3",
+   "ms": 3576
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Juno Teske",
+   "texto": "Watch Juno Teske, going through a gap that wasn't there. The Hyena means business.",
+   "archivo": "42ac421cd5f98243.mp3",
+   "ms": 4560
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Juno Teske",
+   "texto": "The bell. Final lap, and Juno Teske is in front.",
+   "archivo": "d1554c2e63e02815.mp3",
+   "ms": 2688
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Juno Teske",
+   "texto": "Final lap. Juno Teske leads, and the Hyena won't give anything away.",
+   "archivo": "2baf86fa9a9cc8b4.mp3",
+   "ms": 3792
+  },
+  {
+   "evento": "gana",
+   "piloto": "Juno Teske",
+   "texto": "Checkered flag. Juno Teske wins. Some celebrate, and most of you pay.",
+   "archivo": "1dbd110ea0808378.mp3",
+   "ms": 3840
+  },
+  {
+   "evento": "gana",
+   "piloto": "Juno Teske",
+   "texto": "Juno Teske crosses the line first. The Hyena takes the race, and some of you take a beating.",
+   "archivo": "9ae9dda4c732088c.mp3",
+   "ms": 5112
+  },
+  {
+   "evento": "gana",
+   "piloto": "Juno Teske",
+   "texto": "Victory for Juno Teske. The odds said so, or didn't, depending on your bet.",
+   "archivo": "69f7746a15a5b3cb.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Dag Holm",
+   "texto": "The bookmakers' favorite is Dag Holm. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "9ce3bf3efbc6a6e2.mp3",
+   "ms": 5712
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Dag Holm",
+   "texto": "The odds are clear: Dag Holm, known in the paddock as Slowpoke, starts as the favorite.",
+   "archivo": "11b416c8ab5e5819.mp3",
+   "ms": 4824
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Dag Holm",
+   "texto": "And the longest odds are on Dag Holm. If they win, you retire. If not, the usual.",
+   "archivo": "79b692d5aaeb64c6.mp3",
+   "ms": 4488
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Dag Holm",
+   "texto": "For those who live on the edge, Dag Holm, Slowpoke, pays what nobody else dares to. There must be a reason.",
+   "archivo": "2d22d4a508cebcd6.mp3",
+   "ms": 5928
+  },
+  {
+   "evento": "lider",
+   "piloto": "Dag Holm",
+   "texto": "Dag Holm takes the lead. And the cantina is on its feet.",
+   "archivo": "f1ec6c2d68fa2e2f.mp3",
+   "ms": 3144
+  },
+  {
+   "evento": "lider",
+   "piloto": "Dag Holm",
+   "texto": "New leader: Dag Holm. Slowpoke is running the race, for now at least.",
+   "archivo": "2837369cd883f03a.mp3",
+   "ms": 3840
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Dag Holm",
+   "texto": "Dag Holm overtakes. Clean, fast and without asking permission.",
+   "archivo": "b8ac6793d69dbf2d.mp3",
+   "ms": 3456
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Dag Holm",
+   "texto": "Watch Dag Holm, going through a gap that wasn't there. Slowpoke means business.",
+   "archivo": "24a8ebbdd276b51a.mp3",
+   "ms": 4392
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Dag Holm",
+   "texto": "The bell. Final lap, and Dag Holm is in front.",
+   "archivo": "a98af7145f266d40.mp3",
+   "ms": 2592
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Dag Holm",
+   "texto": "Final lap. Dag Holm leads, and Slowpoke won't give anything away.",
+   "archivo": "03413f1a61e1b954.mp3",
+   "ms": 3624
+  },
+  {
+   "evento": "gana",
+   "piloto": "Dag Holm",
+   "texto": "Checkered flag. Dag Holm wins. Some celebrate, and most of you pay.",
+   "archivo": "f0420ad4f18bc8c1.mp3",
+   "ms": 3720
+  },
+  {
+   "evento": "gana",
+   "piloto": "Dag Holm",
+   "texto": "Dag Holm crosses the line first. Slowpoke takes the race, and some of you take a beating.",
+   "archivo": "52b628cfc722e6fd.mp3",
+   "ms": 4944
+  },
+  {
+   "evento": "gana",
+   "piloto": "Dag Holm",
+   "texto": "Victory for Dag Holm. The odds said so, or didn't, depending on your bet.",
+   "archivo": "5a15a55435317c67.mp3",
+   "ms": 4056
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Vex Arrin",
+   "texto": "The bookmakers' favorite is Vex Arrin. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "2b817285836d32dc.mp3",
+   "ms": 5760
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Vex Arrin",
+   "texto": "The odds are clear: Vex Arrin, known in the paddock as Switchblade, starts as the favorite.",
+   "archivo": "eb0e45f5cb6e4e09.mp3",
+   "ms": 5064
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Vex Arrin",
+   "texto": "And the longest odds are on Vex Arrin. If they win, you retire. If not, the usual.",
+   "archivo": "444b3a7640fdf0f0.mp3",
+   "ms": 4560
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Vex Arrin",
+   "texto": "For those who live on the edge, Vex Arrin, Switchblade, pays what nobody else dares to. There must be a reason.",
+   "archivo": "5dc67f41419e7524.mp3",
+   "ms": 6144
+  },
+  {
+   "evento": "lider",
+   "piloto": "Vex Arrin",
+   "texto": "Vex Arrin takes the lead. And the cantina is on its feet.",
+   "archivo": "24b3a3b235f8bd63.mp3",
+   "ms": 3192
+  },
+  {
+   "evento": "lider",
+   "piloto": "Vex Arrin",
+   "texto": "New leader: Vex Arrin. Switchblade is running the race, for now at least.",
+   "archivo": "0dcf99e5735b47cc.mp3",
+   "ms": 4056
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Vex Arrin",
+   "texto": "Vex Arrin overtakes. Clean, fast and without asking permission.",
+   "archivo": "80a94f34f9a12d61.mp3",
+   "ms": 3528
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Vex Arrin",
+   "texto": "Watch Vex Arrin, going through a gap that wasn't there. Switchblade means business.",
+   "archivo": "18317f0dac7a48f1.mp3",
+   "ms": 4608
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Vex Arrin",
+   "texto": "The bell. Final lap, and Vex Arrin is in front.",
+   "archivo": "005b99b52654b81e.mp3",
+   "ms": 2640
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Vex Arrin",
+   "texto": "Final lap. Vex Arrin leads, and Switchblade won't give anything away.",
+   "archivo": "9213fd6eb14a49ac.mp3",
+   "ms": 3840
+  },
+  {
+   "evento": "gana",
+   "piloto": "Vex Arrin",
+   "texto": "Checkered flag. Vex Arrin wins. Some celebrate, and most of you pay.",
+   "archivo": "ad05a0464ff42142.mp3",
+   "ms": 3792
+  },
+  {
+   "evento": "gana",
+   "piloto": "Vex Arrin",
+   "texto": "Vex Arrin crosses the line first. Switchblade takes the race, and some of you take a beating.",
+   "archivo": "dea18437ae44c8d1.mp3",
+   "ms": 5160
+  },
+  {
+   "evento": "gana",
+   "piloto": "Vex Arrin",
+   "texto": "Victory for Vex Arrin. The odds said so, or didn't, depending on your bet.",
+   "archivo": "807cf1ef5a171191.mp3",
+   "ms": 4104
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Kai Benn",
+   "texto": "The bookmakers' favorite is Kai Benn. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "0f24567de377b5db.mp3",
+   "ms": 5712
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Kai Benn",
+   "texto": "The odds are clear: Kai Benn, known in the paddock as Gust, starts as the favorite.",
+   "archivo": "3ce504e18ac14cf4.mp3",
+   "ms": 4608
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Kai Benn",
+   "texto": "And the longest odds are on Kai Benn. If they win, you retire. If not, the usual.",
+   "archivo": "cff86c18f906a05b.mp3",
+   "ms": 4488
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Kai Benn",
+   "texto": "For those who live on the edge, Kai Benn, Gust, pays what nobody else dares to. There must be a reason.",
+   "archivo": "e6d8abb4db6f17fe.mp3",
+   "ms": 5712
+  },
+  {
+   "evento": "lider",
+   "piloto": "Kai Benn",
+   "texto": "Kai Benn takes the lead. And the cantina is on its feet.",
+   "archivo": "0a1f110eb264d22d.mp3",
+   "ms": 3144
+  },
+  {
+   "evento": "lider",
+   "piloto": "Kai Benn",
+   "texto": "New leader: Kai Benn. Gust is running the race, for now at least.",
+   "archivo": "e4eab6790c64386e.mp3",
+   "ms": 3624
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Kai Benn",
+   "texto": "Kai Benn overtakes. Clean, fast and without asking permission.",
+   "archivo": "399cf9ac9cb456bb.mp3",
+   "ms": 3456
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Kai Benn",
+   "texto": "Watch Kai Benn, going through a gap that wasn't there. Gust means business.",
+   "archivo": "271a82bef84b2d87.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Kai Benn",
+   "texto": "The bell. Final lap, and Kai Benn is in front.",
+   "archivo": "1a1dc3ce37c7d6a4.mp3",
+   "ms": 2592
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Kai Benn",
+   "texto": "Final lap. Kai Benn leads, and Gust won't give anything away.",
+   "archivo": "fd8f834a7279d084.mp3",
+   "ms": 3408
+  },
+  {
+   "evento": "gana",
+   "piloto": "Kai Benn",
+   "texto": "Checkered flag. Kai Benn wins. Some celebrate, and most of you pay.",
+   "archivo": "b0af54af37b0f559.mp3",
+   "ms": 3720
+  },
+  {
+   "evento": "gana",
+   "piloto": "Kai Benn",
+   "texto": "Kai Benn crosses the line first. Gust takes the race, and some of you take a beating.",
+   "archivo": "7167bacd60b8cdde.mp3",
+   "ms": 4728
+  },
+  {
+   "evento": "gana",
+   "piloto": "Kai Benn",
+   "texto": "Victory for Kai Benn. The odds said so, or didn't, depending on your bet.",
+   "archivo": "9385781281adcfe3.mp3",
+   "ms": 4056
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Oona Pell",
+   "texto": "The bookmakers' favorite is Oona Pell. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "c093b05d7d8eb3be.mp3",
+   "ms": 5760
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Oona Pell",
+   "texto": "The odds are clear: Oona Pell, known in the paddock as the Silent, starts as the favorite.",
+   "archivo": "caff954bcbe3dcd7.mp3",
+   "ms": 4992
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Oona Pell",
+   "texto": "And the longest odds are on Oona Pell. If they win, you retire. If not, the usual.",
+   "archivo": "825fc209b0598a94.mp3",
+   "ms": 4560
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Oona Pell",
+   "texto": "For those who live on the edge, Oona Pell, the Silent, pays what nobody else dares to. There must be a reason.",
+   "archivo": "22868982eb0c84f0.mp3",
+   "ms": 6096
+  },
+  {
+   "evento": "lider",
+   "piloto": "Oona Pell",
+   "texto": "Oona Pell takes the lead. And the cantina is on its feet.",
+   "archivo": "31b478c6bbc6f89c.mp3",
+   "ms": 3192
+  },
+  {
+   "evento": "lider",
+   "piloto": "Oona Pell",
+   "texto": "New leader: Oona Pell. The Silent is running the race, for now at least.",
+   "archivo": "b9bd926f1f855e29.mp3",
+   "ms": 4008
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Oona Pell",
+   "texto": "Oona Pell overtakes. Clean, fast and without asking permission.",
+   "archivo": "dfe08ec4e4cae180.mp3",
+   "ms": 3528
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Oona Pell",
+   "texto": "Watch Oona Pell, going through a gap that wasn't there. The Silent means business.",
+   "archivo": "27a264cd59d38521.mp3",
+   "ms": 4560
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Oona Pell",
+   "texto": "The bell. Final lap, and Oona Pell is in front.",
+   "archivo": "bd180931b322bf5e.mp3",
+   "ms": 2640
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Oona Pell",
+   "texto": "Final lap. Oona Pell leads, and the Silent won't give anything away.",
+   "archivo": "150219f49ef3c615.mp3",
+   "ms": 3792
+  },
+  {
+   "evento": "gana",
+   "piloto": "Oona Pell",
+   "texto": "Checkered flag. Oona Pell wins. Some celebrate, and most of you pay.",
+   "archivo": "951443ec8df95ba9.mp3",
+   "ms": 3792
+  },
+  {
+   "evento": "gana",
+   "piloto": "Oona Pell",
+   "texto": "Oona Pell crosses the line first. The Silent takes the race, and some of you take a beating.",
+   "archivo": "f89010a76e5727d6.mp3",
+   "ms": 5112
+  },
+  {
+   "evento": "gana",
+   "piloto": "Oona Pell",
+   "texto": "Victory for Oona Pell. The odds said so, or didn't, depending on your bet.",
+   "archivo": "aad49ed2be992251.mp3",
+   "ms": 4104
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Cass Ridley",
+   "texto": "The bookmakers' favorite is Cass Ridley. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "2ee8db7c9054fe47.mp3",
+   "ms": 5880
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Cass Ridley",
+   "texto": "The odds are clear: Cass Ridley, known in the paddock as the Limp, starts as the favorite.",
+   "archivo": "f49871c6527bb3ec.mp3",
+   "ms": 4992
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Cass Ridley",
+   "texto": "And the longest odds are on Cass Ridley. If they win, you retire. If not, the usual.",
+   "archivo": "80aa034f1239c5e6.mp3",
+   "ms": 4680
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Cass Ridley",
+   "texto": "For those who live on the edge, Cass Ridley, the Limp, pays what nobody else dares to. There must be a reason.",
+   "archivo": "7914ecf662c81dd9.mp3",
+   "ms": 6096
+  },
+  {
+   "evento": "lider",
+   "piloto": "Cass Ridley",
+   "texto": "Cass Ridley takes the lead. And the cantina is on its feet.",
+   "archivo": "b1c52dfc5a907745.mp3",
+   "ms": 3288
+  },
+  {
+   "evento": "lider",
+   "piloto": "Cass Ridley",
+   "texto": "New leader: Cass Ridley. The Limp is running the race, for now at least.",
+   "archivo": "8d6ff5b3d0d3da6e.mp3",
+   "ms": 4008
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Cass Ridley",
+   "texto": "Cass Ridley overtakes. Clean, fast and without asking permission.",
+   "archivo": "8a931d20a6ee6b14.mp3",
+   "ms": 3624
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Cass Ridley",
+   "texto": "Watch Cass Ridley, going through a gap that wasn't there. The Limp means business.",
+   "archivo": "f8b9e3bd23d777ed.mp3",
+   "ms": 4560
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Cass Ridley",
+   "texto": "The bell. Final lap, and Cass Ridley is in front.",
+   "archivo": "ad4381108e078d87.mp3",
+   "ms": 2760
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Cass Ridley",
+   "texto": "Final lap. Cass Ridley leads, and the Limp won't give anything away.",
+   "archivo": "618c403d54b13c88.mp3",
+   "ms": 3792
+  },
+  {
+   "evento": "gana",
+   "piloto": "Cass Ridley",
+   "texto": "Checkered flag. Cass Ridley wins. Some celebrate, and most of you pay.",
+   "archivo": "ea8894aa66e7c118.mp3",
+   "ms": 3912
+  },
+  {
+   "evento": "gana",
+   "piloto": "Cass Ridley",
+   "texto": "Cass Ridley crosses the line first. The Limp takes the race, and some of you take a beating.",
+   "archivo": "7d07ecbccf6f78b1.mp3",
+   "ms": 5112
+  },
+  {
+   "evento": "gana",
+   "piloto": "Cass Ridley",
+   "texto": "Victory for Cass Ridley. The odds said so, or didn't, depending on your bet.",
+   "archivo": "522bc5f19b7bee2e.mp3",
+   "ms": 4224
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Zia Okon",
+   "texto": "The bookmakers' favorite is Zia Okon. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "140b900cf5ad7f9d.mp3",
+   "ms": 5712
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Zia Okon",
+   "texto": "The odds are clear: Zia Okon, known in the paddock as Wasp, starts as the favorite.",
+   "archivo": "ee2133378eed82ec.mp3",
+   "ms": 4608
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Zia Okon",
+   "texto": "And the longest odds are on Zia Okon. If they win, you retire. If not, the usual.",
+   "archivo": "6d20bb3ca9d7b7eb.mp3",
+   "ms": 4488
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Zia Okon",
+   "texto": "For those who live on the edge, Zia Okon, Wasp, pays what nobody else dares to. There must be a reason.",
+   "archivo": "a89298681ffca321.mp3",
+   "ms": 5712
+  },
+  {
+   "evento": "lider",
+   "piloto": "Zia Okon",
+   "texto": "Zia Okon takes the lead. And the cantina is on its feet.",
+   "archivo": "a27d1f2d19dd2fd5.mp3",
+   "ms": 3144
+  },
+  {
+   "evento": "lider",
+   "piloto": "Zia Okon",
+   "texto": "New leader: Zia Okon. Wasp is running the race, for now at least.",
+   "archivo": "4ce7a4293f68cc15.mp3",
+   "ms": 3624
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Zia Okon",
+   "texto": "Zia Okon overtakes. Clean, fast and without asking permission.",
+   "archivo": "5afd3e0866dd02f5.mp3",
+   "ms": 3456
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Zia Okon",
+   "texto": "Watch Zia Okon, going through a gap that wasn't there. Wasp means business.",
+   "archivo": "fd3e429186b9c207.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Zia Okon",
+   "texto": "The bell. Final lap, and Zia Okon is in front.",
+   "archivo": "60801bf87d449163.mp3",
+   "ms": 2592
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Zia Okon",
+   "texto": "Final lap. Zia Okon leads, and Wasp won't give anything away.",
+   "archivo": "1b6d234829580fa3.mp3",
+   "ms": 3408
+  },
+  {
+   "evento": "gana",
+   "piloto": "Zia Okon",
+   "texto": "Checkered flag. Zia Okon wins. Some celebrate, and most of you pay.",
+   "archivo": "c2eeb3b80042b830.mp3",
+   "ms": 3720
+  },
+  {
+   "evento": "gana",
+   "piloto": "Zia Okon",
+   "texto": "Zia Okon crosses the line first. Wasp takes the race, and some of you take a beating.",
+   "archivo": "b19cece9b46c649a.mp3",
+   "ms": 4728
+  },
+  {
+   "evento": "gana",
+   "piloto": "Zia Okon",
+   "texto": "Victory for Zia Okon. The odds said so, or didn't, depending on your bet.",
+   "archivo": "48377d11e7290d71.mp3",
+   "ms": 4056
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Hector Lau",
+   "texto": "The bookmakers' favorite is Hector Lau. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "1d75881938acf167.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Hector Lau",
+   "texto": "The odds are clear: Hector Lau, known in the paddock as the Old Man, starts as the favorite.",
+   "archivo": "2ca95092c1ff4add.mp3",
+   "ms": 5112
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Hector Lau",
+   "texto": "And the longest odds are on Hector Lau. If they win, you retire. If not, the usual.",
+   "archivo": "59962d9934d6f588.mp3",
+   "ms": 4608
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Hector Lau",
+   "texto": "For those who live on the edge, Hector Lau, the Old Man, pays what nobody else dares to. There must be a reason.",
+   "archivo": "021c196615e909b4.mp3",
+   "ms": 6192
+  },
+  {
+   "evento": "lider",
+   "piloto": "Hector Lau",
+   "texto": "Hector Lau takes the lead. And the cantina is on its feet.",
+   "archivo": "0a98692763151e7e.mp3",
+   "ms": 3240
+  },
+  {
+   "evento": "lider",
+   "piloto": "Hector Lau",
+   "texto": "New leader: Hector Lau. The Old Man is running the race, for now at least.",
+   "archivo": "1f77d28d84a5d59d.mp3",
+   "ms": 4104
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Hector Lau",
+   "texto": "Hector Lau overtakes. Clean, fast and without asking permission.",
+   "archivo": "7232d1354fdc2fff.mp3",
+   "ms": 3576
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Hector Lau",
+   "texto": "Watch Hector Lau, going through a gap that wasn't there. The Old Man means business.",
+   "archivo": "9d1f8ca46f62d7aa.mp3",
+   "ms": 4680
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Hector Lau",
+   "texto": "The bell. Final lap, and Hector Lau is in front.",
+   "archivo": "9f800cd788bc7946.mp3",
+   "ms": 2688
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Hector Lau",
+   "texto": "Final lap. Hector Lau leads, and the Old Man won't give anything away.",
+   "archivo": "7265c94246e3656b.mp3",
+   "ms": 3912
+  },
+  {
+   "evento": "gana",
+   "piloto": "Hector Lau",
+   "texto": "Checkered flag. Hector Lau wins. Some celebrate, and most of you pay.",
+   "archivo": "f1d3beff074e43dc.mp3",
+   "ms": 3840
+  },
+  {
+   "evento": "gana",
+   "piloto": "Hector Lau",
+   "texto": "Hector Lau crosses the line first. The Old Man takes the race, and some of you take a beating.",
+   "archivo": "b8b0688ca803ea6c.mp3",
+   "ms": 5208
+  },
+  {
+   "evento": "gana",
+   "piloto": "Hector Lau",
+   "texto": "Victory for Hector Lau. The odds said so, or didn't, depending on your bet.",
+   "archivo": "28fcfcd1536e45a9.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Lin Sorrow",
+   "texto": "The bookmakers' favorite is Lin Sorrow. The machines pay so little it's almost embarrassing to back them.",
+   "archivo": "379ed5f5ecabe9fb.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Lin Sorrow",
+   "texto": "The odds are clear: Lin Sorrow, known in the paddock as the Shadow, starts as the favorite.",
+   "archivo": "12c01cbe8365e326.mp3",
+   "ms": 5064
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Lin Sorrow",
+   "texto": "And the longest odds are on Lin Sorrow. If they win, you retire. If not, the usual.",
+   "archivo": "7a2199c605eb1793.mp3",
+   "ms": 4608
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Lin Sorrow",
+   "texto": "For those who live on the edge, Lin Sorrow, the Shadow, pays what nobody else dares to. There must be a reason.",
+   "archivo": "899948bd8bbde211.mp3",
+   "ms": 6144
+  },
+  {
+   "evento": "lider",
+   "piloto": "Lin Sorrow",
+   "texto": "Lin Sorrow takes the lead. And the cantina is on its feet.",
+   "archivo": "50fbff2b2f7988ac.mp3",
+   "ms": 3240
+  },
+  {
+   "evento": "lider",
+   "piloto": "Lin Sorrow",
+   "texto": "New leader: Lin Sorrow. The Shadow is running the race, for now at least.",
+   "archivo": "a4f73c7f8dd5228a.mp3",
+   "ms": 4056
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Lin Sorrow",
+   "texto": "Lin Sorrow overtakes. Clean, fast and without asking permission.",
+   "archivo": "d7bbb361bcf495fa.mp3",
+   "ms": 3576
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Lin Sorrow",
+   "texto": "Watch Lin Sorrow, going through a gap that wasn't there. The Shadow means business.",
+   "archivo": "0ddf46f5a555fcc8.mp3",
+   "ms": 4608
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Lin Sorrow",
+   "texto": "The bell. Final lap, and Lin Sorrow is in front.",
+   "archivo": "d513f828110b0c8f.mp3",
+   "ms": 2688
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Lin Sorrow",
+   "texto": "Final lap. Lin Sorrow leads, and the Shadow won't give anything away.",
+   "archivo": "88cc1e2b1ba3dc08.mp3",
+   "ms": 3840
+  },
+  {
+   "evento": "gana",
+   "piloto": "Lin Sorrow",
+   "texto": "Checkered flag. Lin Sorrow wins. Some celebrate, and most of you pay.",
+   "archivo": "c8e452e4d23d31aa.mp3",
+   "ms": 3840
+  },
+  {
+   "evento": "gana",
+   "piloto": "Lin Sorrow",
+   "texto": "Lin Sorrow crosses the line first. The Shadow takes the race, and some of you take a beating.",
+   "archivo": "06a3bdf1c8bed4c7.mp3",
+   "ms": 5160
+  },
+  {
+   "evento": "gana",
+   "piloto": "Lin Sorrow",
+   "texto": "Victory for Lin Sorrow. The odds said so, or didn't, depending on your bet.",
+   "archivo": "6912fc44520f60fd.mp3",
+   "ms": 4176
+  }
+ ]
+}

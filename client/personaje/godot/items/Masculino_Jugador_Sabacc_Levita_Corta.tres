@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Jugador_Sabacc_Levita_Corta"
+cuerpo = "Masculino"
+slot = "Capa"
+nodo_malla = "Masculino_Jugador_Sabacc_Levita_Corta"
+escena_suelta = "res://personaje/exportados/prendas/Masculino/Jugador_Sabacc_Levita_Corta.glb"
+oculta_partes = PackedStringArray("Torso", "Brazos")
+capa = "superpuesta"
+oculta_slots = PackedStringArray()
+conjunto = "Jugador_Sabacc"

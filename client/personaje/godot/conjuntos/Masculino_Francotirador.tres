@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ConjuntoEquipable" load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/conjunto_equipable.gd" id="1"]
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="0"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Francotirador_Camisa.tres" id="2"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Francotirador_Chaleco_Tactico.tres" id="3"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Francotirador_Poncho_Camuflaje.tres" id="4"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Francotirador_Rodilleras.tres" id="5"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Francotirador_Pantalon.tres" id="6"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Francotirador_Botas.tres" id="7"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Francotirador_Guantes.tres" id="8"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Francotirador_Cinturon.tres" id="9"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Francotirador_Gorra.tres" id="10"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Francotirador_Funda_Rifle.tres" id="11"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Francotirador"
+cuerpo = "Masculino"
+items = Array[ExtResource("0")]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11")])

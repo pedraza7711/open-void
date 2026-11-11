@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Caballero_Guardian_Guantes"
+cuerpo = "Masculino"
+slot = "Manos"
+nodo_malla = "Masculino_Caballero_Guardian_Guantes"
+escena_suelta = "res://personaje/exportados/prendas/Masculino/Caballero_Guardian_Guantes.glb"
+oculta_partes = PackedStringArray()
+capa = "superpuesta"
+oculta_slots = PackedStringArray()
+conjunto = "Caballero_Guardian"

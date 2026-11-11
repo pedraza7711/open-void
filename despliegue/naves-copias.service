@@ -1,0 +1,8 @@
+[Unit]
+Description=Copia de la partida de Open Void
+
+[Service]
+Type=oneshot
+ExecStart=/opt/naves/copias_partida.sh
+Nice=10
+IOSchedulingClass=idle

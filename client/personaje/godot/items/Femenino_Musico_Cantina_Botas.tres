@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Musico_Cantina_Botas"
+cuerpo = "Femenino"
+slot = "Pies"
+nodo_malla = "Femenino_Musico_Cantina_Botas"
+escena_suelta = "res://personaje/exportados/prendas/Femenino/Musico_Cantina_Botas.glb"
+oculta_partes = PackedStringArray("Pies")
+capa = "reemplazo"
+oculta_slots = PackedStringArray()
+conjunto = "Musico_Cantina"

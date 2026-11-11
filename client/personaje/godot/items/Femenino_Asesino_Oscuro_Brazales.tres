@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Asesino_Oscuro_Brazales"
+cuerpo = "Femenino"
+slot = "Brazales"
+nodo_malla = "Femenino_Asesino_Oscuro_Brazales"
+escena_suelta = "res://personaje/exportados/prendas/Femenino/Asesino_Oscuro_Brazales.glb"
+oculta_partes = PackedStringArray()
+capa = "superpuesta"
+oculta_slots = PackedStringArray()
+conjunto = "Asesino_Oscuro"

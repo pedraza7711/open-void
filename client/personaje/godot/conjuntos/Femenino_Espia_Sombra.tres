@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ConjuntoEquipable" load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/conjunto_equipable.gd" id="1"]
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="0"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Espia_Sombra_Traje.tres" id="2"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Espia_Sombra_Arnes_Equipo.tres" id="3"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Espia_Sombra_Cinturon.tres" id="4"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Espia_Sombra_Pantalon.tres" id="5"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Espia_Sombra_Botas.tres" id="6"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Espia_Sombra_Guantes.tres" id="7"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Espia_Sombra_Mascara.tres" id="8"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Espia_Sombra_Capucha_Gafas.tres" id="9"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Espia_Sombra"
+cuerpo = "Femenino"
+items = Array[ExtResource("0")]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9")])

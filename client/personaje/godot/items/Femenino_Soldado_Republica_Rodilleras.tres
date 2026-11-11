@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Soldado_Republica_Rodilleras"
+cuerpo = "Femenino"
+slot = "Rodilleras"
+nodo_malla = "Femenino_Soldado_Republica_Rodilleras"
+escena_suelta = "res://personaje/exportados/prendas/Femenino/Soldado_Republica_Rodilleras.glb"
+oculta_partes = PackedStringArray()
+capa = "superpuesta"
+oculta_slots = PackedStringArray()
+conjunto = "Soldado_Republica"

@@ -1,0 +1,26 @@
+[Unit]
+Description=Servidor de Red Estelar (naves mmo)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=naves
+WorkingDirectory=/opt/naves/server
+ExecStart=/usr/bin/node server.js
+# Solo cloudflared, que corre en esta misma maquina, puede entrar.
+Environment=NAVES_HOST=127.0.0.1
+Environment=NODE_ENV=production
+# Las ayudas a novatos se apagan solas con PORT o NAVES_DATA (bancos de
+# pruebas); aqui no hay ninguna de las dos, pero se dejan encendidas a mano.
+Environment=NAVES_NOVATO=1
+# Los limites de server/proteccion.js se cambian aqui, por ejemplo:
+# Environment=NAVES_CONEX_POR_IP=8
+Restart=always
+RestartSec=5
+# Tiempo para guardar la partida al parar (systemctl stop / reinicio).
+KillSignal=SIGINT
+TimeoutStopSec=60
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

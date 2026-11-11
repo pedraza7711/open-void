@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="ConjuntoEquipable" load_steps=17 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/conjunto_equipable.gd" id="1"]
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="0"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Mercenario_Clan_Traje.tres" id="2"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Mercenario_Clan_Pechera.tres" id="3"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Mercenario_Clan_Hombreras.tres" id="4"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Mercenario_Clan_Brazales.tres" id="5"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Mercenario_Clan_Faldon.tres" id="6"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Mercenario_Clan_Musleras.tres" id="7"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Mercenario_Clan_Rodilleras.tres" id="8"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Mercenario_Clan_Grebas.tres" id="9"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Mercenario_Clan_Pantalon.tres" id="10"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Mercenario_Clan_Botas.tres" id="11"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Mercenario_Clan_Guantes.tres" id="12"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Mercenario_Clan_Cinturon.tres" id="13"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Mercenario_Clan_Casco.tres" id="14"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Mercenario_Clan_Propulsor.tres" id="15"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Mercenario_Clan"
+cuerpo = "Femenino"
+items = Array[ExtResource("0")]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12"), ExtResource("13"), ExtResource("14"), ExtResource("15")])

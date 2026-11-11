@@ -1,0 +1,8 @@
+{
+ "nota": "Medidas de las cajas de carga: [ancho (x), alto (y), fondo (z)] en metros, y el peso en kg. Las usa server/cajas.js para validar la bodega y tools/blender_cajas_carga.py para modelarlas: lo que se ve y lo que ocupa son lo mismo. Todas caben en el pale del muelle (1,2 x 1,2).",
+ "tallas": {
+  "S": {"medidas": [0.6, 0.5, 0.6], "kg": [15, 40], "nombre": "pequeña"},
+  "M": {"medidas": [1.0, 0.8, 1.0], "kg": [60, 130], "nombre": "mediana"},
+  "L": {"medidas": [1.2, 1.1, 1.2], "kg": [220, 600], "nombre": "grande"}
+ }
+}

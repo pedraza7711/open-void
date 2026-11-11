@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Ingeniero_Droides_Brazo_Auxiliar"
+cuerpo = "Masculino"
+slot = "Espalda"
+nodo_malla = "Masculino_Ingeniero_Droides_Brazo_Auxiliar"
+escena_suelta = "res://personaje/exportados/prendas/Masculino/Ingeniero_Droides_Brazo_Auxiliar.glb"
+oculta_partes = PackedStringArray()
+capa = "superpuesta"
+oculta_slots = PackedStringArray("Capa")
+conjunto = "Ingeniero_Droides"

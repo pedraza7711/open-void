@@ -1,0 +1,1965 @@
+{
+ "voz": "Daniel",
+ "ajustes": {
+  "voz": "Daniel",
+  "velocidad": 1.05,
+  "pasos": 32,
+  "semilla": 4242
+ },
+ "generado": "2026-10-12T23:59:28.085Z",
+ "frases": [
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Buenas noches, señoras y señores, y bienvenidos a otra carrera. Las apuestas están abiertas, y sus ahorros, en peligro.",
+   "archivo": "26d0eeb3d32f6a32.mp3",
+   "ms": 6744
+  },
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Se abre la ventanilla. Recuerden que apostar es un deporte de riesgo. Sobre todo para la cartera.",
+   "archivo": "569dddc9bf3a81c6.mp3",
+   "ms": 5376
+  },
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Atención en la cantina, que se abren las apuestas. La casa les desea mucha suerte. La casa miente.",
+   "archivo": "d4282119b7d5d381.mp3",
+   "ms": 5496
+  },
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Empezamos. Las máquinas ya aceptan su dinero, que es lo que mejor se les da.",
+   "archivo": "8504ffd80513c8bd.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Muy buenas, aficionados. Tenemos parrilla, tenemos pista y tenemos su dinero a punto de cambiar de manos.",
+   "archivo": "64480c34448adc17.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Abrimos apuestas. Si alguna vez se han preguntado a dónde va su sueldo, quédense, que se lo enseñamos.",
+   "archivo": "60fc46c84340ee9c.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Señoras y señores, la carrera está servida. Las cuotas, en el tablón. El arrepentimiento, después.",
+   "archivo": "86676a423633afec.mp3",
+   "ms": 5712
+  },
+  {
+   "evento": "apertura",
+   "piloto": "",
+   "texto": "Se abre el plazo para apostar. Como siempre, esto es un juego de habilidad. De la casa.",
+   "archivo": "8deab6c84abddd34.mp3",
+   "ms": 4824
+  },
+  {
+   "evento": "favorito_jugador",
+   "piloto": "",
+   "texto": "El favorito de las casas es un piloto de carne y hueso. La casa no sabe si alegrarse o preocuparse.",
+   "archivo": "4ac40b13f49ed825.mp3",
+   "ms": 5496
+  },
+  {
+   "evento": "favorito_jugador",
+   "piloto": "",
+   "texto": "Las cuotas señalan como favorito a un piloto de los de verdad. Veremos si aguanta la presión de tener público.",
+   "archivo": "5ee6d27ea2e3b868.mp3",
+   "ms": 6264
+  },
+  {
+   "evento": "favorito_jugador",
+   "piloto": "",
+   "texto": "Hoy el favorito no es de la casa. Un piloto de fuera, y con pinta de saber lo que hace. Eso dicen las cuotas, que nunca se equivocan, salvo cuando sí.",
+   "archivo": "0b0f92dc1178aacc.mp3",
+   "ms": 8328
+  },
+  {
+   "evento": "cuota_alta_jugador",
+   "piloto": "",
+   "texto": "Y la cuota más alta se la lleva un piloto de fuera. Para los románticos, y para los que no tienen nada que perder.",
+   "archivo": "1abea880f26ef2dc.mp3",
+   "ms": 6408
+  },
+  {
+   "evento": "cuota_alta_jugador",
+   "piloto": "",
+   "texto": "Quien pague más es un valiente de los que vienen de la calle. Si gana, la cantina entera invita. Si pierde, también, pero con menos ganas.",
+   "archivo": "cdf72a5f77dea8dc.mp3",
+   "ms": 7728
+  },
+  {
+   "evento": "cuota_alta_jugador",
+   "piloto": "",
+   "texto": "Al fondo de las cuotas, un piloto sin contrato con la casa. Las máquinas lo pagan como un milagro. Los milagros, aquí, se cotizan.",
+   "archivo": "2c13b127370b2af0.mp3",
+   "ms": 7296
+  },
+  {
+   "evento": "salida",
+   "piloto": "",
+   "texto": "Pilotos a la parrilla. Cinco segundos para la salida. Cierren las apuestas y abran los ojos.",
+   "archivo": "a16bbc8aeb3be9cf.mp3",
+   "ms": 5112
+  },
+  {
+   "evento": "salida",
+   "piloto": "",
+   "texto": "Se colocan en la parrilla. Motores en marcha, nervios a la vista y alguno ya rezando.",
+   "archivo": "24a1131562856802.mp3",
+   "ms": 4728
+  },
+  {
+   "evento": "salida",
+   "piloto": "",
+   "texto": "Parrilla formada. Ahora sí, señores, ya no hay vuelta atrás. Ni para ellos ni para su dinero.",
+   "archivo": "78ac6110a18b7410.mp3",
+   "ms": 5328
+  },
+  {
+   "evento": "salida",
+   "piloto": "",
+   "texto": "Todos en su sitio. El semáforo se lo piensa, y nosotros con él.",
+   "archivo": "a2b8393fb4ce4e37.mp3",
+   "ms": 3624
+  },
+  {
+   "evento": "salida",
+   "piloto": "",
+   "texto": "Momento de tensión en la parrilla. Alguno mira al cielo. Allí arriba no le van a ayudar.",
+   "archivo": "47056f250455b0bc.mp3",
+   "ms": 4992
+  },
+  {
+   "evento": "salida",
+   "piloto": "",
+   "texto": "Se acabó lo que se daba en las ventanillas. Ahora hablan los motores.",
+   "archivo": "a6e467347a0241e4.mp3",
+   "ms": 3912
+  },
+  {
+   "evento": "verde",
+   "piloto": "",
+   "texto": "Verde. Arrancan.",
+   "archivo": "39368f4d25318721.mp3",
+   "ms": 936
+  },
+  {
+   "evento": "verde",
+   "piloto": "",
+   "texto": "Y se apaga el rojo. Salen todos, unos con más ganas que otros.",
+   "archivo": "6d0eac5598b7e6de.mp3",
+   "ms": 3528
+  },
+  {
+   "evento": "verde",
+   "piloto": "",
+   "texto": "Salida limpia. Bueno, limpia para lo que es esto.",
+   "archivo": "9d2651c9980565d5.mp3",
+   "ms": 2760
+  },
+  {
+   "evento": "verde",
+   "piloto": "",
+   "texto": "Arrancan, y la cantina contiene el aliento. Y la bebida.",
+   "archivo": "74472828ae83c804.mp3",
+   "ms": 3144
+  },
+  {
+   "evento": "verde",
+   "piloto": "",
+   "texto": "Se abre el semáforo y allá que van, como si les persiguiera el cobrador.",
+   "archivo": "996fd51af549385c.mp3",
+   "ms": 4104
+  },
+  {
+   "evento": "verde",
+   "piloto": "",
+   "texto": "Verde en la pista. Que empiece el espectáculo, y que acabe pronto el sufrimiento.",
+   "archivo": "d0e7ff6c4f46e7d0.mp3",
+   "ms": 4560
+  },
+  {
+   "evento": "lider_generico",
+   "piloto": "",
+   "texto": "Cambio en cabeza. Hay nuevo líder, y no es de la casa. Aquí alguien está sudando.",
+   "archivo": "a25a006c1e64ae1d.mp3",
+   "ms": 4680
+  },
+  {
+   "evento": "lider_generico",
+   "piloto": "",
+   "texto": "Un piloto de fuera se pone primero. Los corredores de la casa se miran unos a otros.",
+   "archivo": "8bf5215242c03ca0.mp3",
+   "ms": 4680
+  },
+  {
+   "evento": "lider_generico",
+   "piloto": "",
+   "texto": "Atención, que lidera un piloto de los de verdad. El tablón no se lo esperaba, y yo tampoco.",
+   "archivo": "377f23cb13d0cf4a.mp3",
+   "ms": 5160
+  },
+  {
+   "evento": "lider_generico",
+   "piloto": "",
+   "texto": "Nuevo líder. Las cuotas decían otra cosa, pero las cuotas no conducen.",
+   "archivo": "f9999fe9a8e1843f.mp3",
+   "ms": 4008
+  },
+  {
+   "evento": "adelanta_generico",
+   "piloto": "",
+   "texto": "Adelantamiento entre los de arriba. Esto se mueve.",
+   "archivo": "449c8ec983888837.mp3",
+   "ms": 2808
+  },
+  {
+   "evento": "adelanta_generico",
+   "piloto": "",
+   "texto": "Cambio de posiciones en la cabeza. Alguien se ha dormido en la curva.",
+   "archivo": "14db2520802a8abb.mp3",
+   "ms": 3840
+  },
+  {
+   "evento": "adelanta_generico",
+   "piloto": "",
+   "texto": "Hay movimiento delante. Unos ganan un puesto y otros pierden dinero.",
+   "archivo": "5c61c47b20f51b39.mp3",
+   "ms": 3792
+  },
+  {
+   "evento": "adelanta_generico",
+   "piloto": "",
+   "texto": "Adelanta un piloto de fuera, y lo hace con descaro. Me gusta.",
+   "archivo": "34c53ed28eed97a2.mp3",
+   "ms": 3408
+  },
+  {
+   "evento": "ultima_generico",
+   "piloto": "",
+   "texto": "Campana. Última vuelta. Lo que no hayan hecho ya, ya no lo hacen.",
+   "archivo": "995f191fe79d794e.mp3",
+   "ms": 3672
+  },
+  {
+   "evento": "ultima_generico",
+   "piloto": "",
+   "texto": "Última vuelta, señoras y señores. Aprieten los vasos.",
+   "archivo": "4bd8414bbe06f22c.mp3",
+   "ms": 3144
+  },
+  {
+   "evento": "ultima_generico",
+   "piloto": "",
+   "texto": "Entramos en la última vuelta con un piloto de fuera en cabeza. La casa, con la mano en el pecho.",
+   "archivo": "7d9ba2a632662b09.mp3",
+   "ms": 5376
+  },
+  {
+   "evento": "ultima_generico",
+   "piloto": "",
+   "texto": "Se escucha la campana. Última vuelta, y aquí no se mueve nadie de su silla.",
+   "archivo": "1dd6720bba23c4a6.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "gana_jugador",
+   "piloto": "",
+   "texto": "Y gana un piloto de carne y hueso. La casa aplaude, porque no tiene otro remedio.",
+   "archivo": "adb2ef5f9fb74cb9.mp3",
+   "ms": 4488
+  },
+  {
+   "evento": "gana_jugador",
+   "piloto": "",
+   "texto": "Victoria para un piloto de fuera. Los de la casa ya están buscando excusas, y tienen muchas.",
+   "archivo": "69ca6784504a9280.mp3",
+   "ms": 5160
+  },
+  {
+   "evento": "gana_jugador",
+   "piloto": "",
+   "texto": "Bandera a cuadros para un piloto de los de verdad. Hoy el dinero no ha ido a donde suele.",
+   "archivo": "cb0f5bd630f5b45c.mp3",
+   "ms": 4944
+  },
+  {
+   "evento": "gana_jugador",
+   "piloto": "",
+   "texto": "Gana un piloto de fuera. Que alguien le invite a algo antes de que se lo gaste en otra carrera.",
+   "archivo": "bc6b61760e426f24.mp3",
+   "ms": 5256
+  },
+  {
+   "evento": "premio_nadie",
+   "piloto": "",
+   "texto": "Y en las máquinas, nadie ha acertado. La casa se lo queda todo. Como estaba previsto.",
+   "archivo": "f5c09d8952cfb685.mp3",
+   "ms": 4776
+  },
+  {
+   "evento": "premio_nadie",
+   "piloto": "",
+   "texto": "Ningún acertante. El dinero se queda en casa, que es donde mejor está.",
+   "archivo": "2c66de756d0228c5.mp3",
+   "ms": 4008
+  },
+  {
+   "evento": "premio_nadie",
+   "piloto": "",
+   "texto": "Nadie cobra hoy. No se lo tomen a mal: piensen que han hecho un donativo al deporte.",
+   "archivo": "453a6e8363cbaded.mp3",
+   "ms": 4680
+  },
+  {
+   "evento": "premio_nadie",
+   "piloto": "",
+   "texto": "Cero acertantes. La casa agradece su generosidad y les espera en la próxima.",
+   "archivo": "694a0232775749a6.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "premio_nadie",
+   "piloto": "",
+   "texto": "Ni uno solo ha acertado. Si les sirve de consuelo, la casa tampoco lo esperaba. Bueno, sí.",
+   "archivo": "eaea81e3ca954f9f.mp3",
+   "ms": 5064
+  },
+  {
+   "evento": "premio_uno",
+   "piloto": "",
+   "texto": "Y tenemos un acertante en la cantina. Enhorabuena. Disfrútelo, que no se repite.",
+   "archivo": "87f3fcff7d39f110.mp3",
+   "ms": 4488
+  },
+  {
+   "evento": "premio_uno",
+   "piloto": "",
+   "texto": "Alguien cobra hoy. Que nadie se acerque a su mesa a pedir prestado.",
+   "archivo": "7255f345335f3e18.mp3",
+   "ms": 3720
+  },
+  {
+   "evento": "premio_uno",
+   "piloto": "",
+   "texto": "Un afortunado se lleva el premio. La casa lo apunta en su lista de personas a vigilar.",
+   "archivo": "8ee7b264089d7da8.mp3",
+   "ms": 4776
+  },
+  {
+   "evento": "premio_uno",
+   "piloto": "",
+   "texto": "Premio para uno de ustedes. Los demás, a mirar y a aprender. O a volver a apostar.",
+   "archivo": "b51601b90fdfa32a.mp3",
+   "ms": 4608
+  },
+  {
+   "evento": "premio_uno",
+   "piloto": "",
+   "texto": "Tenemos ganador en las máquinas. Lo verán sonreír. Es un fenómeno raro, aprovechen.",
+   "archivo": "9d09e6f1ca34e6cc.mp3",
+   "ms": 4824
+  },
+  {
+   "evento": "premio_varios",
+   "piloto": "",
+   "texto": "Varios acertantes en la cantina. Hoy la casa pierde, y lo dice con la boca pequeña.",
+   "archivo": "75a7fddf3699008e.mp3",
+   "ms": 4680
+  },
+  {
+   "evento": "premio_varios",
+   "piloto": "",
+   "texto": "Cobran unos cuantos. La próxima ronda la pagan ellos, que lo sepan.",
+   "archivo": "8afecff3005503e2.mp3",
+   "ms": 3792
+  },
+  {
+   "evento": "premio_varios",
+   "piloto": "",
+   "texto": "Hay reparto de premios. Mal día para la casa, buen día para la barra.",
+   "archivo": "ea526902fa86eb09.mp3",
+   "ms": 3960
+  },
+  {
+   "evento": "premio_varios",
+   "piloto": "",
+   "texto": "Varios afortunados. Por una vez, el dinero viaja en la dirección correcta.",
+   "archivo": "4406ad28a62bd9aa.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "premio_varios",
+   "piloto": "",
+   "texto": "Unos cuantos cobran. La casa ya está revisando las cuotas, por si acaso.",
+   "archivo": "fd36bfb4c0b708e9.mp3",
+   "ms": 4056
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Ritmo altísimo en pista. Y en la barra, también.",
+   "archivo": "d6952628d49ebcc4.mp3",
+   "ms": 2808
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Recordamos a los presentes que gritarle a la pantalla no hace que el speeder vaya más rápido. Lo hemos comprobado.",
+   "archivo": "7659ce1eb5fbefea.mp3",
+   "ms": 6408
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Qué manera de rozar las paredes. Alguien va a tener una conversación seria con su mecánico.",
+   "archivo": "bf47c819940e0b2b.mp3",
+   "ms": 5208
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Las gradas, a reventar. Bueno, a reventar de polvo.",
+   "archivo": "1775187c4fc89106.mp3",
+   "ms": 2856
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Desde aquí se ve cómo alguno toma las curvas con fe. Solo con fe.",
+   "archivo": "211351cc8430b952.mp3",
+   "ms": 3720
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Si el circuito pudiera hablar, pediría que lo dejaran en paz.",
+   "archivo": "77aa1653781674f0.mp3",
+   "ms": 3456
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Carrera intensa. Las apuestas, más intensas todavía.",
+   "archivo": "94530e905a2b8a01.mp3",
+   "ms": 3024
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Vemos al dron sufriendo para seguirlos. El dron, por cierto, no cobra horas extra.",
+   "archivo": "af534f0bd8778b2a.mp3",
+   "ms": 4560
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Hay pilotos que conducen y hay pilotos que sobreviven. Hoy tenemos de los dos.",
+   "archivo": "9f51c400a28dd2e3.mp3",
+   "ms": 4344
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Aviso para los que acaban de llegar: no, no es demasiado tarde para lamentar su apuesta.",
+   "archivo": "f29ff5e3db729366.mp3",
+   "ms": 4872
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Velocidad punta en la recta. Si alguien se pregunta si esto es seguro, la respuesta es no.",
+   "archivo": "2af39379413587c3.mp3",
+   "ms": 4992
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Seguimos en directo. Los pilotos, con el corazón en la boca. El público, con la bebida en la mano.",
+   "archivo": "fcef5993568b7d5e.mp3",
+   "ms": 5544
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "La telemetría dice que van muy rápido. Gracias, telemetría.",
+   "archivo": "c52bce2c39fbcf3c.mp3",
+   "ms": 3456
+  },
+  {
+   "evento": "relleno",
+   "piloto": "",
+   "texto": "Bonita carrera. Lástima que uno solo vaya a cobrar. Y no será usted.",
+   "archivo": "fa8cbef399d742d1.mp3",
+   "ms": 3912
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Rook Varela",
+   "texto": "El favorito de las casas es Rook Varela. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "d9d8f058a0ffff2a.mp3",
+   "ms": 5880
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Rook Varela",
+   "texto": "Las cuotas lo tienen claro: Rook Varela, a quien en el paddock llaman el Topo, sale como favorito.",
+   "archivo": "7fb0d607107af761.mp3",
+   "ms": 5448
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Rook Varela",
+   "texto": "Y la cuota más alta es para Rook Varela. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "5303a6827cdd8bc8.mp3",
+   "ms": 5112
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Rook Varela",
+   "texto": "Para los que viven al límite, Rook Varela, el Topo, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "a29f94eea5fc21dd.mp3",
+   "ms": 6096
+  },
+  {
+   "evento": "lider",
+   "piloto": "Rook Varela",
+   "texto": "Rook Varela se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "5f28e68cc4415212.mp3",
+   "ms": 2904
+  },
+  {
+   "evento": "lider",
+   "piloto": "Rook Varela",
+   "texto": "Nuevo líder: Rook Varela. el Topo manda en la carrera, al menos de momento.",
+   "archivo": "f5989a8c78ca0795.mp3",
+   "ms": 4224
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Rook Varela",
+   "texto": "Adelanta Rook Varela. Limpio, rápido y sin pedir permiso.",
+   "archivo": "08c67e7e35945911.mp3",
+   "ms": 3240
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Rook Varela",
+   "texto": "Ojo a Rook Varela, que pasa por el hueco que no había. el Topo está con ganas.",
+   "archivo": "cc0ec9aa53c5ea4c.mp3",
+   "ms": 4440
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Rook Varela",
+   "texto": "Campana. Última vuelta, y en cabeza va Rook Varela.",
+   "archivo": "5ba5bec53efef298.mp3",
+   "ms": 2904
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Rook Varela",
+   "texto": "Última vuelta. Rook Varela lidera, y el Topo no va a regalar nada.",
+   "archivo": "d8a430a7a842abfb.mp3",
+   "ms": 3720
+  },
+  {
+   "evento": "gana",
+   "piloto": "Rook Varela",
+   "texto": "Bandera a cuadros. Gana Rook Varela. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "5a111080067ae252.mp3",
+   "ms": 4344
+  },
+  {
+   "evento": "gana",
+   "piloto": "Rook Varela",
+   "texto": "Rook Varela cruza la meta en primer lugar. el Topo se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "63a1b6c5814568fc.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "gana",
+   "piloto": "Rook Varela",
+   "texto": "Victoria para Rook Varela. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "a24c5b6ecb426075.mp3",
+   "ms": 5328
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Nia Calder",
+   "texto": "El favorito de las casas es Nia Calder. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "0f41f57f509539bb.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Nia Calder",
+   "texto": "Las cuotas lo tienen claro: Nia Calder, a quien en el paddock llaman Chispa, sale como favorito.",
+   "archivo": "8e1d104b943c7154.mp3",
+   "ms": 5328
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Nia Calder",
+   "texto": "Y la cuota más alta es para Nia Calder. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "febf88abc66b1207.mp3",
+   "ms": 5064
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Nia Calder",
+   "texto": "Para los que viven al límite, Nia Calder, Chispa, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "31ee77d3db342d99.mp3",
+   "ms": 5976
+  },
+  {
+   "evento": "lider",
+   "piloto": "Nia Calder",
+   "texto": "Nia Calder se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "6c6518976a1e7802.mp3",
+   "ms": 2856
+  },
+  {
+   "evento": "lider",
+   "piloto": "Nia Calder",
+   "texto": "Nuevo líder: Nia Calder. Chispa manda en la carrera, al menos de momento.",
+   "archivo": "8f273fb8207d8096.mp3",
+   "ms": 4104
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Nia Calder",
+   "texto": "Adelanta Nia Calder. Limpio, rápido y sin pedir permiso.",
+   "archivo": "703d54b32b9b998c.mp3",
+   "ms": 3192
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Nia Calder",
+   "texto": "Ojo a Nia Calder, que pasa por el hueco que no había. Chispa está con ganas.",
+   "archivo": "ad631550fcd0cf1b.mp3",
+   "ms": 4344
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Nia Calder",
+   "texto": "Campana. Última vuelta, y en cabeza va Nia Calder.",
+   "archivo": "2c047ce2fee76c8a.mp3",
+   "ms": 2856
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Nia Calder",
+   "texto": "Última vuelta. Nia Calder lidera, y Chispa no va a regalar nada.",
+   "archivo": "8a9b5380f4f996c8.mp3",
+   "ms": 3624
+  },
+  {
+   "evento": "gana",
+   "piloto": "Nia Calder",
+   "texto": "Bandera a cuadros. Gana Nia Calder. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "cfb19d2ce7817acd.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "gana",
+   "piloto": "Nia Calder",
+   "texto": "Nia Calder cruza la meta en primer lugar. Chispa se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "09b364cc8bed7611.mp3",
+   "ms": 5712
+  },
+  {
+   "evento": "gana",
+   "piloto": "Nia Calder",
+   "texto": "Victoria para Nia Calder. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "9922e529e2a33d5f.mp3",
+   "ms": 5256
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Brann Okafor",
+   "texto": "El favorito de las casas es Brann Okafor. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "7f70e8ae020d06ac.mp3",
+   "ms": 5928
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Brann Okafor",
+   "texto": "Las cuotas lo tienen claro: Brann Okafor, a quien en el paddock llaman el Martillo, sale como favorito.",
+   "archivo": "9e326bac7cba617d.mp3",
+   "ms": 5712
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Brann Okafor",
+   "texto": "Y la cuota más alta es para Brann Okafor. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "5f911e6ebdb3f9ad.mp3",
+   "ms": 5160
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Brann Okafor",
+   "texto": "Para los que viven al límite, Brann Okafor, el Martillo, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "1ea9fab9781deb62.mp3",
+   "ms": 6360
+  },
+  {
+   "evento": "lider",
+   "piloto": "Brann Okafor",
+   "texto": "Brann Okafor se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "6df9b602754e6d90.mp3",
+   "ms": 2976
+  },
+  {
+   "evento": "lider",
+   "piloto": "Brann Okafor",
+   "texto": "Nuevo líder: Brann Okafor. el Martillo manda en la carrera, al menos de momento.",
+   "archivo": "3b617dd2fa0b1afe.mp3",
+   "ms": 4488
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Brann Okafor",
+   "texto": "Adelanta Brann Okafor. Limpio, rápido y sin pedir permiso.",
+   "archivo": "6186c2fe6eeb2234.mp3",
+   "ms": 3288
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Brann Okafor",
+   "texto": "Ojo a Brann Okafor, que pasa por el hueco que no había. el Martillo está con ganas.",
+   "archivo": "dc584458b5d3929b.mp3",
+   "ms": 4728
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Brann Okafor",
+   "texto": "Campana. Última vuelta, y en cabeza va Brann Okafor.",
+   "archivo": "eaffcfe496e1ca65.mp3",
+   "ms": 2976
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Brann Okafor",
+   "texto": "Última vuelta. Brann Okafor lidera, y el Martillo no va a regalar nada.",
+   "archivo": "e98dc73f6da9482f.mp3",
+   "ms": 4008
+  },
+  {
+   "evento": "gana",
+   "piloto": "Brann Okafor",
+   "texto": "Bandera a cuadros. Gana Brann Okafor. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "210807e196f8735f.mp3",
+   "ms": 4392
+  },
+  {
+   "evento": "gana",
+   "piloto": "Brann Okafor",
+   "texto": "Brann Okafor cruza la meta en primer lugar. el Martillo se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "c1c83daca8256c90.mp3",
+   "ms": 6096
+  },
+  {
+   "evento": "gana",
+   "piloto": "Brann Okafor",
+   "texto": "Victoria para Brann Okafor. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "537ee1b6b4a2c060.mp3",
+   "ms": 5376
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Sela Moru",
+   "texto": "El favorito de las casas es Sela Moru. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "c531da6ff6d3377d.mp3",
+   "ms": 5760
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Sela Moru",
+   "texto": "Las cuotas lo tienen claro: Sela Moru, a quien en el paddock llaman la Viuda, sale como favorito.",
+   "archivo": "e58a6cbd836620ef.mp3",
+   "ms": 5376
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Sela Moru",
+   "texto": "Y la cuota más alta es para Sela Moru. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "05b17b9c90c10590.mp3",
+   "ms": 4992
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Sela Moru",
+   "texto": "Para los que viven al límite, Sela Moru, la Viuda, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "c902f1b227b5623a.mp3",
+   "ms": 6024
+  },
+  {
+   "evento": "lider",
+   "piloto": "Sela Moru",
+   "texto": "Sela Moru se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "6a6dc316e7b20a99.mp3",
+   "ms": 2808
+  },
+  {
+   "evento": "lider",
+   "piloto": "Sela Moru",
+   "texto": "Nuevo líder: Sela Moru. la Viuda manda en la carrera, al menos de momento.",
+   "archivo": "e7c319af7f68c201.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Sela Moru",
+   "texto": "Adelanta Sela Moru. Limpio, rápido y sin pedir permiso.",
+   "archivo": "686e309246013245.mp3",
+   "ms": 3144
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Sela Moru",
+   "texto": "Ojo a Sela Moru, que pasa por el hueco que no había. la Viuda está con ganas.",
+   "archivo": "cdda871431edc207.mp3",
+   "ms": 4392
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Sela Moru",
+   "texto": "Campana. Última vuelta, y en cabeza va Sela Moru.",
+   "archivo": "205f758b08473cc7.mp3",
+   "ms": 2808
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Sela Moru",
+   "texto": "Última vuelta. Sela Moru lidera, y la Viuda no va a regalar nada.",
+   "archivo": "4392ecfe6ffaa5a9.mp3",
+   "ms": 3672
+  },
+  {
+   "evento": "gana",
+   "piloto": "Sela Moru",
+   "texto": "Bandera a cuadros. Gana Sela Moru. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "d45852f30d013500.mp3",
+   "ms": 4224
+  },
+  {
+   "evento": "gana",
+   "piloto": "Sela Moru",
+   "texto": "Sela Moru cruza la meta en primer lugar. la Viuda se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "97b41cb3f2a9b8d7.mp3",
+   "ms": 5760
+  },
+  {
+   "evento": "gana",
+   "piloto": "Sela Moru",
+   "texto": "Victoria para Sela Moru. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "27b7bbb5c82f508c.mp3",
+   "ms": 5208
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Tobi Ferro",
+   "texto": "El favorito de las casas es Tobi Ferro. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "16d70aa27634d926.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Tobi Ferro",
+   "texto": "Las cuotas lo tienen claro: Tobi Ferro, a quien en el paddock llaman Tuercas, sale como favorito.",
+   "archivo": "d57f370286f52057.mp3",
+   "ms": 5376
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Tobi Ferro",
+   "texto": "Y la cuota más alta es para Tobi Ferro. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "e47b4163af5617bb.mp3",
+   "ms": 5064
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Tobi Ferro",
+   "texto": "Para los que viven al límite, Tobi Ferro, Tuercas, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "5da8e8d908727268.mp3",
+   "ms": 6024
+  },
+  {
+   "evento": "lider",
+   "piloto": "Tobi Ferro",
+   "texto": "Tobi Ferro se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "bdda3fbbbb0a8630.mp3",
+   "ms": 2856
+  },
+  {
+   "evento": "lider",
+   "piloto": "Tobi Ferro",
+   "texto": "Nuevo líder: Tobi Ferro. Tuercas manda en la carrera, al menos de momento.",
+   "archivo": "ce095bcd12943adb.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Tobi Ferro",
+   "texto": "Adelanta Tobi Ferro. Limpio, rápido y sin pedir permiso.",
+   "archivo": "90b6620e8ef804bc.mp3",
+   "ms": 3192
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Tobi Ferro",
+   "texto": "Ojo a Tobi Ferro, que pasa por el hueco que no había. Tuercas está con ganas.",
+   "archivo": "6b653f5edda6833e.mp3",
+   "ms": 4392
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Tobi Ferro",
+   "texto": "Campana. Última vuelta, y en cabeza va Tobi Ferro.",
+   "archivo": "c11f9d7164d980f6.mp3",
+   "ms": 2856
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Tobi Ferro",
+   "texto": "Última vuelta. Tobi Ferro lidera, y Tuercas no va a regalar nada.",
+   "archivo": "1215912cbc265851.mp3",
+   "ms": 3672
+  },
+  {
+   "evento": "gana",
+   "piloto": "Tobi Ferro",
+   "texto": "Bandera a cuadros. Gana Tobi Ferro. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "2bea2a71362335ec.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "gana",
+   "piloto": "Tobi Ferro",
+   "texto": "Tobi Ferro cruza la meta en primer lugar. Tuercas se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "a8dd72f6ec5386db.mp3",
+   "ms": 5760
+  },
+  {
+   "evento": "gana",
+   "piloto": "Tobi Ferro",
+   "texto": "Victoria para Tobi Ferro. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "9e86c06732228c52.mp3",
+   "ms": 5256
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Ilya Dross",
+   "texto": "El favorito de las casas es Ilya Dross. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "717c67a363370f09.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Ilya Dross",
+   "texto": "Las cuotas lo tienen claro: Ilya Dross, a quien en el paddock llaman el Zorro, sale como favorito.",
+   "archivo": "bb63ed560e645fdc.mp3",
+   "ms": 5448
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Ilya Dross",
+   "texto": "Y la cuota más alta es para Ilya Dross. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "1af06f8a452dbb76.mp3",
+   "ms": 5064
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Ilya Dross",
+   "texto": "Para los que viven al límite, Ilya Dross, el Zorro, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "90c0396736145589.mp3",
+   "ms": 6096
+  },
+  {
+   "evento": "lider",
+   "piloto": "Ilya Dross",
+   "texto": "Ilya Dross se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "f0df7b3996c39e7f.mp3",
+   "ms": 2856
+  },
+  {
+   "evento": "lider",
+   "piloto": "Ilya Dross",
+   "texto": "Nuevo líder: Ilya Dross. el Zorro manda en la carrera, al menos de momento.",
+   "archivo": "1df81f6babcb38ba.mp3",
+   "ms": 4224
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Ilya Dross",
+   "texto": "Adelanta Ilya Dross. Limpio, rápido y sin pedir permiso.",
+   "archivo": "dc3b9701cd997dbb.mp3",
+   "ms": 3192
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Ilya Dross",
+   "texto": "Ojo a Ilya Dross, que pasa por el hueco que no había. el Zorro está con ganas.",
+   "archivo": "f88262d50d8fe53a.mp3",
+   "ms": 4440
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Ilya Dross",
+   "texto": "Campana. Última vuelta, y en cabeza va Ilya Dross.",
+   "archivo": "4448e620d0e564d0.mp3",
+   "ms": 2856
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Ilya Dross",
+   "texto": "Última vuelta. Ilya Dross lidera, y el Zorro no va a regalar nada.",
+   "archivo": "0a0efe007b662528.mp3",
+   "ms": 3720
+  },
+  {
+   "evento": "gana",
+   "piloto": "Ilya Dross",
+   "texto": "Bandera a cuadros. Gana Ilya Dross. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "7fc86c1eeea6d5be.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "gana",
+   "piloto": "Ilya Dross",
+   "texto": "Ilya Dross cruza la meta en primer lugar. el Zorro se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "2964d850b7541635.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "gana",
+   "piloto": "Ilya Dross",
+   "texto": "Victoria para Ilya Dross. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "e4522c112469cafb.mp3",
+   "ms": 5256
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Mara Quist",
+   "texto": "El favorito de las casas es Mara Quist. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "eafc3875d02ac43d.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Mara Quist",
+   "texto": "Las cuotas lo tienen claro: Mara Quist, a quien en el paddock llaman Polvorilla, sale como favorito.",
+   "archivo": "44297eab02b1d93d.mp3",
+   "ms": 5544
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Mara Quist",
+   "texto": "Y la cuota más alta es para Mara Quist. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "0892707567e142ca.mp3",
+   "ms": 5064
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Mara Quist",
+   "texto": "Para los que viven al límite, Mara Quist, Polvorilla, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "c8ece93fc663c7ef.mp3",
+   "ms": 6192
+  },
+  {
+   "evento": "lider",
+   "piloto": "Mara Quist",
+   "texto": "Mara Quist se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "2966b655822a9c0d.mp3",
+   "ms": 2856
+  },
+  {
+   "evento": "lider",
+   "piloto": "Mara Quist",
+   "texto": "Nuevo líder: Mara Quist. Polvorilla manda en la carrera, al menos de momento.",
+   "archivo": "8982c8ce76fb668a.mp3",
+   "ms": 4344
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Mara Quist",
+   "texto": "Adelanta Mara Quist. Limpio, rápido y sin pedir permiso.",
+   "archivo": "b76048b130455086.mp3",
+   "ms": 3192
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Mara Quist",
+   "texto": "Ojo a Mara Quist, que pasa por el hueco que no había. Polvorilla está con ganas.",
+   "archivo": "593e17bdec7b8518.mp3",
+   "ms": 4560
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Mara Quist",
+   "texto": "Campana. Última vuelta, y en cabeza va Mara Quist.",
+   "archivo": "45bbbf9faea2cc2e.mp3",
+   "ms": 2856
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Mara Quist",
+   "texto": "Última vuelta. Mara Quist lidera, y Polvorilla no va a regalar nada.",
+   "archivo": "5c54b4db61e0ba32.mp3",
+   "ms": 3840
+  },
+  {
+   "evento": "gana",
+   "piloto": "Mara Quist",
+   "texto": "Bandera a cuadros. Gana Mara Quist. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "9c2a5b600dd1bfe2.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "gana",
+   "piloto": "Mara Quist",
+   "texto": "Mara Quist cruza la meta en primer lugar. Polvorilla se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "24fbfea8e5bfb710.mp3",
+   "ms": 5928
+  },
+  {
+   "evento": "gana",
+   "piloto": "Mara Quist",
+   "texto": "Victoria para Mara Quist. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "4a57a3b383c12c34.mp3",
+   "ms": 5256
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Juno Teske",
+   "texto": "El favorito de las casas es Juno Teske. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "cce2a7ef9cf72d2d.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Juno Teske",
+   "texto": "Las cuotas lo tienen claro: Juno Teske, a quien en el paddock llaman la Hiena, sale como favorito.",
+   "archivo": "391e6af5d5eafbcc.mp3",
+   "ms": 5448
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Juno Teske",
+   "texto": "Y la cuota más alta es para Juno Teske. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "ea082e4126839d79.mp3",
+   "ms": 5064
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Juno Teske",
+   "texto": "Para los que viven al límite, Juno Teske, la Hiena, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "ba6337a74200b4bc.mp3",
+   "ms": 6096
+  },
+  {
+   "evento": "lider",
+   "piloto": "Juno Teske",
+   "texto": "Juno Teske se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "b2f4a9806c1f8412.mp3",
+   "ms": 2856
+  },
+  {
+   "evento": "lider",
+   "piloto": "Juno Teske",
+   "texto": "Nuevo líder: Juno Teske. la Hiena manda en la carrera, al menos de momento.",
+   "archivo": "21c08e8adf7b0edc.mp3",
+   "ms": 4224
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Juno Teske",
+   "texto": "Adelanta Juno Teske. Limpio, rápido y sin pedir permiso.",
+   "archivo": "50a3b8a26ee337f0.mp3",
+   "ms": 3192
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Juno Teske",
+   "texto": "Ojo a Juno Teske, que pasa por el hueco que no había. la Hiena está con ganas.",
+   "archivo": "9edbeff4eef2f48e.mp3",
+   "ms": 4440
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Juno Teske",
+   "texto": "Campana. Última vuelta, y en cabeza va Juno Teske.",
+   "archivo": "b016153fff6b63f5.mp3",
+   "ms": 2856
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Juno Teske",
+   "texto": "Última vuelta. Juno Teske lidera, y la Hiena no va a regalar nada.",
+   "archivo": "c3220b46c285bc0b.mp3",
+   "ms": 3720
+  },
+  {
+   "evento": "gana",
+   "piloto": "Juno Teske",
+   "texto": "Bandera a cuadros. Gana Juno Teske. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "e9b25e6e41157f97.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "gana",
+   "piloto": "Juno Teske",
+   "texto": "Juno Teske cruza la meta en primer lugar. la Hiena se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "5ed60d5866934319.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "gana",
+   "piloto": "Juno Teske",
+   "texto": "Victoria para Juno Teske. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "fc2a7d012d676837.mp3",
+   "ms": 5256
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Dag Holm",
+   "texto": "El favorito de las casas es Dag Holm. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "f71019cc65d445c5.mp3",
+   "ms": 5712
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Dag Holm",
+   "texto": "Las cuotas lo tienen claro: Dag Holm, a quien en el paddock llaman el Lento, sale como favorito.",
+   "archivo": "58ed3685b917e899.mp3",
+   "ms": 5328
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Dag Holm",
+   "texto": "Y la cuota más alta es para Dag Holm. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "e027c4741e74768b.mp3",
+   "ms": 4944
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Dag Holm",
+   "texto": "Para los que viven al límite, Dag Holm, el Lento, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "c8422cea1d5c225b.mp3",
+   "ms": 5976
+  },
+  {
+   "evento": "lider",
+   "piloto": "Dag Holm",
+   "texto": "Dag Holm se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "03fafe42181147c4.mp3",
+   "ms": 2760
+  },
+  {
+   "evento": "lider",
+   "piloto": "Dag Holm",
+   "texto": "Nuevo líder: Dag Holm. el Lento manda en la carrera, al menos de momento.",
+   "archivo": "79af36f7b93a7cf1.mp3",
+   "ms": 4104
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Dag Holm",
+   "texto": "Adelanta Dag Holm. Limpio, rápido y sin pedir permiso.",
+   "archivo": "4f4d58fce9e98e82.mp3",
+   "ms": 3072
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Dag Holm",
+   "texto": "Ojo a Dag Holm, que pasa por el hueco que no había. el Lento está con ganas.",
+   "archivo": "430d1b1c1bf67cdd.mp3",
+   "ms": 4344
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Dag Holm",
+   "texto": "Campana. Última vuelta, y en cabeza va Dag Holm.",
+   "archivo": "ee24738f056a1910.mp3",
+   "ms": 2760
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Dag Holm",
+   "texto": "Última vuelta. Dag Holm lidera, y el Lento no va a regalar nada.",
+   "archivo": "e58d32381257f3e3.mp3",
+   "ms": 3624
+  },
+  {
+   "evento": "gana",
+   "piloto": "Dag Holm",
+   "texto": "Bandera a cuadros. Gana Dag Holm. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "b67617aa28bb87f0.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "gana",
+   "piloto": "Dag Holm",
+   "texto": "Dag Holm cruza la meta en primer lugar. el Lento se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "84b36435fb3f79c1.mp3",
+   "ms": 5712
+  },
+  {
+   "evento": "gana",
+   "piloto": "Dag Holm",
+   "texto": "Victoria para Dag Holm. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "d8c335f773a0caac.mp3",
+   "ms": 5160
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Vex Arrin",
+   "texto": "El favorito de las casas es Vex Arrin. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "572999ae73095fed.mp3",
+   "ms": 5760
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Vex Arrin",
+   "texto": "Las cuotas lo tienen claro: Vex Arrin, a quien en el paddock llaman Navaja, sale como favorito.",
+   "archivo": "a167043011c7c641.mp3",
+   "ms": 5256
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Vex Arrin",
+   "texto": "Y la cuota más alta es para Vex Arrin. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "bacf89882c104361.mp3",
+   "ms": 4992
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Vex Arrin",
+   "texto": "Para los que viven al límite, Vex Arrin, Navaja, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "9f21fd3ac02784f4.mp3",
+   "ms": 5928
+  },
+  {
+   "evento": "lider",
+   "piloto": "Vex Arrin",
+   "texto": "Vex Arrin se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "3bf594e4f9487d62.mp3",
+   "ms": 2808
+  },
+  {
+   "evento": "lider",
+   "piloto": "Vex Arrin",
+   "texto": "Nuevo líder: Vex Arrin. Navaja manda en la carrera, al menos de momento.",
+   "archivo": "e0be4595963e3fdb.mp3",
+   "ms": 4056
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Vex Arrin",
+   "texto": "Adelanta Vex Arrin. Limpio, rápido y sin pedir permiso.",
+   "archivo": "20c730347ef4927e.mp3",
+   "ms": 3144
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Vex Arrin",
+   "texto": "Ojo a Vex Arrin, que pasa por el hueco que no había. Navaja está con ganas.",
+   "archivo": "250d79237cd7d817.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Vex Arrin",
+   "texto": "Campana. Última vuelta, y en cabeza va Vex Arrin.",
+   "archivo": "2ab470b2702e4d71.mp3",
+   "ms": 2808
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Vex Arrin",
+   "texto": "Última vuelta. Vex Arrin lidera, y Navaja no va a regalar nada.",
+   "archivo": "e518809b6915c01d.mp3",
+   "ms": 3576
+  },
+  {
+   "evento": "gana",
+   "piloto": "Vex Arrin",
+   "texto": "Bandera a cuadros. Gana Vex Arrin. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "398129f7cf851d67.mp3",
+   "ms": 4224
+  },
+  {
+   "evento": "gana",
+   "piloto": "Vex Arrin",
+   "texto": "Vex Arrin cruza la meta en primer lugar. Navaja se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "17f39e31fc152c0c.mp3",
+   "ms": 5640
+  },
+  {
+   "evento": "gana",
+   "piloto": "Vex Arrin",
+   "texto": "Victoria para Vex Arrin. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "f52c6ee2c9b7edd5.mp3",
+   "ms": 5208
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Kai Benn",
+   "texto": "El favorito de las casas es Kai Benn. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "b8a690413887e25b.mp3",
+   "ms": 5712
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Kai Benn",
+   "texto": "Las cuotas lo tienen claro: Kai Benn, a quien en el paddock llaman Ráfaga, sale como favorito.",
+   "archivo": "f72909b92e30f80f.mp3",
+   "ms": 5256
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Kai Benn",
+   "texto": "Y la cuota más alta es para Kai Benn. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "afe9ee0ffe0bda71.mp3",
+   "ms": 4944
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Kai Benn",
+   "texto": "Para los que viven al límite, Kai Benn, Ráfaga, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "161cc01cbb6156e8.mp3",
+   "ms": 5928
+  },
+  {
+   "evento": "lider",
+   "piloto": "Kai Benn",
+   "texto": "Kai Benn se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "fe33414f0acc8a99.mp3",
+   "ms": 2760
+  },
+  {
+   "evento": "lider",
+   "piloto": "Kai Benn",
+   "texto": "Nuevo líder: Kai Benn. Ráfaga manda en la carrera, al menos de momento.",
+   "archivo": "bc1f59b8798a6137.mp3",
+   "ms": 4056
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Kai Benn",
+   "texto": "Adelanta Kai Benn. Limpio, rápido y sin pedir permiso.",
+   "archivo": "313d57326b031f4a.mp3",
+   "ms": 3072
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Kai Benn",
+   "texto": "Ojo a Kai Benn, que pasa por el hueco que no había. Ráfaga está con ganas.",
+   "archivo": "ff2abaea1549828e.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Kai Benn",
+   "texto": "Campana. Última vuelta, y en cabeza va Kai Benn.",
+   "archivo": "0cc23a76bdbe8bcc.mp3",
+   "ms": 2760
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Kai Benn",
+   "texto": "Última vuelta. Kai Benn lidera, y Ráfaga no va a regalar nada.",
+   "archivo": "9fbe4277b38e0ea2.mp3",
+   "ms": 3576
+  },
+  {
+   "evento": "gana",
+   "piloto": "Kai Benn",
+   "texto": "Bandera a cuadros. Gana Kai Benn. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "e45ed629668fbcd4.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "gana",
+   "piloto": "Kai Benn",
+   "texto": "Kai Benn cruza la meta en primer lugar. Ráfaga se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "cd3f1d5f5f0c0e2f.mp3",
+   "ms": 5640
+  },
+  {
+   "evento": "gana",
+   "piloto": "Kai Benn",
+   "texto": "Victoria para Kai Benn. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "4ef7edacc6d772fa.mp3",
+   "ms": 5160
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Oona Pell",
+   "texto": "El favorito de las casas es Oona Pell. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "6fbcc0fc42d68531.mp3",
+   "ms": 5760
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Oona Pell",
+   "texto": "Las cuotas lo tienen claro: Oona Pell, a quien en el paddock llaman la Muda, sale como favorito.",
+   "archivo": "ae19f2d83a8c5da5.mp3",
+   "ms": 5328
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Oona Pell",
+   "texto": "Y la cuota más alta es para Oona Pell. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "4e4ee1b2000a47de.mp3",
+   "ms": 4992
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Oona Pell",
+   "texto": "Para los que viven al límite, Oona Pell, la Muda, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "be6f6309d7b330ec.mp3",
+   "ms": 5976
+  },
+  {
+   "evento": "lider",
+   "piloto": "Oona Pell",
+   "texto": "Oona Pell se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "3d6ad2f3c552eaf1.mp3",
+   "ms": 2808
+  },
+  {
+   "evento": "lider",
+   "piloto": "Oona Pell",
+   "texto": "Nuevo líder: Oona Pell. la Muda manda en la carrera, al menos de momento.",
+   "archivo": "31e12631d9d3e2de.mp3",
+   "ms": 4104
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Oona Pell",
+   "texto": "Adelanta Oona Pell. Limpio, rápido y sin pedir permiso.",
+   "archivo": "66796530c54c96e1.mp3",
+   "ms": 3144
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Oona Pell",
+   "texto": "Ojo a Oona Pell, que pasa por el hueco que no había. la Muda está con ganas.",
+   "archivo": "56954d91c9a7895b.mp3",
+   "ms": 4344
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Oona Pell",
+   "texto": "Campana. Última vuelta, y en cabeza va Oona Pell.",
+   "archivo": "c9b3560e815707f0.mp3",
+   "ms": 2808
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Oona Pell",
+   "texto": "Última vuelta. Oona Pell lidera, y la Muda no va a regalar nada.",
+   "archivo": "d4424e60230c4346.mp3",
+   "ms": 3624
+  },
+  {
+   "evento": "gana",
+   "piloto": "Oona Pell",
+   "texto": "Bandera a cuadros. Gana Oona Pell. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "9daba3fed3914a93.mp3",
+   "ms": 4224
+  },
+  {
+   "evento": "gana",
+   "piloto": "Oona Pell",
+   "texto": "Oona Pell cruza la meta en primer lugar. la Muda se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "6fbfe69d5a2833d7.mp3",
+   "ms": 5712
+  },
+  {
+   "evento": "gana",
+   "piloto": "Oona Pell",
+   "texto": "Victoria para Oona Pell. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "ba0a1485da1a3812.mp3",
+   "ms": 5208
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Cass Ridley",
+   "texto": "El favorito de las casas es Cass Ridley. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "c15864a8e64d550b.mp3",
+   "ms": 5880
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Cass Ridley",
+   "texto": "Las cuotas lo tienen claro: Cass Ridley, a quien en el paddock llaman el Cojo, sale como favorito.",
+   "archivo": "2668c55aa31e0444.mp3",
+   "ms": 5448
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Cass Ridley",
+   "texto": "Y la cuota más alta es para Cass Ridley. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "57ed0478cc4925c0.mp3",
+   "ms": 5112
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Cass Ridley",
+   "texto": "Para los que viven al límite, Cass Ridley, el Cojo, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "5013b6f88da603b3.mp3",
+   "ms": 6096
+  },
+  {
+   "evento": "lider",
+   "piloto": "Cass Ridley",
+   "texto": "Cass Ridley se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "d82027ba54aa23ee.mp3",
+   "ms": 2904
+  },
+  {
+   "evento": "lider",
+   "piloto": "Cass Ridley",
+   "texto": "Nuevo líder: Cass Ridley. el Cojo manda en la carrera, al menos de momento.",
+   "archivo": "6498dc9e893f726e.mp3",
+   "ms": 4224
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Cass Ridley",
+   "texto": "Adelanta Cass Ridley. Limpio, rápido y sin pedir permiso.",
+   "archivo": "843db9e4482f1f25.mp3",
+   "ms": 3240
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Cass Ridley",
+   "texto": "Ojo a Cass Ridley, que pasa por el hueco que no había. el Cojo está con ganas.",
+   "archivo": "0c642fb9150a3cde.mp3",
+   "ms": 4440
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Cass Ridley",
+   "texto": "Campana. Última vuelta, y en cabeza va Cass Ridley.",
+   "archivo": "93935b28f1bb7443.mp3",
+   "ms": 2904
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Cass Ridley",
+   "texto": "Última vuelta. Cass Ridley lidera, y el Cojo no va a regalar nada.",
+   "archivo": "0c82ae5d4025a999.mp3",
+   "ms": 3720
+  },
+  {
+   "evento": "gana",
+   "piloto": "Cass Ridley",
+   "texto": "Bandera a cuadros. Gana Cass Ridley. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "83bc0301dbe2eb9c.mp3",
+   "ms": 4344
+  },
+  {
+   "evento": "gana",
+   "piloto": "Cass Ridley",
+   "texto": "Cass Ridley cruza la meta en primer lugar. el Cojo se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "cc2fbf4c2da12e00.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "gana",
+   "piloto": "Cass Ridley",
+   "texto": "Victoria para Cass Ridley. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "4d5fad3c6285e7fe.mp3",
+   "ms": 5328
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Zia Okon",
+   "texto": "El favorito de las casas es Zia Okon. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "66519654ba11ff5a.mp3",
+   "ms": 5712
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Zia Okon",
+   "texto": "Las cuotas lo tienen claro: Zia Okon, a quien en el paddock llaman Avispa, sale como favorito.",
+   "archivo": "f71b3709e43ac6d2.mp3",
+   "ms": 5208
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Zia Okon",
+   "texto": "Y la cuota más alta es para Zia Okon. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "75e455a8cea6841a.mp3",
+   "ms": 4944
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Zia Okon",
+   "texto": "Para los que viven al límite, Zia Okon, Avispa, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "ce9c301baf9a7412.mp3",
+   "ms": 5880
+  },
+  {
+   "evento": "lider",
+   "piloto": "Zia Okon",
+   "texto": "Zia Okon se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "ceb61eadee77da40.mp3",
+   "ms": 2760
+  },
+  {
+   "evento": "lider",
+   "piloto": "Zia Okon",
+   "texto": "Nuevo líder: Zia Okon. Avispa manda en la carrera, al menos de momento.",
+   "archivo": "06e1e102be7b1605.mp3",
+   "ms": 4008
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Zia Okon",
+   "texto": "Adelanta Zia Okon. Limpio, rápido y sin pedir permiso.",
+   "archivo": "15caf2cecc46cd10.mp3",
+   "ms": 3072
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Zia Okon",
+   "texto": "Ojo a Zia Okon, que pasa por el hueco que no había. Avispa está con ganas.",
+   "archivo": "fe1a426d9e2d5684.mp3",
+   "ms": 4224
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Zia Okon",
+   "texto": "Campana. Última vuelta, y en cabeza va Zia Okon.",
+   "archivo": "f019f8ebdc971d4e.mp3",
+   "ms": 2760
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Zia Okon",
+   "texto": "Última vuelta. Zia Okon lidera, y Avispa no va a regalar nada.",
+   "archivo": "58cc080b2c17f424.mp3",
+   "ms": 3528
+  },
+  {
+   "evento": "gana",
+   "piloto": "Zia Okon",
+   "texto": "Bandera a cuadros. Gana Zia Okon. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "de5296ea40ea7a03.mp3",
+   "ms": 4176
+  },
+  {
+   "evento": "gana",
+   "piloto": "Zia Okon",
+   "texto": "Zia Okon cruza la meta en primer lugar. Avispa se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "e14243d77b7dc513.mp3",
+   "ms": 5592
+  },
+  {
+   "evento": "gana",
+   "piloto": "Zia Okon",
+   "texto": "Victoria para Zia Okon. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "3c4bc0fd617ede50.mp3",
+   "ms": 5160
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Hector Lau",
+   "texto": "El favorito de las casas es Hector Lau. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "84b5f2b448fd1373.mp3",
+   "ms": 5880
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Hector Lau",
+   "texto": "Las cuotas lo tienen claro: Hector Lau, a quien en el paddock llaman el Viejo, sale como favorito.",
+   "archivo": "e7026373e6b9890e.mp3",
+   "ms": 5496
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Hector Lau",
+   "texto": "Y la cuota más alta es para Hector Lau. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "d6c0cea05393fc9d.mp3",
+   "ms": 5112
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Hector Lau",
+   "texto": "Para los que viven al límite, Hector Lau, el Viejo, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "252e9ee79d42d6a2.mp3",
+   "ms": 6144
+  },
+  {
+   "evento": "lider",
+   "piloto": "Hector Lau",
+   "texto": "Hector Lau se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "b464a94678390cd6.mp3",
+   "ms": 2904
+  },
+  {
+   "evento": "lider",
+   "piloto": "Hector Lau",
+   "texto": "Nuevo líder: Hector Lau. el Viejo manda en la carrera, al menos de momento.",
+   "archivo": "ac7af03b741146bf.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Hector Lau",
+   "texto": "Adelanta Hector Lau. Limpio, rápido y sin pedir permiso.",
+   "archivo": "8bc4effe5ef7ea81.mp3",
+   "ms": 3240
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Hector Lau",
+   "texto": "Ojo a Hector Lau, que pasa por el hueco que no había. el Viejo está con ganas.",
+   "archivo": "0de14b05ad2be79f.mp3",
+   "ms": 4488
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Hector Lau",
+   "texto": "Campana. Última vuelta, y en cabeza va Hector Lau.",
+   "archivo": "ca123600314dc2e2.mp3",
+   "ms": 2904
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Hector Lau",
+   "texto": "Última vuelta. Hector Lau lidera, y el Viejo no va a regalar nada.",
+   "archivo": "28a51e8074671a74.mp3",
+   "ms": 3792
+  },
+  {
+   "evento": "gana",
+   "piloto": "Hector Lau",
+   "texto": "Bandera a cuadros. Gana Hector Lau. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "af831a38e708da14.mp3",
+   "ms": 4344
+  },
+  {
+   "evento": "gana",
+   "piloto": "Hector Lau",
+   "texto": "Hector Lau cruza la meta en primer lugar. el Viejo se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "91ce2b2adce84941.mp3",
+   "ms": 5880
+  },
+  {
+   "evento": "gana",
+   "piloto": "Hector Lau",
+   "texto": "Victoria para Hector Lau. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "2fb3cfbfda3b28c0.mp3",
+   "ms": 5328
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Lin Sorrow",
+   "texto": "El favorito de las casas es Lin Sorrow. Las máquinas lo pagan tan poco que casi da vergüenza apostarle.",
+   "archivo": "8227e9d0935ac6b2.mp3",
+   "ms": 5808
+  },
+  {
+   "evento": "favorito",
+   "piloto": "Lin Sorrow",
+   "texto": "Las cuotas lo tienen claro: Lin Sorrow, a quien en el paddock llaman la Sombra, sale como favorito.",
+   "archivo": "52c99e36809cc2f8.mp3",
+   "ms": 5496
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Lin Sorrow",
+   "texto": "Y la cuota más alta es para Lin Sorrow. Si gana, se jubilan ustedes. Si no, lo de siempre.",
+   "archivo": "f61698c493ff5d99.mp3",
+   "ms": 5064
+  },
+  {
+   "evento": "cuota_alta",
+   "piloto": "Lin Sorrow",
+   "texto": "Para los que viven al límite, Lin Sorrow, la Sombra, paga lo que nadie más se atreve a pagar. Por algo será.",
+   "archivo": "1790c3f9a95ecdec.mp3",
+   "ms": 6144
+  },
+  {
+   "evento": "lider",
+   "piloto": "Lin Sorrow",
+   "texto": "Lin Sorrow se pone en cabeza. Y la cantina, de pie.",
+   "archivo": "8352e9169958657b.mp3",
+   "ms": 2856
+  },
+  {
+   "evento": "lider",
+   "piloto": "Lin Sorrow",
+   "texto": "Nuevo líder: Lin Sorrow. la Sombra manda en la carrera, al menos de momento.",
+   "archivo": "47a2429447b73b63.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Lin Sorrow",
+   "texto": "Adelanta Lin Sorrow. Limpio, rápido y sin pedir permiso.",
+   "archivo": "8661b1c621a22567.mp3",
+   "ms": 3192
+  },
+  {
+   "evento": "adelanta",
+   "piloto": "Lin Sorrow",
+   "texto": "Ojo a Lin Sorrow, que pasa por el hueco que no había. la Sombra está con ganas.",
+   "archivo": "d4410addea6a60f6.mp3",
+   "ms": 4488
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Lin Sorrow",
+   "texto": "Campana. Última vuelta, y en cabeza va Lin Sorrow.",
+   "archivo": "15d2c0b7d3508142.mp3",
+   "ms": 2856
+  },
+  {
+   "evento": "ultima",
+   "piloto": "Lin Sorrow",
+   "texto": "Última vuelta. Lin Sorrow lidera, y la Sombra no va a regalar nada.",
+   "archivo": "4d7fac5b18ee94da.mp3",
+   "ms": 3792
+  },
+  {
+   "evento": "gana",
+   "piloto": "Lin Sorrow",
+   "texto": "Bandera a cuadros. Gana Lin Sorrow. Unos lo celebran, y la mayoría lo pagan.",
+   "archivo": "88fed9498630d89d.mp3",
+   "ms": 4296
+  },
+  {
+   "evento": "gana",
+   "piloto": "Lin Sorrow",
+   "texto": "Lin Sorrow cruza la meta en primer lugar. la Sombra se lleva la carrera, y alguno de ustedes, un disgusto.",
+   "archivo": "b88074561658a821.mp3",
+   "ms": 5880
+  },
+  {
+   "evento": "gana",
+   "piloto": "Lin Sorrow",
+   "texto": "Victoria para Lin Sorrow. Lo dijeron las cuotas, o no lo dijeron, eso ya depende de su apuesta.",
+   "archivo": "15485d88f0b3e901.mp3",
+   "ms": 5256
+  }
+ ]
+}

@@ -1,0 +1,560 @@
+{
+"prefijo": "hm_",
+"familia": "mineria",
+"suelo": [
+"hm_railes"
+],
+"piezas": {
+"hm_bocamina_a": [
+[
+0.0,
+2.5,
+5.75,
+13.0,
+5.0,
+9.5
+]
+],
+"hm_bocamina_b": [
+[
+0.0,
+2.5,
+5.75,
+15.0,
+5.0,
+12.5
+]
+],
+"hm_vagoneta_a": [
+[
+0.0,
+0.7,
+0.0,
+1.8,
+1.4,
+2.4
+]
+],
+"hm_vagoneta_b": [
+[
+-0.25,
+0.9,
+0.0,
+2.3,
+1.8,
+2.4
+]
+],
+"hm_railes": [],
+"hm_escombrera": [
+[
+0.0,
+2.25,
+0.0,
+10.0,
+4.5,
+10.0
+]
+],
+"hm_castillete": [
+[
+0.0,
+8.0,
+0.0,
+3.6,
+16.0,
+3.6
+]
+],
+"hm_torno": [
+[
+0.0,
+2.0,
+0.0,
+6.0,
+4.0,
+5.0
+]
+],
+"hm_excavadora_a": [
+[
+0.0,
+1.8,
+0.4,
+3.2,
+3.6,
+5.0
+]
+],
+"hm_excavadora_b": [
+[
+0.0,
+1.7,
+0.0,
+3.2,
+3.4,
+4.0
+]
+],
+"hm_volquete": [
+[
+0.0,
+1.7,
+0.0,
+4.0,
+3.4,
+6.8
+]
+],
+"hm_bulldozer": [
+[
+0.0,
+1.65,
+-0.5,
+3.8,
+3.3,
+4.8
+]
+],
+"hm_grua_torre": [
+[
+0.0,
+12.0,
+0.0,
+2.0,
+24.0,
+2.0
+]
+],
+"hm_grua_movil": [
+[
+0.0,
+1.9,
+0.1,
+3.6,
+3.8,
+4.6
+]
+],
+"hm_estructura": [
+[
+0.0,
+4.0,
+0.0,
+12.4,
+8.0,
+8.4
+]
+],
+"hm_tolva": [
+[
+0.0,
+3.5,
+0.0,
+4.4,
+7.0,
+4.4
+]
+],
+"hm_oleoducto_a": [
+[
+0.0,
+0.9,
+0.0,
+1.2,
+1.8,
+12.0
+]
+],
+"hm_oleoducto_roto": [
+[
+0.0,
+0.9,
+-0.5,
+1.2,
+1.8,
+11.0
+]
+],
+"hm_valvulas": [
+[
+1.1,
+1.1,
+0.0,
+5.8,
+2.2,
+2.6
+]
+],
+"hm_balancin": [
+[
+0.0,
+2.5,
+-0.55,
+2.0,
+5.0,
+8.1
+]
+],
+"hm_depositos": [
+[
+0.0,
+3.0,
+0.0,
+11.6,
+6.0,
+5.2
+]
+],
+"hm_caseta_obra": [
+[
+0.0,
+1.5,
+0.0,
+6.0,
+3.0,
+2.4
+]
+],
+"hm_vallas": [
+[
+0.0,
+0.55,
+0.0,
+8.0,
+1.1,
+1.2
+]
+],
+"hm_tuberias": [
+[
+0.0,
+1.1,
+0.0,
+3.0,
+2.2,
+8.0
+]
+]
+},
+"anclas": {
+"hm_bocamina_a": {
+"luz": [
+[
+1.9,
+2.6,
+-0.3,
+1.0,
+0.65,
+0.3,
+7.0
+]
+],
+"nucleo": [
+[
+0.0,
+1.0,
+-0.6
+]
+]
+},
+"hm_bocamina_b": {
+"nucleo": [
+[
+0.0,
+1.0,
+-0.8
+]
+]
+},
+"hm_vagoneta_a": {},
+"hm_vagoneta_b": {},
+"hm_railes": {},
+"hm_escombrera": {},
+"hm_castillete": {
+"nucleo": [
+[
+0.0,
+1.0,
+-2.8
+]
+]
+},
+"hm_torno": {
+"nucleo": [
+[
+0.0,
+1.0,
+-2.7
+]
+]
+},
+"hm_excavadora_a": {
+"nucleo": [
+[
+-1.0,
+1.4,
+-1.7
+]
+]
+},
+"hm_excavadora_b": {
+"nucleo": [
+[
+-1.0,
+1.4,
+-1.6
+]
+]
+},
+"hm_volquete": {
+"nucleo": [
+[
+-1.7,
+1.6,
+-2.6
+]
+]
+},
+"hm_bulldozer": {
+"nucleo": [
+[
+-1.3,
+1.4,
+0.6
+]
+]
+},
+"hm_grua_torre": {
+"baliza": [
+[
+0.0,
+28.1,
+0.0
+]
+],
+"nucleo": [
+[
+0.0,
+1.0,
+-2.1
+]
+]
+},
+"hm_grua_movil": {
+"nucleo": [
+[
+-1.0,
+1.4,
+-1.6
+]
+]
+},
+"hm_estructura": {
+"nucleo": [
+[
+0.0,
+1.0,
+-4.4
+]
+]
+},
+"hm_tolva": {
+"nucleo": [
+[
+0.0,
+1.0,
+-1.8
+]
+]
+},
+"hm_oleoducto_a": {},
+"hm_oleoducto_roto": {
+"fx": [
+[
+0.0,
+1.2,
+-2.0,
+"vapor"
+]
+],
+"nucleo": [
+[
+0.8,
+1.0,
+-1.8
+]
+]
+},
+"hm_valvulas": {
+"nucleo": [
+[
+0.0,
+1.2,
+-1.5
+]
+]
+},
+"hm_balancin": {
+"fx": [
+[
+0.0,
+4.7,
+0.0,
+"balancin"
+]
+],
+"nucleo": [
+[
+1.1,
+1.0,
+0.0
+]
+]
+},
+"hm_depositos": {
+"nucleo": [
+[
+0.0,
+1.0,
+-2.7
+]
+]
+},
+"hm_caseta_obra": {
+"nucleo": [
+[
+0.0,
+1.0,
+-1.9
+]
+]
+},
+"hm_vallas": {},
+"hm_tuberias": {}
+},
+"huellas": {
+"hm_bocamina_a": [
+13.0,
+17.0
+],
+"hm_bocamina_b": [
+15.0,
+19.0
+],
+"hm_vagoneta_a": [
+2.0,
+2.6
+],
+"hm_vagoneta_b": [
+4.0,
+2.6
+],
+"hm_railes": [
+1.8,
+10.4
+],
+"hm_escombrera": [
+15.0,
+15.0
+],
+"hm_castillete": [
+5.4,
+14.0
+],
+"hm_torno": [
+6.6,
+5.6
+],
+"hm_excavadora_a": [
+3.6,
+10.6
+],
+"hm_excavadora_b": [
+3.4,
+8.2
+],
+"hm_volquete": [
+4.4,
+7.4
+],
+"hm_bulldozer": [
+4.0,
+5.2
+],
+"hm_grua_torre": [
+4.4,
+26.0
+],
+"hm_grua_movil": [
+4.2,
+20.0
+],
+"hm_estructura": [
+13.0,
+9.0
+],
+"hm_tolva": [
+4.6,
+13.0
+],
+"hm_oleoducto_a": [
+1.6,
+12.2
+],
+"hm_oleoducto_roto": [
+6.4,
+12.0
+],
+"hm_valvulas": [
+6.4,
+3.0
+],
+"hm_balancin": [
+2.4,
+9.4
+],
+"hm_depositos": [
+12.0,
+5.6
+],
+"hm_caseta_obra": [
+6.4,
+3.8
+],
+"hm_vallas": [
+8.4,
+4.8
+],
+"hm_tuberias": [
+3.2,
+8.2
+]
+},
+"alturas": {
+"hm_bocamina_a": 6.5,
+"hm_bocamina_b": 7.5,
+"hm_vagoneta_a": 1.6,
+"hm_vagoneta_b": 1.9,
+"hm_railes": 0.2,
+"hm_escombrera": 7.5,
+"hm_castillete": 18.4,
+"hm_torno": 7.0,
+"hm_excavadora_a": 5.6,
+"hm_excavadora_b": 7.6,
+"hm_volquete": 5.4,
+"hm_bulldozer": 3.4,
+"hm_grua_torre": 28.3,
+"hm_grua_movil": 4.0,
+"hm_estructura": 8.2,
+"hm_tolva": 7.2,
+"hm_oleoducto_a": 1.8,
+"hm_oleoducto_roto": 1.8,
+"hm_valvulas": 2.3,
+"hm_balancin": 6.6,
+"hm_depositos": 6.2,
+"hm_caseta_obra": 3.9,
+"hm_vallas": 1.2,
+"hm_tuberias": 2.3
+}
+}

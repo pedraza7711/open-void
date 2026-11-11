@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ConjuntoEquipable" load_steps=12 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/conjunto_equipable.gd" id="1"]
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="0"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Merodeador_Camisa.tres" id="2"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Merodeador_Tunica_Raida.tres" id="3"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Merodeador_Brazales.tres" id="4"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Merodeador_Faja.tres" id="5"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Merodeador_Pantalon.tres" id="6"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Merodeador_Botas.tres" id="7"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Merodeador_Guantes.tres" id="8"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Merodeador_Respirador.tres" id="9"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Merodeador_Poncho.tres" id="10"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Merodeador"
+cuerpo = "Femenino"
+items = Array[ExtResource("0")]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10")])

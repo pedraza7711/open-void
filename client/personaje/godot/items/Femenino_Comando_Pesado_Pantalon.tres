@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Comando_Pesado_Pantalon"
+cuerpo = "Femenino"
+slot = "Piernas"
+nodo_malla = "Femenino_Comando_Pesado_Pantalon"
+escena_suelta = "res://personaje/exportados/prendas/Femenino/Comando_Pesado_Pantalon.glb"
+oculta_partes = PackedStringArray("Piernas")
+capa = "reemplazo"
+oculta_slots = PackedStringArray()
+conjunto = "Comando_Pesado"

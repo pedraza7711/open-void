@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Guardabosques_Capa"
+cuerpo = "Masculino"
+slot = "Capa"
+nodo_malla = "Masculino_Guardabosques_Capa"
+escena_suelta = "res://personaje/exportados/prendas/Masculino/Guardabosques_Capa.glb"
+oculta_partes = PackedStringArray()
+capa = "superpuesta"
+oculta_slots = PackedStringArray()
+conjunto = "Guardabosques"

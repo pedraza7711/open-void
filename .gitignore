@@ -1,0 +1,66 @@
+# Node.js
+server/node_modules/
+server/data/*.tmp
+*.log
+
+# Godot 4
+client/.godot/
+*.import
+
+# Temporary
+*.bak
+temp_ext/
+
+# Beta (tools/publicar_beta.ps1)
+build/
+server/actualizaciones/publicado/
+lanzador/.godot/
+
+# ------------------------------------------------------------
+# Publicacion del codigo (10/11/2026, ver docs/INVENTARIO_TERCEROS.md)
+# Fuera: copias de seguridad, capturas, datos de jugadores y todo lo de terceros.
+# ------------------------------------------------------------
+_copias/
+_capturas*/
+_fotos*/
+_trailer/
+capturas_presumir/
+server/data/
+naves/temp_ext/
+*.blend1
+
+# Addons y paquetes de terceros (no van en el juego)
+blender/City_Generator_Addon/
+blender/physical-open-waters/
+blender/Blender - Physical Atmosphere2 v3.0.9/
+blender/true_terrain/
+blender/tt_hornear/
+blender/tt_erosion/
+blender/rockform/
+blender/rockform_rocas.blend
+
+# Sustituidos por los propios (arboles_propios.py), pendientes de borrar
+blender/stylizedTreeGeneratorAssets_Rei/
+blender/stylizedTreeGeneratorAssets_Rei.rar
+blender/arboles_estilizados.py
+blender/Low-Poly_Tree_Collection_01_blend.blend
+blender/Low-Poly_Tree_Collection_01_color.blend
+client/assets/vegetacion/arboles_estilizados.glb
+client/assets/vegetacion/hojas_estilizadas.png
+client/assets/vegetacion/arboles_bosque.glb
+client/assets/vegetacion/arboles_lowpoly.glb
+client/assets/vegetacion/arboles_bosque_color_*.png
+client/assets/vegetacion/arboles_lowpoly_color_*.png
+
+# Datos privados y dependencias (revision del 10/11/2026)
+**/node_modules/
+.claude/settings.local.json
+despliegue/maquina.txt
+despliegue/llave.txt
+docs/capturas/
+lluvia_ideas/salidas/
+# Repositorio aparte (github.com/pedraza7711/naves): el juego usa sus exportados en client/personaje
+naves/
+# Capturas sueltas de la raiz
+/*.png
+/*.jpg

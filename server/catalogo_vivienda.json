@@ -1,0 +1,28 @@
+{
+  "_nota": "Piezas para construir la vivienda a mano (server/vivienda_obra.js). Celda de 3 x 3 m y pisos de 3 m. ranura: celda (suelo/techo de un nivel), volumen (dentro de una celda: escalera, columna), borde (entre dos celdas: paredes), libre (sin rejilla). Las medidas de las libres son su caja; las de rejilla salen de la celda salvo ancho/fondo/alto que se indiquen. coste: unidades por ranura de material; el acabado dice de que clases.",
+  "acabados": {
+    "madera": { "nombre": "Biocompuesto", "clases": ["Sardina Estelar", "Atún de Plata", "Bacalao Polar", "Calamar Abisal"] },
+    "piedra": { "nombre": "Piedra", "clases": ["Veldspar", "Scordite"] },
+    "metal": { "nombre": "Metal", "clases": ["Pyroxeres", "Scordite", "Veldspar"], "factor": 1.5 }
+  },
+  "vidrio": ["Cristal Abisal", "Salmuera", "Agua Pesada"],
+  "piezas": [
+    { "id": "suelo", "nombre": "Suelo / techo", "ranura": "celda", "pisable": true, "sostiene": true, "n": 6 },
+    { "id": "techo_inclinado", "nombre": "Tejado inclinado", "ranura": "celda", "pisable": false, "sostiene": false, "alto": 1.5, "n": 8 },
+    { "id": "escalera", "nombre": "Escalera", "ranura": "volumen", "sostiene": true, "celdas": 2, "n": 12 },
+    { "id": "columna", "nombre": "Columna", "ranura": "volumen", "sostiene": true, "ancho": 0.4, "fondo": 0.4, "n": 3 },
+    { "id": "pared", "nombre": "Pared", "ranura": "borde", "sostiene": true, "n": 6 },
+    { "id": "pared_puerta", "nombre": "Pared con puerta", "ranura": "borde", "sostiene": true, "puerta": true, "n": 5 },
+    { "id": "pared_ventana", "nombre": "Pared con ventana", "ranura": "borde", "sostiene": true, "vidrio": 2, "n": 5 },
+    { "id": "media_pared", "nombre": "Media pared", "ranura": "borde", "sostiene": false, "alto": 1.2, "n": 3 },
+    { "id": "barandilla", "nombre": "Barandilla", "ranura": "borde", "sostiene": false, "alto": 1.0, "fondo": 0.08, "n": 2 },
+    { "id": "viga", "nombre": "Viga", "ranura": "libre", "ancho": 3.0, "fondo": 0.25, "alto": 0.3, "elevacion": 2.7, "n": 2 },
+    { "id": "puntal", "nombre": "Puntal", "ranura": "libre", "ancho": 0.25, "fondo": 0.25, "alto": 3.0, "n": 1 },
+    { "id": "toldo", "nombre": "Toldo", "ranura": "libre", "ancho": 3.0, "fondo": 1.5, "alto": 2.6, "elevacion": 2.2, "n": 3 },
+    { "id": "farol", "nombre": "Farol", "ranura": "libre", "ancho": 0.4, "fondo": 0.4, "alto": 2.4, "n": 2 },
+    { "id": "valla", "nombre": "Valla", "ranura": "libre", "ancho": 2.0, "fondo": 0.12, "alto": 1.0, "n": 2 },
+    { "id": "jardinera", "nombre": "Jardinera", "ranura": "libre", "ancho": 1.6, "fondo": 0.6, "alto": 0.6, "n": 3 },
+    { "id": "losa", "nombre": "Losa suelta", "ranura": "libre", "ancho": 3.0, "fondo": 3.0, "alto": 0.0, "elevacion": -0.15, "n": 6, "_nota": "Fuera de rejilla y con giro libre, para patios y caminos. Va por debajo de los pies (alto 0): encima caben muebles y paredes, y no sostiene nada. Se dibuja con el modelo del suelo (ObraCasa.gd)." },
+    { "id": "losa_media", "nombre": "Losa suelta pequeña", "ranura": "libre", "ancho": 1.5, "fondo": 1.5, "alto": 0.0, "elevacion": -0.15, "n": 2 }
+  ]
+}

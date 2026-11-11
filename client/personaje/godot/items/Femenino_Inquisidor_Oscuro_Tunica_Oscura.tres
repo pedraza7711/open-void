@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Inquisidor_Oscuro_Tunica_Oscura"
+cuerpo = "Femenino"
+slot = "Chaqueta"
+nodo_malla = "Femenino_Inquisidor_Oscuro_Tunica_Oscura"
+escena_suelta = "res://personaje/exportados/prendas/Femenino/Inquisidor_Oscuro_Tunica_Oscura.glb"
+oculta_partes = PackedStringArray("Torso", "Brazos")
+capa = "superpuesta"
+oculta_slots = PackedStringArray()
+conjunto = "Inquisidor_Oscuro"

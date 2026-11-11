@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ConjuntoEquipable" load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/conjunto_equipable.gd" id="1"]
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="0"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Prisionero_Mono.tres" id="2"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Prisionero_Pantalon.tres" id="3"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Prisionero_Botas.tres" id="4"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Prisionero_Grilletes.tres" id="5"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Prisionero_Collar_Localizador.tres" id="6"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Prisionero_Cinturon.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Prisionero"
+cuerpo = "Masculino"
+items = Array[ExtResource("0")]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7")])

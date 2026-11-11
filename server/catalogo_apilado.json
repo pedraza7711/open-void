@@ -1,0 +1,362 @@
+{
+ "comentario": "Apilado de la decoracion. superficie: altura (m sobre el suelo de la pieza) de su cara superior plana, donde se apoya lo que se le pone encima; medida con client/tests/deco_superficies.gd. Si una pieza de suelo no la tiene, cuenta su altura total. apoyable: false impide que la pieza se apoye en nada; por defecto todas las de suelo se pueden apoyar en cualquier cosa.",
+ "piezas": {
+  "mesa_centro": {
+   "superficie": 0.43,
+   "apoyable": true
+  },
+  "baul": {
+   "superficie": 0.47,
+   "apoyable": true
+  },
+  "arcon": {
+   "superficie": 0.55,
+   "apoyable": true
+  },
+  "mesita": {
+   "superficie": 0.57
+  },
+  "caja": {
+   "superficie": 0.71,
+   "apoyable": true
+  },
+  "escritorio": {
+   "superficie": 0.76
+  },
+  "escritorio_esquina": {
+   "superficie": 0.76
+  },
+  "mesa": {
+   "superficie": 0.77
+  },
+  "mesa_consola": {
+   "superficie": 0.79
+  },
+  "mesa_rustica": {
+   "superficie": 0.79
+  },
+  "comoda": {
+   "superficie": 0.8
+  },
+  "mesa_cartas": {
+   "superficie": 0.81
+  },
+  "mesa_comedor": {
+   "superficie": 0.82
+  },
+  "aparador": {
+   "superficie": 0.9
+  },
+  "encimera": {
+   "superficie": 0.92
+  },
+  "mesa_mapa": {
+   "superficie": 0.92
+  },
+  "cocina": {
+   "superficie": 0.93
+  },
+  "caja_fuerte": {
+   "superficie": 0.92
+  },
+  "mesa_billar": {
+   "superficie": 0.96
+  },
+  "consola": {
+   "superficie": 0.97
+  },
+  "barra": {
+   "superficie": 1.05
+  },
+  "mesa_alta": {
+   "superficie": 1.08
+  },
+  "pedestal": {
+   "superficie": 1.08
+  },
+  "archivador": {
+   "superficie": 1.38
+  },
+  "banco": {
+   "superficie": 0.92
+  },
+  "planta": {
+   "apoyable": true,
+   "superficie": 0.39
+  },
+  "bonsai": {
+   "apoyable": true,
+   "superficie": 0.2
+  },
+  "estatuilla_casco": {
+   "apoyable": true,
+   "superficie": 0.53
+  },
+  "maqueta": {
+   "apoyable": true,
+   "superficie": 0.84
+  },
+  "diorama_ciudad": {
+   "apoyable": true,
+   "superficie": 0.7
+  },
+  "cama": {
+   "superficie": 0.58
+  },
+  "armario": {
+   "superficie": 2.04
+  },
+  "sofa": {
+   "superficie": 0.66
+  },
+  "silla": {
+   "superficie": 0.53
+  },
+  "taburete": {
+   "superficie": 0.72
+  },
+  "estanteria": {
+   "superficie": 2.01
+  },
+  "lampara": {
+   "superficie": 1.75
+  },
+  "holomesa": {
+   "superficie": 0.8
+  },
+  "nevera": {
+   "superficie": 1.86
+  },
+  "arbol": {
+   "superficie": 0.54
+  },
+  "banera": {
+   "superficie": 0.42
+  },
+  "ducha": {
+   "superficie": 0.06
+  },
+  "inodoro": {
+   "superficie": 0.71
+  },
+  "lavabo": {
+   "superficie": 0.86
+  },
+  "sillon": {
+   "superficie": 0.73
+  },
+  "puf": {
+   "superficie": 0.34
+  },
+  "chimenea": {
+   "superficie": 1.31
+  },
+  "gramola": {
+   "superficie": 1.45
+  },
+  "sintetizador": {
+   "superficie": 0.88
+  },
+  "acuario": {
+   "superficie": 1.34
+  },
+  "vitrina": {
+   "superficie": 1.95
+  },
+  "estatua": {
+   "superficie": 0.2
+  },
+  "reloj": {
+   "superficie": 1.99
+  },
+  "dispensador": {
+   "superficie": 1.85
+  },
+  "banco_asiento": {
+   "superficie": 0.47
+  },
+  "rack": {
+   "superficie": 1.97
+  },
+  "impresora": {
+   "superficie": 0.89
+  },
+  "generador": {
+   "superficie": 1.02
+  },
+  "armeria": {
+   "superficie": 1.9
+  },
+  "cinta": {
+   "superficie": 0.26
+  },
+  "holo_nave": {
+   "superficie": 0.08
+  },
+  "holo_planeta": {
+   "superficie": 0.06
+  },
+  "holo_persona": {
+   "superficie": 0.07
+  },
+  "droide_utilitario": {
+   "superficie": 1.04
+  },
+  "droide_mayordomo": {
+   "superficie": 1.46
+  },
+  "tanque_regenerador": {
+   "superficie": 2.04
+  },
+  "terminal_datos": {
+   "superficie": 1.05
+  },
+  "esqueleto_reptil": {
+   "superficie": 0.14
+  },
+  "mesa_juego_holo": {
+   "superficie": 0.82
+  },
+  "brasero": {
+   "superficie": 0.9
+  },
+  "antorcha": {
+   "superficie": 1.86
+  },
+  "farola": {
+   "superficie": 3.5
+  },
+  "jardin_desierto": {
+   "superficie": 0.32
+  },
+  "jardin_exotico": {
+   "superficie": 0.32
+  },
+  "fuente": {
+   "superficie": 0.36
+  },
+  "columna": {
+   "superficie": 2.84
+  },
+  "arco": {
+   "superficie": 2.28
+  },
+  "muro_bajo": {
+   "superficie": 0.97
+  },
+  "glorieta": {
+   "superficie": 2.55
+  },
+  "andamio": {
+   "superficie": 2.22
+  },
+  "colector_humedad": {
+   "superficie": 2.98
+  },
+  "altar": {
+   "superficie": 0.98
+  },
+  "monumento": {
+   "superficie": 0.38
+  },
+  "reservado_cantina": {
+   "superficie": 0.14
+  },
+  "plataforma_meditacion": {
+   "superficie": 0.27
+  },
+  "litera": {
+   "superficie": 1.44
+  },
+  "divan": {
+   "superficie": 0.57
+  },
+  "silla_elegante": {
+   "superficie": 0.58
+  },
+  "sofa_modular": {
+   "superficie": 0.48
+  },
+  "silla_capullo": {
+   "superficie": 0.57
+  },
+  "cama_moderna": {
+   "superficie": 0.56
+  },
+  "alacena": {
+   "superficie": 2.04
+  },
+  "cama_rustica": {
+   "superficie": 0.61
+  },
+  "mecedora": {
+   "superficie": 0.47
+  },
+  "barril": {
+   "superficie": 1.1
+  },
+  "estufa": {
+   "superficie": 0.82
+  },
+  "taquilla": {
+   "superficie": 1.93
+  },
+  "estante_industrial": {
+   "superficie": 2.03
+  },
+  "estatua_heroe": {
+   "superficie": 0.78
+  },
+  "dispensador_cantina": {
+   "superficie": 0.9
+  },
+  "holo_criatura": {
+   "superficie": 0.07
+  },
+  "holo_comandante": {
+   "superficie": 0.08
+  },
+  "droide_carga": {
+   "superficie": 0.97
+  },
+  "taburete_alto": {
+   "superficie": 0.86
+  },
+  "escenario": {
+   "superficie": 0.43
+  },
+  "seto": {
+   "superficie": 1
+  },
+  "estanque": {
+   "superficie": 0.06
+  },
+  "cartel_casa": {
+   "superficie": 0.1
+  },
+  "hamaca": {
+   "superficie": 0.74
+  },
+  "cuna": {
+   "superficie": 0.4
+  },
+  "bandeja": {
+   "superficie": 0.03
+  },
+  "tablero_ajedrez": {
+   "superficie": 0.022
+  },
+  "libro": {
+   "superficie": 0.034
+  },
+  "cuaderno": {
+   "superficie": 0.014
+  },
+  "tableta": {
+   "superficie": 0.01
+  },
+  "plato": {
+   "superficie": 0.02
+  }
+ }
+}

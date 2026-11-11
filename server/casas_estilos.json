@@ -1,0 +1,182 @@
+{
+ "adobe": {
+  "familia": "adobe",
+  "nombre": "Adobe de las dunas",
+  "extra": 300,
+  "descripcion": "Arenisca y vigas de madera, con dos cúpulas y toldo de lona. Fresca en el desierto."
+ },
+ "adobe_granja": {
+  "familia": "adobe",
+  "nombre": "Granja de humedad",
+  "extra": 350,
+  "descripcion": "Casa de colono con cúpula grande, vaporizadores de humedad en el patio y escalera a la azotea."
+ },
+ "adobe_cantina": {
+  "familia": "adobe",
+  "nombre": "Cantina del viejo puerto",
+  "extra": 450,
+  "descripcion": "Arco en la puerta, toldos a rayas, azulejos azules y una terraza con cenador en la azotea."
+ },
+ "adobe_fortin": {
+  "familia": "adobe",
+  "nombre": "Fortín del desierto",
+  "extra": 550,
+  "descripcion": "Muros gruesos con almenas, torreón en la esquina y ventanas estrechas: para quien no quiere visitas."
+ },
+ "adobe_mercader": {
+  "familia": "adobe",
+  "nombre": "Casa de mercader",
+  "extra": 500,
+  "descripcion": "Tres cúpulas pequeñas, toldos a rayas rojas, barriles y un cenador con lona para vender a la sombra."
+ },
+ "adobe_oasis": {
+  "familia": "adobe",
+  "nombre": "Casa del oasis",
+  "extra": 650,
+  "descripcion": "Cúpula de azulejo azul, franja de mosaico, palmeras junto a la entrada y postigos verdes."
+ },
+ "marmol": {
+  "familia": "marmol",
+  "nombre": "Palacete del lago",
+  "extra": 600,
+  "descripcion": "Mármol claro, pórtico de columnas, arcos dorados y tejado verde con cúpula."
+ },
+ "marmol_villa": {
+  "familia": "marmol",
+  "nombre": "Villa del diplomático",
+  "extra": 750,
+  "descripcion": "Pórtico de seis columnas, azotea con balaustrada y dos cúpulas doradas. La casa de un diplomático."
+ },
+ "marmol_lago": {
+  "familia": "marmol",
+  "nombre": "Casa del lago",
+  "extra": 550,
+  "descripcion": "Piedra cálida y madera, porche de vigas con tarima delante, tejado de teja y chimenea. Para vivir junto al agua."
+ },
+ "marmol_torre": {
+  "familia": "marmol",
+  "nombre": "Villa con torre",
+  "extra": 800,
+  "descripcion": "Torreón de esquina con tejado cónico, tejado a cuatro aguas y pórtico de dos columnas."
+ },
+ "marmol_jardin": {
+  "familia": "marmol",
+  "nombre": "Casa jardín",
+  "extra": 650,
+  "descripcion": "Azotea ajardinada con cenador y balaustrada, jardineras en la fachada y arcos en las ventanas."
+ },
+ "marmol_cupulas": {
+  "familia": "marmol",
+  "nombre": "Casa de las cúpulas",
+  "extra": 900,
+  "descripcion": "Tres cúpulas de teja verde sobre una azotea con balaustrada, y pórtico de cuatro columnas."
+ },
+ "cristal": {
+  "familia": "cristal",
+  "nombre": "Moderna de astillero",
+  "extra": 500,
+  "descripcion": "Hormigón y paneles azules, grandes ventanales, marquesina y tira de neón."
+ },
+ "cristal_astillero": {
+  "familia": "cristal",
+  "nombre": "Casa de astillero",
+  "extra": 550,
+  "descripcion": "Estética industrial: franjas de peligro, grúa de pórtico, contenedores en la azotea y tuberías vistas."
+ },
+ "cristal_neon": {
+  "familia": "cristal",
+  "nombre": "Torre de neón",
+  "extra": 700,
+  "descripcion": "Fachada oscura recorrida de neón magenta, letrero vertical y ventanas en cinta. Se ve desde lejos."
+ },
+ "cristal_loft": {
+  "familia": "cristal",
+  "nombre": "Loft de cristal",
+  "extra": 800,
+  "descripcion": "Casi todo cristal, terraza en la azotea con barandilla de vidrio, tumbonas y jardineras."
+ },
+ "cristal_puerto": {
+  "familia": "cristal",
+  "nombre": "Casa de puerto",
+  "extra": 500,
+  "descripcion": "Contenedores apilados junto a la fachada, mástiles con luces y un radar giratorio en el techo."
+ },
+ "cristal_azotea": {
+  "familia": "cristal",
+  "nombre": "Casa con piscina",
+  "extra": 750,
+  "descripcion": "Piscina en la azotea con tarima y sombrilla, terraza con barandilla, paneles solares y marquesina."
+ },
+ "generica": {
+  "familia": "generica",
+  "nombre": "Prefabricada",
+  "extra": 150,
+  "descripcion": "Chapa ondulada, tejado a dos aguas y aire acondicionado. Sencilla y resistente."
+ },
+ "generica_cabana": {
+  "familia": "generica",
+  "nombre": "Cabaña de madera",
+  "extra": 200,
+  "descripcion": "Tablas de madera, porche con barandilla, chimenea de piedra y tejado a dos aguas."
+ },
+ "generica_modular": {
+  "familia": "generica",
+  "nombre": "Módulo prefabricado",
+  "extra": 180,
+  "descripcion": "Cubo blanco de paneles con franja naranja, ventanal corrido, azotea con aire y paneles solares."
+ },
+ "generica_colonial": {
+  "familia": "generica",
+  "nombre": "Casa colonial",
+  "extra": 250,
+  "descripcion": "Paredes encaladas, tejado rojo con buhardillas, porche de columnas, persianas y chimenea de ladrillo."
+ },
+ "generica_chalet": {
+  "familia": "generica",
+  "nombre": "Chalet alpino",
+  "extra": 300,
+  "descripcion": "Tejado empinado de dos aguas hacia la fachada, base de piedra, revestimiento de madera y chimenea."
+ },
+ "generica_taller": {
+  "familia": "generica",
+  "nombre": "Casa-taller",
+  "extra": 200,
+  "descripcion": "Tejado en dientes de sierra con claraboyas, depósito de agua, tubería vista y ventanas altas."
+ },
+ "basalto": {
+  "familia": "basalto",
+  "nombre": "Búnker de lava",
+  "extra": 800,
+  "descripcion": "Basalto negro con vetas de lava, puerta blindada y aletas de refrigeración."
+ },
+ "basalto_forja": {
+  "familia": "basalto",
+  "nombre": "Forja volcánica",
+  "extra": 900,
+  "descripcion": "Tres chimeneas incandescentes, canal de lava junto a la puerta, yunque y tuberías de refrigeración."
+ },
+ "basalto_obsidiana": {
+  "familia": "basalto",
+  "nombre": "Casa de obsidiana",
+  "extra": 1000,
+  "descripcion": "Muros de vidrio volcánico y cristales rojos que brotan de las esquinas y del tejado."
+ },
+ "basalto_ciudadela": {
+  "familia": "basalto",
+  "nombre": "Ciudadela",
+  "extra": 1100,
+  "descripcion": "Techo escalonado tipo zigurat, cuatro torres con brasas y estandartes en la fachada."
+ },
+ "basalto_geotermica": {
+  "familia": "basalto",
+  "nombre": "Planta geotérmica",
+  "extra": 900,
+  "descripcion": "Tanques y tuberías por todas partes, chorros de vapor en el techo y pasarela con barandilla."
+ },
+ "basalto_roca": {
+  "familia": "basalto",
+  "nombre": "Casa de roca",
+  "extra": 750,
+  "descripcion": "Un refugio excavado entre peñascos: rocas apiladas en los lados y el tejado, y grietas de lava."
+ }
+}

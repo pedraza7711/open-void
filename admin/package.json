@@ -1,0 +1,16 @@
+{
+  "name": "naves-admin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "App de administracion: ideas -> eventos programados en el buzon del servidor",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node tests/plan.js && node tests/ia_llamacpp.js",
+    "test:vivo": "node tests/ia_llamacpp_en_vivo.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.125.0",
+    "zod": "^4.6.5"
+  }
+}

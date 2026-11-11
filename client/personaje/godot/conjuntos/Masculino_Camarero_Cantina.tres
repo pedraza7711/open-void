@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ConjuntoEquipable" load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/conjunto_equipable.gd" id="1"]
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="0"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Camarero_Cantina_Camisa.tres" id="2"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Camarero_Cantina_Chaleco.tres" id="3"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Camarero_Cantina_Faldon.tres" id="4"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Camarero_Cantina_Cinturon.tres" id="5"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Camarero_Cantina_Pantalon.tres" id="6"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Camarero_Cantina_Botas.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Camarero_Cantina"
+cuerpo = "Masculino"
+items = Array[ExtResource("0")]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7")])

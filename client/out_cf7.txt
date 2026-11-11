@@ -1,0 +1,47 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.329 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060 SUPER
+
+[NetworkManager] Conectando a ws://127.0.0.1:8080
+WARNING: Target and up vectors are colinear. This is not advised as it may cause unwanted rotation around local Z axis.
+   at: looking_at (core/math/basis.cpp:1045)
+   GDScript backtrace (most recent call first):
+       [0] _ejecuta (res://tests/_canyon_fotos.gd:185)
+  patch=false half=0.0 cell~0.0 mesh_vis=false
+[foto] 01_orbita
+WARNING: Target and up vectors are colinear. This is not advised as it may cause unwanted rotation around local Z axis.
+   at: looking_at (core/math/basis.cpp:1045)
+   GDScript backtrace (most recent call first):
+       [0] _ejecuta (res://tests/_canyon_fotos.gd:185)
+  patch=true half=7992.19295096673 cell~62.683866282092 mesh_vis=true
+[foto] 02_alta
+WARNING: Target and up vectors are colinear. This is not advised as it may cause unwanted rotation around local Z axis.
+   at: looking_at (core/math/basis.cpp:1045)
+   GDScript backtrace (most recent call first):
+       [0] _ejecuta (res://tests/_canyon_fotos.gd:185)
+  patch=true half=4159.75679938187 cell~32.6255435245637 mesh_vis=true
+[foto] 03_aproximacion
+WARNING: Target and up vectors are colinear. This is not advised as it may cause unwanted rotation around local Z axis.
+   at: looking_at (core/math/basis.cpp:1045)
+   GDScript backtrace (most recent call first):
+       [0] _ejecuta (res://tests/_canyon_fotos.gd:185)
+  patch=true half=2360.91142839795 cell~18.5169523795918 mesh_vis=true
+[foto] 04_baja
+  patch=true half=2580.23512231813 cell~20.2371382142598 mesh_vis=true
+[foto] 05_zona2a_aerea
+  patch=true half=1599.93221320213 cell~12.5484879466834 mesh_vis=true
+[foto] 05_zona2b_vuelo_bajo
+  patch=true half=1599.93221320213 cell~12.5484879466834 mesh_vis=true
+[foto] 06_zona3a_aerea
+  patch=true half=947.04531029414 cell~7.42780635524816 mesh_vis=true
+[foto] 06_zona3b_vuelo_bajo
+  patch=true half=3379.89619368115 cell~26.5089897543619 mesh_vis=true
+[foto] 07_zona4a_aerea
+  patch=true half=300.0 cell~2.35294117647059 mesh_vis=true
+[foto] 07_zona4b_vuelo_bajo
+  patch=true half=300.0 cell~2.35294117647059 mesh_vis=true
+[foto] 09_garganta_d1
+  patch=true half=882.800021542664 cell~6.92392173758952 mesh_vis=true
+[foto] 10_garganta_d3
+  patch=true half=882.800021542664 cell~6.92392173758952 mesh_vis=true
+[foto] 08_meseta_posado
+LISTO user://shots_canyon2

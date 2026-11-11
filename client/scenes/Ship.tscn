@@ -1,0 +1,209 @@
+[gd_scene load_steps=23 format=3 uid="uid://ship_scene_001"]
+
+[ext_resource type="Script" path="res://scripts/ShipController.gd" id="1_ship_script"]
+
+[sub_resource type="PrismMesh" id="PrismMesh_hull"]
+size = Vector3(2.2, 1.2, 5.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wings"]
+size = Vector3(7.2, 0.15, 2.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wingtips"]
+size = Vector3(0.4, 0.8, 1.8)
+
+[sub_resource type="PrismMesh" id="PrismMesh_cockpit"]
+size = Vector3(1.2, 0.7, 2.2)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_engine"]
+top_radius = 0.45
+bottom_radius = 0.55
+height = 1.4
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_plume"]
+top_radius = 0.30
+bottom_radius = 0.03
+height = 1.7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_cannon"]
+top_radius = 0.08
+bottom_radius = 0.1
+height = 2.2
+
+[sub_resource type="SphereMesh" id="SphereMesh_muzzle"]
+radius = 0.15
+height = 0.3
+
+[sub_resource type="SphereMesh" id="SphereMesh_shield"]
+radius = 4.2
+height = 8.4
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_shield"]
+transparency = 1
+albedo_color = Color(0.1, 0.6, 1, 0.12)
+emission_enabled = true
+emission = Color(0, 0.5, 1, 1)
+emission_energy_multiplier = 0.6
+rim_enabled = true
+rim = 0.85
+rim_tint = 0.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_plume"]
+transparency = 1
+albedo_color = Color(0.35, 0.75, 1, 0.55)
+emission_enabled = true
+emission = Color(0.15, 0.6, 1, 1)
+emission_energy_multiplier = 1.8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_muzzle"]
+albedo_color = Color(0.1, 0.9, 1, 1)
+emission_enabled = true
+emission = Color(0.1, 0.8, 1, 1)
+emission_energy_multiplier = 1.4
+
+[sub_resource type="BoxMesh" id="BoxMesh_stabilizer"]
+size = Vector3(0.15, 1.4, 1.8)
+
+[sub_resource type="TorusMesh" id="TorusMesh_lock"]
+inner_radius = 4.6
+outer_radius = 4.9
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lock"]
+transparency = 1
+albedo_color = Color(1, 0.1, 0.1, 0.85)
+emission_enabled = true
+emission = Color(1, 0.2, 0.1, 1)
+emission_energy_multiplier = 3.5
+
+[sub_resource type="Curve" id="Curve_trail_scale"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_scale"]
+curve = SubResource("Curve_trail_scale")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_trail"]
+direction = Vector3(0, 0, -1)
+spread = 5.0
+initial_velocity_min = 2.0
+initial_velocity_max = 6.0
+gravity = Vector3(0, 0, 0)
+scale_curve = SubResource("CurveTexture_scale")
+color = Color(0.2, 0.8, 1, 0.8)
+
+[sub_resource type="QuadMesh" id="QuadMesh_particle"]
+size = Vector2(0.4, 0.4)
+
+[node name="Ship" type="Node3D"]
+script = ExtResource("1_ship_script")
+
+[node name="VisualPivot" type="Node3D" parent="."]
+
+[node name="ShipMesh" type="MeshInstance3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0)
+mesh = SubResource("PrismMesh_hull")
+
+[node name="WingsMesh" type="MeshInstance3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, -0.4)
+mesh = SubResource("BoxMesh_wings")
+
+[node name="WingTipLeft" type="MeshInstance3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 0.1, -0.4)
+mesh = SubResource("BoxMesh_wingtips")
+
+[node name="WingTipRight" type="MeshInstance3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6, 0.1, -0.4)
+mesh = SubResource("BoxMesh_wingtips")
+
+[node name="CockpitMesh" type="MeshInstance3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0.35, 0.8)
+mesh = SubResource("PrismMesh_cockpit")
+
+[node name="VerticalFin" type="MeshInstance3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, 0.939693, -0.34202, 0, 0.34202, 0.939693, 0, 0.8, -1.8)
+mesh = SubResource("BoxMesh_stabilizer")
+
+[node name="CannonLeft" type="MeshInstance3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -3.6, -0.2, 0.6)
+mesh = SubResource("CylinderMesh_cannon")
+
+[node name="MuzzleGlow" type="MeshInstance3D" parent="VisualPivot/CannonLeft"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+mesh = SubResource("SphereMesh_muzzle")
+surface_material_override/0 = SubResource("StandardMaterial3D_muzzle")
+
+[node name="CannonRight" type="MeshInstance3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 3.6, -0.2, 0.6)
+mesh = SubResource("CylinderMesh_cannon")
+
+[node name="MuzzleGlow" type="MeshInstance3D" parent="VisualPivot/CannonRight"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+mesh = SubResource("SphereMesh_muzzle")
+surface_material_override/0 = SubResource("StandardMaterial3D_muzzle")
+
+[node name="EngineLeft" type="MeshInstance3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -1.0, -0.1, -2.4)
+mesh = SubResource("CylinderMesh_engine")
+
+[node name="PlumeLeft" type="MeshInstance3D" parent="VisualPivot/EngineLeft"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.8, 0)
+mesh = SubResource("CylinderMesh_plume")
+surface_material_override/0 = SubResource("StandardMaterial3D_plume")
+
+[node name="EngineRight" type="MeshInstance3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 1.0, -0.1, -2.4)
+mesh = SubResource("CylinderMesh_engine")
+
+[node name="PlumeRight" type="MeshInstance3D" parent="VisualPivot/EngineRight"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.8, 0)
+mesh = SubResource("CylinderMesh_plume")
+surface_material_override/0 = SubResource("StandardMaterial3D_plume")
+
+[node name="EngineParticles" type="GPUParticles3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, -3.2)
+amount = 32
+lifetime = 0.6
+process_material = SubResource("ParticleProcessMaterial_trail")
+draw_pass_1 = SubResource("QuadMesh_particle")
+
+[node name="TargetReticle" type="MeshInstance3D" parent="VisualPivot"]
+visible = false
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0)
+mesh = SubResource("TorusMesh_lock")
+surface_material_override/0 = SubResource("StandardMaterial3D_lock")
+
+[node name="ShieldBubble" type="MeshInstance3D" parent="VisualPivot"]
+visible = false
+mesh = SubResource("SphereMesh_shield")
+surface_material_override/0 = SubResource("StandardMaterial3D_shield")
+
+[node name="ThrustLight" type="OmniLight3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, -4.1)
+light_color = Color(0.2, 0.8, 1, 1)
+light_energy = 1.6
+light_specular = 0.4
+omni_range = 3.2
+omni_attenuation = 1.6
+
+[node name="PortWingLight" type="OmniLight3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, -0.2, -0.4)
+light_color = Color(1, 0.1, 0.1, 1)
+light_energy = 0.55
+light_specular = 0.2
+omni_range = 1.3
+omni_attenuation = 2.0
+
+[node name="StarboardWingLight" type="OmniLight3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, -0.2, -0.4)
+light_color = Color(0.1, 1, 0.3, 1)
+light_energy = 0.55
+light_specular = 0.2
+omni_range = 1.3
+omni_attenuation = 2.0
+
+[node name="NameLabel" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8, 0)
+billboard = 1
+double_sided = false
+text = "Piloto"
+font_size = 28
+outline_size = 8

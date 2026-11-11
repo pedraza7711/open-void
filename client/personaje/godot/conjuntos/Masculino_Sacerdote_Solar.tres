@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ConjuntoEquipable" load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/conjunto_equipable.gd" id="1"]
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="0"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Sacerdote_Solar_Tunica_Interior.tres" id="2"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Sacerdote_Solar_Tunica_Solar.tres" id="3"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Sacerdote_Solar_Fajin.tres" id="4"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Sacerdote_Solar_Pantalon.tres" id="5"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Sacerdote_Solar_Botas.tres" id="6"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Sacerdote_Solar_Guantes.tres" id="7"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Sacerdote_Solar_Halo.tres" id="8"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Sacerdote_Solar_Mitra.tres" id="9"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Sacerdote_Solar"
+cuerpo = "Masculino"
+items = Array[ExtResource("0")]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9")])

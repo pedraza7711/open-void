@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Almirante_Imperial_Botas"
+cuerpo = "Masculino"
+slot = "Pies"
+nodo_malla = "Masculino_Almirante_Imperial_Botas"
+escena_suelta = "res://personaje/exportados/prendas/Masculino/Almirante_Imperial_Botas.glb"
+oculta_partes = PackedStringArray("Pies")
+capa = "reemplazo"
+oculta_slots = PackedStringArray()
+conjunto = "Almirante_Imperial"

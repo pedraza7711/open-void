@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Operativo_Imperial_Visor"
+cuerpo = "Femenino"
+slot = "Cara"
+nodo_malla = "Femenino_Operativo_Imperial_Visor"
+escena_suelta = "res://personaje/exportados/prendas/Femenino/Operativo_Imperial_Visor.glb"
+oculta_partes = PackedStringArray()
+capa = "superpuesta"
+oculta_slots = PackedStringArray()
+conjunto = "Operativo_Imperial"

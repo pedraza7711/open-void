@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Camarero_Cantina_Cinturon"
+cuerpo = "Masculino"
+slot = "Cintura"
+nodo_malla = "Masculino_Camarero_Cantina_Cinturon"
+escena_suelta = "res://personaje/exportados/prendas/Masculino/Camarero_Cantina_Cinturon.glb"
+oculta_partes = PackedStringArray()
+capa = "superpuesta"
+oculta_slots = PackedStringArray()
+conjunto = "Camarero_Cantina"

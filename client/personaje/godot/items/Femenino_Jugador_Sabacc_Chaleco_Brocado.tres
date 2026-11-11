@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Jugador_Sabacc_Chaleco_Brocado"
+cuerpo = "Femenino"
+slot = "Chaqueta"
+nodo_malla = "Femenino_Jugador_Sabacc_Chaleco_Brocado"
+escena_suelta = "res://personaje/exportados/prendas/Femenino/Jugador_Sabacc_Chaleco_Brocado.glb"
+oculta_partes = PackedStringArray()
+capa = "superpuesta"
+oculta_slots = PackedStringArray()
+conjunto = "Jugador_Sabacc"

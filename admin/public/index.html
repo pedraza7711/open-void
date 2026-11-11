@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mando de eventos</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="cabecera">
+  <div class="marca">
+    <span class="marca-icono" aria-hidden="true">◈</span>
+    <div>
+      <h1>Mando de eventos</h1>
+      <p class="sub">Ideas que se convierten en sucesos del mundo, a su hora.</p>
+    </div>
+  </div>
+  <div class="luces" id="luces"></div>
+</header>
+
+<nav class="pestanas" role="tablist">
+  <button class="pestana activa" data-vista="idea" role="tab">Nueva idea</button>
+  <button class="pestana" data-vista="cola" role="tab">Cola del mundo <span class="contador" id="contador-cola"></span></button>
+  <button class="pestana" data-vista="respuestas" role="tab">Respuestas <span class="contador" id="contador-resp"></span></button>
+  <button class="pestana" data-vista="admins" role="tab">Admins del editor <span class="contador" id="contador-admins"></span></button>
+  <button class="pestana" data-vista="radio" role="tab">📻 Radio <span class="contador" id="contador-radio"></span></button>
+  <button class="pestana" data-vista="ianave" role="tab">🛰 IA de la nave <span class="contador" id="contador-ianave"></span></button>
+  <button class="pestana" data-vista="ajustes" role="tab">⚙ Ajustes del juego <span class="contador" id="contador-ajustes"></span></button>
+</nav>
+
+<main>
+  <!-- ============ NUEVA IDEA ============ -->
+  <section class="vista activa" id="vista-idea">
+    <div class="tarjeta">
+      <label class="etiqueta" for="idea">La idea</label>
+      <textarea id="idea" rows="4" placeholder="Por ejemplo: una banda pirata ataca el astillero al anochecer; mientras dura el combate no llega Pyroxeres y los precios se disparan, y después aparece chatarra que se puede recuperar."></textarea>
+      <div class="fila-controles">
+        <div class="campo">
+          <label class="etiqueta" for="inicio">Empieza</label>
+          <input type="datetime-local" id="inicio">
+        </div>
+        <div class="botones">
+          <button class="boton secundario" id="a-mano">Empezar a mano</button>
+          <button class="boton primario" id="desarrollar">Desarrollar con IA</button>
+        </div>
+      </div>
+      <p class="aviso-ia" id="aviso-ia" hidden></p>
+    </div>
+
+    <div id="pensando" class="tarjeta pensando" hidden>
+      <div class="radar" aria-hidden="true"></div>
+      <p id="pensando-texto">La IA está desarrollando la idea. Suele tardar entre veinte segundos y un minuto.</p>
+    </div>
+
+    <div id="error-idea" class="tarjeta error" hidden></div>
+
+    <div id="plan" hidden>
+      <div class="tarjeta">
+        <div class="plan-cabecera">
+          <input class="titulo-plan" id="plan-titulo" placeholder="Nombre de la campaña">
+          <span class="campana" id="plan-campana"></span>
+        </div>
+        <p class="resumen" id="plan-resumen"></p>
+        <div id="plan-limitaciones" class="limitaciones" hidden>
+          <h3>Lo que el juego no puede hacer de esta idea</h3>
+          <ul></ul>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <h2 class="titulo-seccion">Línea de tiempo</h2>
+        <div id="linea-tiempo" class="linea-tiempo"></div>
+      </div>
+
+      <div id="eventos"></div>
+
+      <div class="barra-envio">
+        <button class="boton secundario" id="anadir">+ Añadir evento</button>
+        <div class="estado-envio" id="estado-envio"></div>
+        <button class="boton primario" id="enviar" disabled>Enviar al juego</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COLA ============ -->
+  <section class="vista" id="vista-cola">
+    <div class="tarjeta">
+      <h2 class="titulo-seccion">Programados</h2>
+      <div id="cola-programados" class="lista"></div>
+    </div>
+    <div class="tarjeta">
+      <h2 class="titulo-seccion">En curso</h2>
+      <div id="cola-curso" class="lista"></div>
+    </div>
+    <div class="tarjeta">
+      <h2 class="titulo-seccion">Recuperando el precio</h2>
+      <div id="cola-recuperando" class="lista"></div>
+    </div>
+  </section>
+
+  <!-- ============ RESPUESTAS ============ -->
+  <section class="vista" id="vista-respuestas">
+    <div class="tarjeta">
+      <h2 class="titulo-seccion">Lo que contestó el servidor</h2>
+      <div id="lista-respuestas" class="lista"></div>
+    </div>
+  </section>
+
+  <!-- ============ ADMINS DEL EDITOR DE MAPA ============ -->
+  <section class="vista" id="vista-admins">
+    <div class="tarjeta">
+      <h2 class="titulo-seccion">Admins del editor de mapa</h2>
+      <p class="item-texto">Los pilotos de esta lista pueden abrir el editor de mapa en el juego con <b>F10</b>:
+        colocar, mover, pintar y borrar objetos, y restaurar puntos de guardado. El cambio vale en el acto,
+        sin reiniciar el servidor.</p>
+      <div id="lista-admins" class="lista"></div>
+      <div class="fila-controles">
+        <div class="campo">
+          <label class="etiqueta" for="nuevo-admin">Añadir piloto</label>
+          <input id="nuevo-admin" list="pilotos-conocidos" placeholder="Nombre del piloto" maxlength="40">
+          <datalist id="pilotos-conocidos"></datalist>
+        </div>
+        <div class="botones">
+          <button class="boton primario" id="anadir-admin">Añadir</button>
+        </div>
+      </div>
+      <p class="aviso-ia" id="aviso-admins" hidden></p>
+      <p class="item-meta">Ojo: el juego entra por nombre y contraseña. Da el rol a pilotos que ya existan
+        (marcados ✓); un nombre libre se lo quedaría el primero que entre con él.</p>
+    </div>
+  </section>
+
+  <!-- ============ RADIO DEL MUNDO ============ -->
+  <section class="vista" id="vista-radio">
+    <div class="tarjeta">
+      <div class="radio-cabecera">
+        <h2 class="titulo-seccion">En el aire</h2>
+        <div class="luces" id="radio-luces"></div>
+      </div>
+      <div class="radio-ahora" id="radio-ahora">
+        <div class="radio-icono" id="radio-icono">📻</div>
+        <div class="radio-que">
+          <div class="radio-titulo" id="radio-titulo">—</div>
+          <div class="radio-texto" id="radio-texto"></div>
+          <div class="radio-barra"><div id="radio-progreso"></div></div>
+          <div class="radio-tiempos"><span id="radio-pos"></span><span id="radio-dur"></span></div>
+        </div>
+      </div>
+      <p class="item-meta" id="radio-siguiente"></p>
+      <div class="botones">
+        <button class="boton" id="radio-saltar">⏭ Saltar</button>
+        <button class="boton" id="radio-encender">Apagar emisora</button>
+      </div>
+      <details class="radio-historial">
+        <summary>Lo último que ha sonado</summary>
+        <div id="radio-historial" class="lista"></div>
+      </details>
+    </div>
+
+    <div class="tarjeta">
+      <h2 class="titulo-seccion">Comunicado</h2>
+      <p class="item-texto">El locutor lo lee en cuanto su voz esté lista (unos segundos), cortando lo que suene,
+        con su presentación de siempre.</p>
+      <textarea id="radio-aviso" rows="2" maxlength="1000" placeholder="Ej.: Esta noche habrá mantenimiento en la red estelar."></textarea>
+      <div class="botones"><button class="boton primario" id="radio-emitir">🎙 Emitir ahora</button></div>
+      <p class="aviso-ia" id="radio-aviso-error" hidden></p>
+    </div>
+
+    <div class="tarjeta">
+      <h2 class="titulo-seccion">Biblioteca musical <span class="item-meta" id="radio-cuenta"></span></h2>
+      <label class="radio-soltar" id="radio-soltar">
+        <input type="file" id="radio-archivos" accept=".mp3,audio/mpeg" multiple hidden>
+        <span>Arrastra aquí tus MP3 o <u>elígelos</u>. Suenan en la radio en menos de un minuto.</span>
+      </label>
+      <div id="radio-subidas" class="lista"></div>
+      <div class="radio-orden">
+        <label class="item-meta"><input type="checkbox" id="radio-aleatorio"> Mezclar (al azar, sin repetirse)</label>
+        <span class="item-meta" id="radio-orden-nota"></span>
+      </div>
+      <div id="radio-temas" class="lista"></div>
+      <h3 class="radio-sub">Cortinillas <span class="item-meta">(suenan antes de cada noticia)</span></h3>
+      <label class="radio-soltar pequena">
+        <input type="file" id="radio-archivos-cort" accept=".mp3,audio/mpeg" multiple hidden>
+        <span>Añadir cortinillas (MP3 cortos)</span>
+      </label>
+      <div id="radio-cortinillas" class="lista"></div>
+      <audio id="radio-escucha" hidden></audio>
+    </div>
+
+    <div class="tarjeta">
+      <h2 class="titulo-seccion">Locutor y emisora</h2>
+      <div class="rejilla">
+        <div class="campo ancho2"><label class="etiqueta" for="radio-emisora">Nombre de la emisora</label>
+          <input id="radio-emisora" maxlength="60"></div>
+        <div class="campo ancho2"><label class="etiqueta" for="radio-voz">Voz (F5-TTS)</label>
+          <select id="radio-voz"></select></div>
+        <div class="campo"><label class="etiqueta" for="radio-velocidad">Velocidad <span id="radio-velocidad-v"></span></label>
+          <input type="range" id="radio-velocidad" min="0.7" max="1.2" step="0.01"></div>
+        <div class="campo"><label class="etiqueta" for="radio-recordatorio">Recordar cada (min)</label>
+          <input type="number" id="radio-recordatorio" min="3" max="120" step="1"></div>
+        <div class="campo"><label class="etiqueta" for="radio-relleno">Charla entre temas <span id="radio-relleno-v"></span></label>
+          <input type="range" id="radio-relleno" min="0" max="1" step="0.05"></div>
+        <div class="campo"><label class="etiqueta" for="radio-boletin">Boletín del mercado cada (min, 0 = nunca)</label>
+          <input type="number" id="radio-boletin" min="0" max="240" step="5"></div>
+        <div class="campo"><label class="item-meta"><input type="checkbox" id="radio-sucesos" style="width:auto">
+          Contar lo que hacen los pilotos (recompensas, agresiones, derribos, bodegas perdidas)</label>
+          <label class="item-meta"><input type="checkbox" id="radio-dedicatorias" style="width:auto">
+          Admitir dedicatorias de los pilotos</label></div>
+        <div class="campo ancho2"><label class="etiqueta" for="radio-f5">Dirección de F5-TTS</label>
+          <input id="radio-f5" placeholder="http://127.0.0.1:8000"></div>
+      </div>
+      <div class="botones"><button class="boton primario" id="radio-guardar">Guardar ajustes</button>
+        <span class="item-meta" id="radio-guardado"></span></div>
+      <h3 class="radio-sub">Probar la voz</h3>
+      <textarea id="radio-prueba" rows="2">Les informamos de que todo sigue en orden en la red estelar. Dentro de lo que cabe.</textarea>
+      <div class="botones"><button class="boton" id="radio-probar">▶ Escuchar</button>
+        <span class="item-meta" id="radio-prueba-estado"></span></div>
+      <audio id="radio-prueba-audio" controls hidden></audio>
+    </div>
+  </section>
+
+  <section class="vista" id="vista-ianave">
+    <div class="tarjeta">
+      <div class="radio-cabecera">
+        <h2 class="titulo-seccion">IA de la nave</h2>
+        <div class="luces" id="ia-luces"></div>
+      </div>
+      <p class="item-texto">La voz de a bordo de cada piloto: comenta lo que le pasa (despegar, aterrizar, que le ataquen,
+        los daños, la carga) con un humor seco y algo cruel. Cada frase es un <b>dato</b> que siempre se dice y, a veces,
+        un <b>remate</b> detrás. Todo lo que no lleva cifras se graba de antemano con F5 en los ratos libres.</p>
+      <div class="ia-progreso"><div id="ia-progreso"></div></div>
+      <p class="item-meta" id="ia-pregrabado"></p>
+    </div>
+
+    <div class="tarjeta">
+      <h2 class="titulo-seccion">Ajustes</h2>
+      <div class="rejilla">
+        <div class="campo"><label class="item-meta"><input type="checkbox" id="ia-encendida" style="width:auto"> Encendida</label></div>
+        <div class="campo ancho2"><label class="etiqueta" for="ia-voz">Voz (F5-TTS)</label>
+          <select id="ia-voz"></select></div>
+        <div class="campo"><label class="etiqueta" for="ia-velocidad">Velocidad <span id="ia-velocidad-v"></span></label>
+          <input type="range" id="ia-velocidad" min="0.7" max="1.3" step="0.01"></div>
+        <div class="campo"><label class="etiqueta" for="ia-pausa">Pausa mínima entre comentarios (s)</label>
+          <input type="number" id="ia-pausa" min="0" max="3600" step="5"></div>
+        <div class="campo"><label class="etiqueta" for="ia-calma">Minutos de calma para hablar sola</label>
+          <input type="number" id="ia-calma" min="1" max="600" step="1"></div>
+        <div class="campo"><label class="etiqueta" for="ia-e2">Etapa familiar: despegues</label>
+          <input type="number" id="ia-e2" min="0" step="1"></div>
+        <div class="campo"><label class="etiqueta" for="ia-e3v">Etapa veterana: despegues</label>
+          <input type="number" id="ia-e3v" min="0" step="1"></div>
+        <div class="campo"><label class="etiqueta" for="ia-e3e">…y entregas</label>
+          <input type="number" id="ia-e3e" min="0" step="1"></div>
+        <div class="campo ancho2"><label class="etiqueta" for="ia-f5">Dirección de F5-TTS</label>
+          <input id="ia-f5" placeholder="http://127.0.0.1:8000"></div>
+      </div>
+      <div class="botones"><button class="boton primario" id="ia-guardar">Guardar ajustes</button>
+        <span class="item-meta" id="ia-guardado"></span></div>
+      <h3 class="radio-sub">Probar la voz</h3>
+      <textarea id="ia-prueba" rows="2">Despegando. Si tiene algo de lo que arrepentirse, ahora es un buen momento.</textarea>
+      <div class="botones"><button class="boton" id="ia-probar">▶ Escuchar</button>
+        <span class="item-meta" id="ia-prueba-estado"></span></div>
+      <audio id="ia-prueba-audio" controls hidden></audio>
+    </div>
+
+    <div class="tarjeta">
+      <h2 class="titulo-seccion">Momentos y frases</h2>
+      <p class="item-texto">Una frase por línea. <b>E1|</b>, <b>E2|</b>, <b>E3|</b> o <b>E23|</b> delante: solo en esas etapas
+        (1 fría, 2 familiar, 3 veterana). Sin marca, los datos valen siempre y los remates en la 2 y la 3.
+        Huecos: <code>{creditos}</code> <code>{misiles}</code> <code>{vuelos}</code> <code>{entregas}</code> <code>{derribado}</code>
+        <code>{bruscos}</code> <code>{criminal}</code> <code>{cajasRotas}</code> <code>{fallidos}</code> <code>{horas}</code>
+        (en palabras; los contadores, solo si valen 2 o más). Sin cifras ni exclamaciones: F5 las lee mal.</p>
+      <div id="ia-momentos"></div>
+    </div>
+
+    <div class="tarjeta">
+      <h2 class="titulo-seccion">Capitanes</h2>
+      <div id="ia-pilotos" class="lista"></div>
+    </div>
+  </section>
+
+  <!-- ============ AJUSTES DEL JUEGO ============ -->
+  <section class="vista" id="vista-ajustes">
+    <div class="tarjeta">
+      <h2 class="titulo-seccion">Ajustes del juego</h2>
+      <p class="item-texto">Números para afinar el juego sin tocar el código. Cada cambio se guarda al soltar el deslizador
+        y llega a todos los pilotos conectados en un par de segundos, sin reiniciar nada. Los marcados
+        <span class="etiqueta-ia">cambiado</span> no están como de fábrica.</p>
+      <p class="item-meta">Sobre los dB: +6 dB es más o menos el doble de fuerte, −6 dB la mitad; +3,5 dB, una vez y media.
+        «servidor» quiere decir que lo decide el servidor para todos; «juego», que lo aplica el juego de cada piloto.</p>
+      <div class="ajustes-modo">
+        <button class="chip-area activa" data-modo="sueltos">Números sueltos</button>
+        <button class="chip-area" data-modo="tablas">Tablas (naves, armas, precios…)</button>
+      </div>
+      <div id="ajustes-sueltos">
+        <div id="ajustes-areas" class="ajustes-areas"></div>
+        <div class="fila-controles">
+          <input id="ajustes-buscar" type="search" placeholder="Buscar (por ejemplo: torre, estática, speeder, precio…)">
+          <label class="item-meta"><input type="checkbox" id="ajustes-cambiados" style="width:auto"> Solo los cambiados</label>
+        </div>
+        <p class="item-meta" id="ajustes-resumen"></p>
+        <div id="ajustes-lista"></div>
+      </div>
+      <div id="ajustes-tablas" hidden>
+        <p class="item-texto">Las fichas que no son un número suelto. Cambia una celda y pulsa Intro (o sal de ella): se guarda y
+          el servidor la aplica en un par de segundos. Las celdas cambiadas salen resaltadas; ↺ las devuelve a fábrica.</p>
+        <div id="tablas-lista" class="ajustes-areas"></div>
+        <div id="tabla-vista"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<template id="plantilla-evento">
+  <article class="tarjeta evento">
+    <div class="evento-cabecera">
+      <span class="chip tipo"></span>
+      <input class="evento-titulo" data-campo="titulo" placeholder="Titular">
+      <button class="icono quitar" title="Quitar este evento" aria-label="Quitar este evento">✕</button>
+    </div>
+    <div class="rejilla">
+      <div class="campo"><label class="etiqueta">Tipo</label>
+        <select data-campo="tipo"></select></div>
+      <div class="campo ancho2"><label class="etiqueta">Ciudad</label>
+        <select data-campo="ciudadId"></select></div>
+      <div class="campo"><label class="etiqueta">Mineral</label>
+        <select data-campo="recurso"></select></div>
+      <div class="campo"><label class="etiqueta">Empieza (min)</label>
+        <input type="number" min="0" step="1" data-campo="minutosDesdeInicio"></div>
+      <div class="campo"><label class="etiqueta">Dura (min)</label>
+        <input type="number" min="0" step="1" data-campo="duracionMin" placeholder="habitual"></div>
+      <div class="campo"><label class="etiqueta">Recupera (min)</label>
+        <input type="number" min="0" step="1" data-campo="recuperacionMin" placeholder="habitual"></div>
+      <div class="campo solo-descubrimiento solo-batalla"><label class="etiqueta nombre-cuantos">Rocas</label>
+        <input type="number" min="1" step="1" data-campo="cuantos"></div>
+      <div class="campo solo-descubrimiento"><label class="etiqueta">Mineral por roca</label>
+        <input type="number" min="1" step="1" data-campo="mena"></div>
+      <div class="campo solo-escasez"><label class="etiqueta">Déficit (u)</label>
+        <input type="number" min="1" step="10" data-campo="volumen"></div>
+      <div class="campo solo-descubrimiento solo-escasez"><label class="etiqueta">Impacto precio</label>
+        <input type="number" step="0.05" data-campo="impacto"></div>
+      <div class="campo solo-batalla"><label class="etiqueta">Bando A</label>
+        <select data-campo="faccionA"></select></div>
+      <div class="campo solo-batalla"><label class="etiqueta">Bando B</label>
+        <select data-campo="faccionB"></select></div>
+      <div class="campo solo-batalla"><label class="etiqueta">Naves bando A</label>
+        <input type="number" min="1" step="1" data-campo="bandoA"></div>
+    </div>
+    <div class="campo">
+      <label class="etiqueta">Noticia para los pilotos <span class="cuenta-texto"></span></label>
+      <textarea rows="2" data-campo="texto"></textarea>
+    </div>
+    <p class="porque" hidden></p>
+    <div class="veredicto"></div>
+  </article>
+</template>
+
+<script src="app.js"></script>
+<script src="radio.js"></script>
+<script src="ianave.js"></script>
+<script src="ajustes.js"></script>
+<script src="tablas.js"></script>
+</body>
+</html>

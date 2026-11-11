@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Bailarina_Cantina_Faldon"
+cuerpo = "Masculino"
+slot = "Faldon"
+nodo_malla = "Masculino_Bailarina_Cantina_Faldon"
+escena_suelta = "res://personaje/exportados/prendas/Masculino/Bailarina_Cantina_Faldon.glb"
+oculta_partes = PackedStringArray()
+capa = "superpuesta"
+oculta_slots = PackedStringArray()
+conjunto = "Bailarina_Cantina"

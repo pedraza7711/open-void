@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Soldado_Nieve_Casco"
+cuerpo = "Masculino"
+slot = "Cabeza"
+nodo_malla = "Masculino_Soldado_Nieve_Casco"
+escena_suelta = "res://personaje/exportados/prendas/Masculino/Soldado_Nieve_Casco.glb"
+oculta_partes = PackedStringArray()
+capa = "superpuesta"
+oculta_slots = PackedStringArray("Pelo", "Cejas", "Vello_Facial", "Cara")
+conjunto = "Soldado_Nieve"

@@ -1,0 +1,4864 @@
+{
+ "voces": {
+  "Masculino": [
+   "Diego",
+   "Fede"
+  ],
+  "Femenino": [
+   "Laura",
+   "andrea"
+  ]
+ },
+ "ajustes": {
+  "velocidad": 1,
+  "pasos": 32,
+  "semilla": 1717
+ },
+ "generado": "2026-11-04T13:15:40.446Z",
+ "frases": [
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "That was a bit rough, but keep going, keep going.",
+   "archivo": "5be5b709e64defa6.mp3",
+   "ms": 2328
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "My coffee just changed seats.",
+   "archivo": "fa6dc3cb73877a29.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Well, at least we're going fast.",
+   "archivo": "425fbed6b43816f8.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "That bump just deleted half my report.",
+   "archivo": "e208fcbe244b6528.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "I have a meeting, not a rodeo.",
+   "archivo": "d8d85c33fe826878.mp3",
+   "ms": 1440
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Fine, fine, but don't break anything.",
+   "archivo": "43a1fd72f09dde1a.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Slower, please!",
+   "archivo": "1d13ce7fb6316799.mp3",
+   "ms": 744
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Is it normal for it to move this much?",
+   "archivo": "b451ce9a016a87f8.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "I think I'm going to be sick.",
+   "archivo": "5b439d66165b80ef.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Please, please, please...",
+   "archivo": "c2d0dd1e26e3ac30.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "I promised myself I'd never fly again. I promised.",
+   "archivo": "22d758dbd194ff6e.mp3",
+   "ms": 2376
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Was that noise something important?",
+   "archivo": "a2a895b1f0a21c5e.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "I'm not looking. I'm not looking. I'm not looking.",
+   "archivo": "499cfe0afe289e7b.mp3",
+   "ms": 2376
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Whoa! I almost dropped my camera.",
+   "archivo": "fe8269a8af588c6b.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Is this included in the price?",
+   "archivo": "46a6af2402f733a2.mp3",
+   "ms": 1440
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Smoother, the photos aren't coming out.",
+   "archivo": "e897f217869aa7a4.mp3",
+   "ms": 1872
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Everything came out blurry.",
+   "archivo": "df8666f19c88d72b.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Hey, the scenery isn't going anywhere!",
+   "archivo": "a9bcbb12fbe29343.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Ahem.",
+   "archivo": "ec39581f670c8925.mp3",
+   "ms": 288
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Felt that one.",
+   "archivo": "2039b5702716ba09.mp3",
+   "ms": 720
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "What a jolt.",
+   "archivo": "79e4555a599b44d8.mp3",
+   "ms": 624
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "Well, well.",
+   "archivo": "5ba36df798fa020e.mp3",
+   "ms": 576
+  },
+  {
+   "voz": "Diego",
+   "momento": "queja",
+   "texto": "My stomach went for a little trip there.",
+   "archivo": "3639bc1a231177af.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Get there fast, I said. Not get there in pieces.",
+   "archivo": "8c74eefc43575dcb.mp3",
+   "ms": 2280
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Hey, I'd like to arrive alive!",
+   "archivo": "e5a3bad7cb917c39.mp3",
+   "ms": 1440
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "I'm taking this off the fare.",
+   "archivo": "d9968871fd2f481d.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Let me off! Let me off now!",
+   "archivo": "693913ad6cc4b253.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "This is the end. Tell my mother I loved her.",
+   "archivo": "0c9b4300d67c3ffc.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Help!",
+   "archivo": "305ae56fe301e6dc.mp3",
+   "ms": 288
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Lord of the heavens, if I get out of this I promise never to complain again.",
+   "archivo": "904b9384aaf6919b.mp3",
+   "ms": 3576
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Breathe. One, two... ow!",
+   "archivo": "da760d3e1e0ec23f.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "This review is going to be famous, and not in a good way.",
+   "archivo": "d73b39e0c9ba6d36.mp3",
+   "ms": 2688
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "This wasn't in the brochure!",
+   "archivo": "68f2089aa720a5ba.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "I asked for a ride, not a centrifuge.",
+   "archivo": "9b12e99cd0535fd0.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Right, that's enough now, isn't it?",
+   "archivo": "4bc69006df53779d.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Even I have a limit.",
+   "archivo": "32257879783a691d.mp3",
+   "ms": 984
+  },
+  {
+   "voz": "Diego",
+   "momento": "grave",
+   "texto": "Excuse me, are you doing this on purpose?",
+   "archivo": "7d7fe1348ba19c9b.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "Diego",
+   "momento": "lento",
+   "texto": "Are we there yet?",
+   "archivo": "8114b16b7540e59c.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Diego",
+   "momento": "lento",
+   "texto": "Can't you go any faster?",
+   "archivo": "5760e91bca120a19.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Diego",
+   "momento": "lento",
+   "texto": "At this rate I'll arrive for my meeting's funeral.",
+   "archivo": "1f24521467961bc4.mp3",
+   "ms": 2376
+  },
+  {
+   "voz": "Diego",
+   "momento": "lento",
+   "texto": "I'm paying you to get there, not to sightsee.",
+   "archivo": "9b783720d02c2eb4.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "Diego",
+   "momento": "lento",
+   "texto": "My grandmother on crutches would be faster.",
+   "archivo": "055d6cd954d1636e.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Diego",
+   "momento": "lento",
+   "texto": "I could have done this on a speeder.",
+   "archivo": "45a2ce784ffe6a61.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "Bravo, pilot!",
+   "archivo": "a44d8da476c0be55.mp3",
+   "ms": 672
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "What a landing!",
+   "archivo": "be6b1b65a834e7a0.mp3",
+   "ms": 744
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "Didn't even feel it. Applause!",
+   "archivo": "79e5472fc43cccad.mp3",
+   "ms": 1440
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "That's how you land!",
+   "archivo": "528ce8e2b17e43b2.mp3",
+   "ms": 984
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "Bravo, bravo!",
+   "archivo": "f535a515b388adf0.mp3",
+   "ms": 672
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "Like a feather. Bravo!",
+   "archivo": "8eb799eb518523fb.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "Now that's flying!",
+   "archivo": "4c6924170f50d17f.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Diego",
+   "momento": "aplauso",
+   "texto": "A round of applause for the one up front.",
+   "archivo": "ad36fd269981a0f1.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "Diego",
+   "momento": "aterrizaje_duro",
+   "texto": "Ow! My back.",
+   "archivo": "24e8b88cec807b61.mp3",
+   "ms": 624
+  },
+  {
+   "voz": "Diego",
+   "momento": "aterrizaje_duro",
+   "texto": "Was that a landing or a fall?",
+   "archivo": "62bcea902fc0fed3.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "aterrizaje_duro",
+   "texto": "I think I left a tooth on the seat.",
+   "archivo": "c79756af6f15ec8c.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "aterrizaje_duro",
+   "texto": "Ow! Have we arrived, or were we shot down?",
+   "archivo": "9e9b8525f56ea315.mp3",
+   "ms": 1992
+  },
+  {
+   "voz": "Diego",
+   "momento": "aterrizaje_duro",
+   "texto": "My knees will never forgive you for this.",
+   "archivo": "ed765cdee27e9736.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "What was that? What was that?!",
+   "archivo": "2dff80612eaea7bd.mp3",
+   "ms": 1440
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "My stomach is in my throat.",
+   "archivo": "141ef2eb1e1659e6.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "Warn us first, for the love of everything!",
+   "archivo": "7558728cc942bddd.mp3",
+   "ms": 1992
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "Hey, you can't see anything like this!",
+   "archivo": "de1377cdc4944842.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "All streaks. How pretty. How useless.",
+   "archivo": "e89dbb2544ba4d64.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "That's it, that's it! Faster!",
+   "archivo": "851ced702144c002.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "That's what I like.",
+   "archivo": "5d6945c15426e8e9.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "Phew, the warp.",
+   "archivo": "1af8dd9ec3a7fcd2.mp3",
+   "ms": 744
+  },
+  {
+   "voz": "Diego",
+   "momento": "curvatura",
+   "texto": "This always tickles.",
+   "archivo": "df4ad2b872388e53.mp3",
+   "ms": 984
+  },
+  {
+   "voz": "Diego",
+   "momento": "maravilla",
+   "texto": "Look at that! Worth every credit!",
+   "archivo": "3b4a40c1853ed70c.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Diego",
+   "momento": "maravilla",
+   "texto": "What a wonder... literally.",
+   "archivo": "2bb468d02be4d47c.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "maravilla",
+   "texto": "Photo, photo, photo!",
+   "archivo": "efc3fa3b54c828cb.mp3",
+   "ms": 984
+  },
+  {
+   "voz": "Diego",
+   "momento": "maravilla",
+   "texto": "No guidebook mentions this.",
+   "archivo": "69628096af1cfbbb.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "desvio_no",
+   "texto": "Fine. I'll make a note of it.",
+   "archivo": "ed1e19ded9b856d2.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "desvio_no",
+   "texto": "So inflexible.",
+   "archivo": "1e818c0bb245f61c.mp3",
+   "ms": 720
+  },
+  {
+   "voz": "Diego",
+   "momento": "desvio_no",
+   "texto": "I see how it is.",
+   "archivo": "ccf64c37967b8b52.mp3",
+   "ms": 816
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "All good, but the sooner we leave, the better.",
+   "archivo": "185f92a2360743fd.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "On time so far. Keep it up.",
+   "archivo": "b8c96fb9bb69883d.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "I have a meeting at the destination. I'm counting on you.",
+   "archivo": "005ecb68db46f1e9.mp3",
+   "ms": 2688
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Comfortable, yes. Now, let's hurry.",
+   "archivo": "28c0d103c7a7ea2f.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Fine, for now. For now.",
+   "archivo": "f6aaaa381d253999.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "You fly carefully, don't you? Tell me you do.",
+   "archivo": "dc2ee316ba02566f.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "I've taken a pill. I'm... calm.",
+   "archivo": "cbd489c409139146.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "I like this seat. It has a seatbelt. Two seatbelts would be better.",
+   "archivo": "b5c2f0ba364de5cb.mp3",
+   "ms": 3144
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Will we pass anything pretty?",
+   "archivo": "3a39be4f8e666a48.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "What an interesting ship! Can I take a photo of you?",
+   "archivo": "e343cfb35954ebfb.mp3",
+   "ms": 2472
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "They say there are lovely views on this route.",
+   "archivo": "66ffd2a73608a66f.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "I'm saving my battery for the best part.",
+   "archivo": "2cf48857d346960a.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "All in order here.",
+   "archivo": "37e273aa903860fb.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Good seat. Good trip.",
+   "archivo": "0b3b5820c3115cee.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Don't worry about me.",
+   "archivo": "33e9c3040ead2284.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Whatever you say, captain.",
+   "archivo": "1daa504e71481653.mp3",
+   "ms": 1272
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "We're short on time, you know that?",
+   "archivo": "50da00e8f1a9dad4.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Fewer stops and more engine, please.",
+   "archivo": "692cc2cd55485a77.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "My watch and I are starting to get nervous.",
+   "archivo": "505ba86b790d9b65.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "That last jolt... was it necessary?",
+   "archivo": "eacbcbc1530635b8.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "My hands are sweating.",
+   "archivo": "7f407f68f3a7c2f7.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "How much longer? Just asking.",
+   "archivo": "1c74da372a887338.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "The photos from earlier came out blurry.",
+   "archivo": "1cfbb9e8571fcc39.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "I was expecting a bit more scenery and a bit less shaking.",
+   "archivo": "2971db21bd4fb2a4.mp3",
+   "ms": 2736
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Well, well, there's room for improvement.",
+   "archivo": "da6e6eda100e8b83.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "There have been better days.",
+   "archivo": "67789d5958a1a473.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "I'm holding on, I'm holding on.",
+   "archivo": "d151d1cd913cae74.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "A few bumps, but nothing serious.",
+   "archivo": "141e87eee595f0f6.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "I intend to file a complaint.",
+   "archivo": "ca61eec89c06df11.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Neither fast nor comfortable. Congratulations.",
+   "archivo": "6067065909b50af6.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Don't talk to me. Just fly.",
+   "archivo": "4bcbdee5ce60a8ea.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "I can't take any more. I really can't take any more.",
+   "archivo": "dbf85894276a42c3.mp3",
+   "ms": 2472
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "I want to get off. Now.",
+   "archivo": "c278c578544298fc.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "If I survive, I'm becoming a farmer.",
+   "archivo": "5c531dd12531a47d.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "This looks nothing like the brochure.",
+   "archivo": "9d41bde002aaa037.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "I'm going to write a very long review.",
+   "archivo": "742091b1f76d1f75.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Give me back my money and my photos.",
+   "archivo": "dde3a3d6ab6b1d3b.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "Look, I'm not so calm anymore.",
+   "archivo": "b0126e12dc780e0d.mp3",
+   "ms": 1440
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "That's as far as I go.",
+   "archivo": "7e3fb48204ee64c8.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Diego",
+   "momento": "charla",
+   "texto": "That was too much, even for me.",
+   "archivo": "ef39c3a8791b84ed.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "bajada_no",
+   "texto": "Oh well, all the way, then.",
+   "archivo": "812fc42a9f6a780f.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "bajada_no",
+   "texto": "Fine. I'll walk back.",
+   "archivo": "6e53f754c703449e.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Diego",
+   "momento": "bajada_no",
+   "texto": "It wouldn't have cost you much.",
+   "archivo": "f0e9a370f03d53c8.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia",
+   "texto": "I... I feel terrible. I need a doctor.",
+   "archivo": "bac6e5f04b4f1c31.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia",
+   "texto": "Somebody help me! My chest!",
+   "archivo": "e6f99dcd53937644.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia",
+   "texto": "I think I'm going to faint...",
+   "archivo": "6a8825c946ea49a3.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia",
+   "texto": "My water broke! It's coming! It's coming now!",
+   "archivo": "a746cf61a2a31926.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia",
+   "texto": "I can't see properly... everything is spinning...",
+   "archivo": "e70591ee154bed59.mp3",
+   "ms": 2328
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "Another detour? Well... it's for a good cause, I suppose.",
+   "archivo": "10b6ac46596b0899.mp3",
+   "ms": 2688
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "My meeting can wait. I suppose.",
+   "archivo": "01288d373bc16588.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "Oh no, they're dying! They're dying!",
+   "archivo": "ed0ffaf4c5c7dc04.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "Now I feel ill too.",
+   "archivo": "1ce8cb9128c971ec.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "Quickly, pilot!",
+   "archivo": "4a16c7a65742ac7e.mp3",
+   "ms": 744
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "Hang in there, we're almost there.",
+   "archivo": "1b6f2e74ca425fb1.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "Easy, the pilot knows what they're doing.",
+   "archivo": "9949f136d4f48f2b.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_otros",
+   "texto": "Take a deep breath. Not long now.",
+   "archivo": "07ff5c6c5b7d189e.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_no",
+   "texto": "What do you mean, no?!",
+   "archivo": "8a9b1c226202448f.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_no",
+   "texto": "I can't believe it.",
+   "archivo": "cff3bdb7e996599c.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_no",
+   "texto": "Everyone is going to hear about this.",
+   "archivo": "c689871029cd24ea.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_ok",
+   "texto": "We made it in time! Thank you, pilot.",
+   "archivo": "fbc92e69d26369a8.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_ok",
+   "texto": "You saved my life.",
+   "archivo": "39a0504c48fc16b8.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_ok",
+   "texto": "Thank you. Really, thank you.",
+   "archivo": "177805de3fedf38f.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_tarde",
+   "texto": "That was very close. Too close.",
+   "archivo": "b2267d3a5533d48c.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "urgencia_tarde",
+   "texto": "They'll see me, but only just.",
+   "archivo": "4f41f389b5737c27.mp3",
+   "ms": 1440
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla",
+   "texto": "Look at that! Out of the window!",
+   "archivo": "ecbfa6a08a5a0ace.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla",
+   "texto": "Everyone to this side, you can see everything!",
+   "archivo": "41fc21825b5a9271.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla",
+   "texto": "Group photo with the view!",
+   "archivo": "78d705945a55ef7f.mp3",
+   "ms": 1272
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla",
+   "texto": "There, there, look!",
+   "archivo": "61c44a186542dd1b.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_vuelve",
+   "texto": "Fiiine, I'm going back.",
+   "archivo": "c753b77b4e7d1fee.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_vuelve",
+   "texto": "What a killjoy.",
+   "archivo": "876b6a1b03a69322.mp3",
+   "ms": 744
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_vuelve",
+   "texto": "All right, all right, back to my seat.",
+   "archivo": "97743240d2d57d0d.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_corta",
+   "texto": "But I didn't get the photo!",
+   "archivo": "b25d2a7c45a8bf3f.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_corta",
+   "texto": "One more second! Just one!",
+   "archivo": "069f715abb6137be.mp3",
+   "ms": 1272
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_corta",
+   "texto": "Not one photo. Not one.",
+   "archivo": "430df1b4bb287d55.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_miedo",
+   "texto": "Why is the ship tilting?",
+   "archivo": "72f3edd6daa4a0b3.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_miedo",
+   "texto": "Sit down, we're tipping over!",
+   "archivo": "09e2ecdd8a030137.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_miedo",
+   "texto": "Please, everyone back to your seats.",
+   "archivo": "28836982072d3589.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_fin",
+   "texto": "What a view. Worth every credit.",
+   "archivo": "8edd71f65b21b0da.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_fin",
+   "texto": "There, I'm going back to my seat.",
+   "archivo": "3db4b1132c2237b1.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Diego",
+   "momento": "ventanilla_fin",
+   "texto": "It came out beautifully. Thank you, pilot.",
+   "archivo": "88587e5422ddf9b8.mp3",
+   "ms": 1992
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "The stars are stretching! They're stretching!",
+   "archivo": "37f6d64132d0f48a.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "Oh my God, oh my God, oh my God...",
+   "archivo": "168e0b68f321267e.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "I'm never leaving my planet again. Never.",
+   "archivo": "e05c299ee0fa8518.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "Look at that! Hyperspace!",
+   "archivo": "77c7259ba0ebc876.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "Now this is a trip!",
+   "archivo": "271e3e7ca3f9703f.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "Not even on the postcards!",
+   "archivo": "d1e55074fd65ccca.mp3",
+   "ms": 1272
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "Yes! A shortcut!",
+   "archivo": "0f4530e8edd97ed9.mp3",
+   "ms": 816
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "Finally, some urgency.",
+   "archivo": "2e7bf856e9b456f7.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "This is how you get there on time.",
+   "archivo": "f6dd6af7765ee855.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "This always turns my stomach.",
+   "archivo": "9820ed4ce14180e0.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "There. It's over.",
+   "archivo": "75f98719e9934fd2.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Diego",
+   "momento": "salto",
+   "texto": "Phew. Another system.",
+   "archivo": "16124007f4ebf646.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Diego",
+   "momento": "se_queda",
+   "texto": "Hey! I'm not on board!",
+   "archivo": "614fc9f116e2ee4f.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Diego",
+   "momento": "se_queda",
+   "texto": "You're leaving without me? Hey!",
+   "archivo": "f471bce2ef6f9fdf.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Diego",
+   "momento": "se_queda",
+   "texto": "Wait! My ticket!",
+   "archivo": "e1c43085fee2bd33.mp3",
+   "ms": 816
+  },
+  {
+   "voz": "Diego",
+   "momento": "de_pie",
+   "texto": "I'm standing up! I'm standing up!",
+   "archivo": "f52fd32d16c1548b.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Diego",
+   "momento": "de_pie",
+   "texto": "Ow! Give us some warning!",
+   "archivo": "b8356973575512ec.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "Diego",
+   "momento": "de_pie",
+   "texto": "I nearly fell!",
+   "archivo": "c90b90baa50520cb.mp3",
+   "ms": 720
+  },
+  {
+   "voz": "Diego",
+   "momento": "vuelve_asiento",
+   "texto": "Up again? Fine, then.",
+   "archivo": "92da412cb187bdb2.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Diego",
+   "momento": "vuelve_asiento",
+   "texto": "We're leaving already? But I was getting off.",
+   "archivo": "10451e0882741131.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "Diego",
+   "momento": "vuelve_asiento",
+   "texto": "This is a kidnapping.",
+   "archivo": "3a764976f043db99.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "That was a bit rough, but keep going, keep going.",
+   "archivo": "ea418f6650c29939.mp3",
+   "ms": 2064
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "My coffee just changed seats.",
+   "archivo": "3a98ecd09b36b1ef.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Well, at least we're going fast.",
+   "archivo": "4a487a3d07f34b50.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "That bump just deleted half my report.",
+   "archivo": "eca9107448388e52.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "I have a meeting, not a rodeo.",
+   "archivo": "c067be702d0b3c09.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Fine, fine, but don't break anything.",
+   "archivo": "0096b5228104abcd.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Slower, please!",
+   "archivo": "da47d3e671946386.mp3",
+   "ms": 672
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Is it normal for it to move this much?",
+   "archivo": "ef172bc4975c2d25.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "I think I'm going to be sick.",
+   "archivo": "503d361520964abc.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Please, please, please...",
+   "archivo": "f3b38a6ef6d12279.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "I promised myself I'd never fly again. I promised.",
+   "archivo": "a51179a9ff4b2ef3.mp3",
+   "ms": 2112
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Was that noise something important?",
+   "archivo": "80c586aedf1c485f.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "I'm not looking. I'm not looking. I'm not looking.",
+   "archivo": "0df3906fb86e6f64.mp3",
+   "ms": 2112
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Whoa! I almost dropped my camera.",
+   "archivo": "1d376fea654b0654.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Is this included in the price?",
+   "archivo": "2204e83e087a0917.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Smoother, the photos aren't coming out.",
+   "archivo": "b60d53d998e7997c.mp3",
+   "ms": 1656
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Everything came out blurry.",
+   "archivo": "6a063368b5c24aca.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Hey, the scenery isn't going anywhere!",
+   "archivo": "139bc9ad07f44657.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Ahem.",
+   "archivo": "337c5107e2656282.mp3",
+   "ms": 264
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Felt that one.",
+   "archivo": "04236ea4b5231b71.mp3",
+   "ms": 648
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "What a jolt.",
+   "archivo": "09320b53214a0704.mp3",
+   "ms": 552
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "Well, well.",
+   "archivo": "74bc41c272d7a1b5.mp3",
+   "ms": 528
+  },
+  {
+   "voz": "Fede",
+   "momento": "queja",
+   "texto": "My stomach went for a little trip there.",
+   "archivo": "7c2d8834653247f5.mp3",
+   "ms": 1704
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Get there fast, I said. Not get there in pieces.",
+   "archivo": "4dd38988d74f7ff8.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Hey, I'd like to arrive alive!",
+   "archivo": "29e5b47098398c1e.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "I'm taking this off the fare.",
+   "archivo": "ca94bbfca5bbc9c3.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Let me off! Let me off now!",
+   "archivo": "6d77ed460743b077.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "This is the end. Tell my mother I loved her.",
+   "archivo": "f2ce975ac0ed4f82.mp3",
+   "ms": 1872
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Help!",
+   "archivo": "03ccb005f0831263.mp3",
+   "ms": 264
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Lord of the heavens, if I get out of this I promise never to complain again.",
+   "archivo": "63a36297198cd168.mp3",
+   "ms": 3168
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Breathe. One, two... ow!",
+   "archivo": "b13f3f5ffea10852.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "This review is going to be famous, and not in a good way.",
+   "archivo": "d4ea43dff569d8a5.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "This wasn't in the brochure!",
+   "archivo": "5dc324bbfd4ef03b.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "I asked for a ride, not a centrifuge.",
+   "archivo": "bcc4e984cadb630a.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Right, that's enough now, isn't it?",
+   "archivo": "f62b8c95dd0106c0.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Even I have a limit.",
+   "archivo": "99e322c555fc7285.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Fede",
+   "momento": "grave",
+   "texto": "Excuse me, are you doing this on purpose?",
+   "archivo": "d09ba1ef662e1aab.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Fede",
+   "momento": "lento",
+   "texto": "Are we there yet?",
+   "archivo": "cac1081208633e2d.mp3",
+   "ms": 768
+  },
+  {
+   "voz": "Fede",
+   "momento": "lento",
+   "texto": "Can't you go any faster?",
+   "archivo": "653042a1fda43402.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Fede",
+   "momento": "lento",
+   "texto": "At this rate I'll arrive for my meeting's funeral.",
+   "archivo": "736de54660983cd2.mp3",
+   "ms": 2112
+  },
+  {
+   "voz": "Fede",
+   "momento": "lento",
+   "texto": "I'm paying you to get there, not to sightsee.",
+   "archivo": "c7da02580ff945e7.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Fede",
+   "momento": "lento",
+   "texto": "My grandmother on crutches would be faster.",
+   "archivo": "f8cf79962a4c2b4d.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Fede",
+   "momento": "lento",
+   "texto": "I could have done this on a speeder.",
+   "archivo": "d7123b5af34b0e1d.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "Bravo, pilot!",
+   "archivo": "5e561cd09c794b5d.mp3",
+   "ms": 600
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "What a landing!",
+   "archivo": "9ed0c659e0d55894.mp3",
+   "ms": 672
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "Didn't even feel it. Applause!",
+   "archivo": "1608db3dccf733ab.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "That's how you land!",
+   "archivo": "bf77cff3010ba67e.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "Bravo, bravo!",
+   "archivo": "5eb66c6bad60cfac.mp3",
+   "ms": 600
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "Like a feather. Bravo!",
+   "archivo": "7d3fa24893ce9c7f.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "Now that's flying!",
+   "archivo": "12b0f8941f97abf4.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "Fede",
+   "momento": "aplauso",
+   "texto": "A round of applause for the one up front.",
+   "archivo": "713d631945669eaf.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Fede",
+   "momento": "aterrizaje_duro",
+   "texto": "Ow! My back.",
+   "archivo": "806ee98c3d0fc609.mp3",
+   "ms": 552
+  },
+  {
+   "voz": "Fede",
+   "momento": "aterrizaje_duro",
+   "texto": "Was that a landing or a fall?",
+   "archivo": "4f2751ad82ffe538.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "aterrizaje_duro",
+   "texto": "I think I left a tooth on the seat.",
+   "archivo": "6b2d910c92805507.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "aterrizaje_duro",
+   "texto": "Ow! Have we arrived, or were we shot down?",
+   "archivo": "80a06e693d16d58d.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Fede",
+   "momento": "aterrizaje_duro",
+   "texto": "My knees will never forgive you for this.",
+   "archivo": "2095d4680a662ec4.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "What was that? What was that?!",
+   "archivo": "b09c64aa15febd67.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "My stomach is in my throat.",
+   "archivo": "4a44f107c7c0526f.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "Warn us first, for the love of everything!",
+   "archivo": "d0c97ace7e974793.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "Hey, you can't see anything like this!",
+   "archivo": "79c48a6350506935.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "All streaks. How pretty. How useless.",
+   "archivo": "3accd69dad35d4d9.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "That's it, that's it! Faster!",
+   "archivo": "e62e68e423e925ad.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "That's what I like.",
+   "archivo": "a3ca56cb27b493b7.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "Phew, the warp.",
+   "archivo": "3a863eca38550d89.mp3",
+   "ms": 672
+  },
+  {
+   "voz": "Fede",
+   "momento": "curvatura",
+   "texto": "This always tickles.",
+   "archivo": "0d0e919f2816ac6d.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Fede",
+   "momento": "maravilla",
+   "texto": "Look at that! Worth every credit!",
+   "archivo": "c7090da777b14722.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Fede",
+   "momento": "maravilla",
+   "texto": "What a wonder... literally.",
+   "archivo": "0b17fd33af234a56.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "maravilla",
+   "texto": "Photo, photo, photo!",
+   "archivo": "8805d948e246294e.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Fede",
+   "momento": "maravilla",
+   "texto": "No guidebook mentions this.",
+   "archivo": "078c7ed961ec72d3.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "desvio_no",
+   "texto": "Fine. I'll make a note of it.",
+   "archivo": "220c2f213bc4986e.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "desvio_no",
+   "texto": "So inflexible.",
+   "archivo": "32587969ff34d73d.mp3",
+   "ms": 648
+  },
+  {
+   "voz": "Fede",
+   "momento": "desvio_no",
+   "texto": "I see how it is.",
+   "archivo": "5b265ad6998a0a62.mp3",
+   "ms": 720
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "All good, but the sooner we leave, the better.",
+   "archivo": "6bda1fed247fd3b4.mp3",
+   "ms": 1944
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "On time so far. Keep it up.",
+   "archivo": "ef4c351f2598f712.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "I have a meeting at the destination. I'm counting on you.",
+   "archivo": "9046f17134ca0e59.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Comfortable, yes. Now, let's hurry.",
+   "archivo": "a74e606570a45d80.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Fine, for now. For now.",
+   "archivo": "08c4e6349da16240.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "You fly carefully, don't you? Tell me you do.",
+   "archivo": "841837f0a2e55315.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "I've taken a pill. I'm... calm.",
+   "archivo": "2a96227a4f1b4aba.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "I like this seat. It has a seatbelt. Two seatbelts would be better.",
+   "archivo": "584247c5d76c8683.mp3",
+   "ms": 2808
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Will we pass anything pretty?",
+   "archivo": "e69bc5812b088f20.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "What an interesting ship! Can I take a photo of you?",
+   "archivo": "eea8d15581212d95.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "They say there are lovely views on this route.",
+   "archivo": "fe082ceff0fb0481.mp3",
+   "ms": 1944
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "I'm saving my battery for the best part.",
+   "archivo": "00b1f8ee9ff36dfb.mp3",
+   "ms": 1704
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "All in order here.",
+   "archivo": "a7dbf674e22b8996.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Good seat. Good trip.",
+   "archivo": "df78b772685d102b.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Don't worry about me.",
+   "archivo": "e714cbbfce23c3cd.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Whatever you say, captain.",
+   "archivo": "b8da43f12290c0dd.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "We're short on time, you know that?",
+   "archivo": "2e8df90958272e85.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Fewer stops and more engine, please.",
+   "archivo": "88dbfb5b8fbe6fae.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "My watch and I are starting to get nervous.",
+   "archivo": "955e9b6377fed30d.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "That last jolt... was it necessary?",
+   "archivo": "4124a8770a06a912.mp3",
+   "ms": 1488
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "My hands are sweating.",
+   "archivo": "b8c2179b1d091ad7.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "How much longer? Just asking.",
+   "archivo": "4cb2e93886f49056.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "The photos from earlier came out blurry.",
+   "archivo": "55c209a9e6efdfd4.mp3",
+   "ms": 1704
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "I was expecting a bit more scenery and a bit less shaking.",
+   "archivo": "a22c49088b2dc762.mp3",
+   "ms": 2424
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Well, well, there's room for improvement.",
+   "archivo": "b231667e1226c566.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "There have been better days.",
+   "archivo": "28a6523a137ded34.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "I'm holding on, I'm holding on.",
+   "archivo": "000c1daf634859bb.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "A few bumps, but nothing serious.",
+   "archivo": "4f770c274cabda63.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "I intend to file a complaint.",
+   "archivo": "94c340c9d9ea13db.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Neither fast nor comfortable. Congratulations.",
+   "archivo": "5dd56cb08d433236.mp3",
+   "ms": 1944
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Don't talk to me. Just fly.",
+   "archivo": "bd55fb2f886ce495.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "I can't take any more. I really can't take any more.",
+   "archivo": "978c16865a39c984.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "I want to get off. Now.",
+   "archivo": "c058ddd8c743411b.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "If I survive, I'm becoming a farmer.",
+   "archivo": "86fd2b99965c30f3.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "This looks nothing like the brochure.",
+   "archivo": "768b11f1dbd5a731.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "I'm going to write a very long review.",
+   "archivo": "a712a73775630783.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Give me back my money and my photos.",
+   "archivo": "fc383ae9563e7804.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "Look, I'm not so calm anymore.",
+   "archivo": "34bf3c78a0b55684.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "That's as far as I go.",
+   "archivo": "a77163edbc8f1700.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "Fede",
+   "momento": "charla",
+   "texto": "That was too much, even for me.",
+   "archivo": "791e48a0c5ea8c17.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "bajada_no",
+   "texto": "Oh well, all the way, then.",
+   "archivo": "3566aca1df8d9665.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "bajada_no",
+   "texto": "Fine. I'll walk back.",
+   "archivo": "d66bd301cfd3ef17.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Fede",
+   "momento": "bajada_no",
+   "texto": "It wouldn't have cost you much.",
+   "archivo": "2bc2c71facdcb2c3.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia",
+   "texto": "I... I feel terrible. I need a doctor.",
+   "archivo": "d88985e90bc7c1ee.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia",
+   "texto": "Somebody help me! My chest!",
+   "archivo": "3f55611a73fb48f8.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia",
+   "texto": "I think I'm going to faint...",
+   "archivo": "f44f5e4d164b95a2.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia",
+   "texto": "My water broke! It's coming! It's coming now!",
+   "archivo": "45f946edbcdf645a.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia",
+   "texto": "I can't see properly... everything is spinning...",
+   "archivo": "6d6403722ae45068.mp3",
+   "ms": 2064
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "Another detour? Well... it's for a good cause, I suppose.",
+   "archivo": "1a53242b142d59c8.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "My meeting can wait. I suppose.",
+   "archivo": "1fed4af0936d56a4.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "Oh no, they're dying! They're dying!",
+   "archivo": "9295ff246b4dcaf9.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "Now I feel ill too.",
+   "archivo": "9dfb132ecf868e08.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "Quickly, pilot!",
+   "archivo": "efe27d783966ae9a.mp3",
+   "ms": 672
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "Hang in there, we're almost there.",
+   "archivo": "2b502702432a92ee.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "Easy, the pilot knows what they're doing.",
+   "archivo": "dc0b204b775578e2.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_otros",
+   "texto": "Take a deep breath. Not long now.",
+   "archivo": "622f11c57cdcc07d.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_no",
+   "texto": "What do you mean, no?!",
+   "archivo": "52346d76a2f7094f.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_no",
+   "texto": "I can't believe it.",
+   "archivo": "2f182b4bb9cce063.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_no",
+   "texto": "Everyone is going to hear about this.",
+   "archivo": "ab215cbce8d56ace.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_ok",
+   "texto": "We made it in time! Thank you, pilot.",
+   "archivo": "1bb4b71442cc9283.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_ok",
+   "texto": "You saved my life.",
+   "archivo": "927c85b550d70717.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_ok",
+   "texto": "Thank you. Really, thank you.",
+   "archivo": "872383b167ed26da.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_tarde",
+   "texto": "That was very close. Too close.",
+   "archivo": "912b0fe8b9cff15d.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "urgencia_tarde",
+   "texto": "They'll see me, but only just.",
+   "archivo": "3d046749daa0bbd4.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla",
+   "texto": "Look at that! Out of the window!",
+   "archivo": "d813ac09a1a049b9.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla",
+   "texto": "Everyone to this side, you can see everything!",
+   "archivo": "5efbb843ef9c41ea.mp3",
+   "ms": 1944
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla",
+   "texto": "Group photo with the view!",
+   "archivo": "5a62006c6d899ed1.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla",
+   "texto": "There, there, look!",
+   "archivo": "c039e777adba528a.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_vuelve",
+   "texto": "Fiiine, I'm going back.",
+   "archivo": "ae99e02040f779d9.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_vuelve",
+   "texto": "What a killjoy.",
+   "archivo": "e81ad1147376d362.mp3",
+   "ms": 672
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_vuelve",
+   "texto": "All right, all right, back to my seat.",
+   "archivo": "e70df63171eaf02f.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_corta",
+   "texto": "But I didn't get the photo!",
+   "archivo": "f72aa4a4a02a45a6.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_corta",
+   "texto": "One more second! Just one!",
+   "archivo": "ff7cf4641afed241.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_corta",
+   "texto": "Not one photo. Not one.",
+   "archivo": "32515c524bf0f666.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_miedo",
+   "texto": "Why is the ship tilting?",
+   "archivo": "85e318a645539b3e.mp3",
+   "ms": 1032
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_miedo",
+   "texto": "Sit down, we're tipping over!",
+   "archivo": "5dbaff768fe19190.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_miedo",
+   "texto": "Please, everyone back to your seats.",
+   "archivo": "c98cb4bcbf0ab51b.mp3",
+   "ms": 1536
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_fin",
+   "texto": "What a view. Worth every credit.",
+   "archivo": "1f3468b23b29243f.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_fin",
+   "texto": "There, I'm going back to my seat.",
+   "archivo": "e5ffbdfcf6270088.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Fede",
+   "momento": "ventanilla_fin",
+   "texto": "It came out beautifully. Thank you, pilot.",
+   "archivo": "8ef00825edbc105e.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "The stars are stretching! They're stretching!",
+   "archivo": "852f129687432530.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "Oh my God, oh my God, oh my God...",
+   "archivo": "17bd77009e2616c8.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "I'm never leaving my planet again. Never.",
+   "archivo": "e25bc8bc4aad4d05.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "Look at that! Hyperspace!",
+   "archivo": "3f9da6a1b07c0839.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "Now this is a trip!",
+   "archivo": "7dc042f01b047d49.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "Not even on the postcards!",
+   "archivo": "2b48375d58896c12.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "Yes! A shortcut!",
+   "archivo": "43af6a56216e61b7.mp3",
+   "ms": 720
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "Finally, some urgency.",
+   "archivo": "d49672e306cbba55.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "This is how you get there on time.",
+   "archivo": "7085a515f3c344d4.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "This always turns my stomach.",
+   "archivo": "1e6c978a17531f39.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "There. It's over.",
+   "archivo": "05bbb9be80f49e0e.mp3",
+   "ms": 768
+  },
+  {
+   "voz": "Fede",
+   "momento": "salto",
+   "texto": "Phew. Another system.",
+   "archivo": "759361c4baf03d90.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Fede",
+   "momento": "se_queda",
+   "texto": "Hey! I'm not on board!",
+   "archivo": "dd225ca506237274.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "Fede",
+   "momento": "se_queda",
+   "texto": "You're leaving without me? Hey!",
+   "archivo": "2ecdc062ef946ca4.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Fede",
+   "momento": "se_queda",
+   "texto": "Wait! My ticket!",
+   "archivo": "27d0f6f80a8d1f18.mp3",
+   "ms": 720
+  },
+  {
+   "voz": "Fede",
+   "momento": "de_pie",
+   "texto": "I'm standing up! I'm standing up!",
+   "archivo": "872c3d94e4611f92.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Fede",
+   "momento": "de_pie",
+   "texto": "Ow! Give us some warning!",
+   "archivo": "523ba440509d5f87.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "Fede",
+   "momento": "de_pie",
+   "texto": "I nearly fell!",
+   "archivo": "7dbd3b59efa21dfb.mp3",
+   "ms": 648
+  },
+  {
+   "voz": "Fede",
+   "momento": "vuelve_asiento",
+   "texto": "Up again? Fine, then.",
+   "archivo": "b9023c0d947dfc27.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Fede",
+   "momento": "vuelve_asiento",
+   "texto": "We're leaving already? But I was getting off.",
+   "archivo": "81f3be7f41205395.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Fede",
+   "momento": "vuelve_asiento",
+   "texto": "This is a kidnapping.",
+   "archivo": "1704796b8de02c61.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "That was a bit rough, but keep going, keep going.",
+   "archivo": "1a2e05d0edfa47be.mp3",
+   "ms": 2616
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "My coffee just changed seats.",
+   "archivo": "6dac24552fd4d772.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Well, at least we're going fast.",
+   "archivo": "b87fd0d2ecbf34fd.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "That bump just deleted half my report.",
+   "archivo": "1b0d93d2c5d54144.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "I have a meeting, not a rodeo.",
+   "archivo": "1b53152755200571.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Fine, fine, but don't break anything.",
+   "archivo": "e607830e40d7573d.mp3",
+   "ms": 1992
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Slower, please!",
+   "archivo": "ff696692886ec6b2.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Is it normal for it to move this much?",
+   "archivo": "043879c9d576bd2f.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "I think I'm going to be sick.",
+   "archivo": "b1bba7208da17d56.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Please, please, please...",
+   "archivo": "06e5cf265aa182da.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "I promised myself I'd never fly again. I promised.",
+   "archivo": "45627d5fc5e295e1.mp3",
+   "ms": 2664
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Was that noise something important?",
+   "archivo": "09bb46b57b6d17d8.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "I'm not looking. I'm not looking. I'm not looking.",
+   "archivo": "fd33e6f1f720ed7f.mp3",
+   "ms": 2664
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Whoa! I almost dropped my camera.",
+   "archivo": "1fc3f4028bf9552d.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Is this included in the price?",
+   "archivo": "b6029d1430932d0d.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Smoother, the photos aren't coming out.",
+   "archivo": "5346b72ee65558b1.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Everything came out blurry.",
+   "archivo": "bdbbef79241dbdb8.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Hey, the scenery isn't going anywhere!",
+   "archivo": "692e45bce831da2a.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Ahem.",
+   "archivo": "ef3fae0207aa4299.mp3",
+   "ms": 336
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Felt that one.",
+   "archivo": "ec9a50a76ab28986.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "What a jolt.",
+   "archivo": "c2a43ea4705265ee.mp3",
+   "ms": 696
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "Well, well.",
+   "archivo": "c06f0f2a22f6eb21.mp3",
+   "ms": 648
+  },
+  {
+   "voz": "Laura",
+   "momento": "queja",
+   "texto": "My stomach went for a little trip there.",
+   "archivo": "50136c6203a722f7.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Get there fast, I said. Not get there in pieces.",
+   "archivo": "443d7a79fe3de410.mp3",
+   "ms": 2568
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Hey, I'd like to arrive alive!",
+   "archivo": "7cfc2b8e9a6fa165.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "I'm taking this off the fare.",
+   "archivo": "403571dcd616606f.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Let me off! Let me off now!",
+   "archivo": "a4e60ef0c0922e53.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "This is the end. Tell my mother I loved her.",
+   "archivo": "e6ef6304a698dcf5.mp3",
+   "ms": 2352
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Help!",
+   "archivo": "53f114b5910987fa.mp3",
+   "ms": 336
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Lord of the heavens, if I get out of this I promise never to complain again.",
+   "archivo": "f3b60753f821ba68.mp3",
+   "ms": 4008
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Breathe. One, two... ow!",
+   "archivo": "260c7c6cd258165f.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "This review is going to be famous, and not in a good way.",
+   "archivo": "565edbaf3b2800ff.mp3",
+   "ms": 3024
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "This wasn't in the brochure!",
+   "archivo": "569d99b0f06bf56b.mp3",
+   "ms": 1512
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "I asked for a ride, not a centrifuge.",
+   "archivo": "9b0d91e2971948d0.mp3",
+   "ms": 1992
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Right, that's enough now, isn't it?",
+   "archivo": "da2064429bdc427e.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Even I have a limit.",
+   "archivo": "21980dd09d58eb13.mp3",
+   "ms": 1104
+  },
+  {
+   "voz": "Laura",
+   "momento": "grave",
+   "texto": "Excuse me, are you doing this on purpose?",
+   "archivo": "0b11e2ef9f5c1ada.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Laura",
+   "momento": "lento",
+   "texto": "Are we there yet?",
+   "archivo": "7d7f34ff9a90f762.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Laura",
+   "momento": "lento",
+   "texto": "Can't you go any faster?",
+   "archivo": "9d83f2ff139c13e4.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Laura",
+   "momento": "lento",
+   "texto": "At this rate I'll arrive for my meeting's funeral.",
+   "archivo": "c106ba9efed2bc8e.mp3",
+   "ms": 2664
+  },
+  {
+   "voz": "Laura",
+   "momento": "lento",
+   "texto": "I'm paying you to get there, not to sightsee.",
+   "archivo": "ca00ffc5e4afb68c.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "Laura",
+   "momento": "lento",
+   "texto": "My grandmother on crutches would be faster.",
+   "archivo": "b6547a9f2bfd734e.mp3",
+   "ms": 2280
+  },
+  {
+   "voz": "Laura",
+   "momento": "lento",
+   "texto": "I could have done this on a speeder.",
+   "archivo": "17613e0730f947aa.mp3",
+   "ms": 1920
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "Bravo, pilot!",
+   "archivo": "e1dca22837c459cf.mp3",
+   "ms": 744
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "What a landing!",
+   "archivo": "c44a4371571a343d.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "Didn't even feel it. Applause!",
+   "archivo": "fe2641639b670bc5.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "That's how you land!",
+   "archivo": "5b3834f281f28800.mp3",
+   "ms": 1104
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "Bravo, bravo!",
+   "archivo": "937e50502c18c66a.mp3",
+   "ms": 744
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "Like a feather. Bravo!",
+   "archivo": "7c3861ca29496314.mp3",
+   "ms": 1200
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "Now that's flying!",
+   "archivo": "5418b21964f32675.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Laura",
+   "momento": "aplauso",
+   "texto": "A round of applause for the one up front.",
+   "archivo": "80ee2878ecb37f2e.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Laura",
+   "momento": "aterrizaje_duro",
+   "texto": "Ow! My back.",
+   "archivo": "74d80996e04f6b19.mp3",
+   "ms": 696
+  },
+  {
+   "voz": "Laura",
+   "momento": "aterrizaje_duro",
+   "texto": "Was that a landing or a fall?",
+   "archivo": "d926c0be31dbdb3a.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "aterrizaje_duro",
+   "texto": "I think I left a tooth on the seat.",
+   "archivo": "2d980f7b2a77ab23.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "aterrizaje_duro",
+   "texto": "Ow! Have we arrived, or were we shot down?",
+   "archivo": "8a0b43e8ab137002.mp3",
+   "ms": 2256
+  },
+  {
+   "voz": "Laura",
+   "momento": "aterrizaje_duro",
+   "texto": "My knees will never forgive you for this.",
+   "archivo": "779a07b3569ffa4e.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "What was that? What was that?!",
+   "archivo": "188d0ddfcb839662.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "My stomach is in my throat.",
+   "archivo": "e5e8f282f8db93f6.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "Warn us first, for the love of everything!",
+   "archivo": "00ade5a95f6beac9.mp3",
+   "ms": 2256
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "Hey, you can't see anything like this!",
+   "archivo": "bfe48f7a80e6b920.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "All streaks. How pretty. How useless.",
+   "archivo": "b1c5c2b99ec203ea.mp3",
+   "ms": 1992
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "That's it, that's it! Faster!",
+   "archivo": "fb6feebd5af2bf56.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "That's what I like.",
+   "archivo": "9952087f65b24042.mp3",
+   "ms": 1056
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "Phew, the warp.",
+   "archivo": "72be08487865084b.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Laura",
+   "momento": "curvatura",
+   "texto": "This always tickles.",
+   "archivo": "d0a27acc7bcbb84c.mp3",
+   "ms": 1104
+  },
+  {
+   "voz": "Laura",
+   "momento": "maravilla",
+   "texto": "Look at that! Worth every credit!",
+   "archivo": "ad8aa76bf636f394.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Laura",
+   "momento": "maravilla",
+   "texto": "What a wonder... literally.",
+   "archivo": "3e3692fee72dd917.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "maravilla",
+   "texto": "Photo, photo, photo!",
+   "archivo": "73aa4d59dda7be6f.mp3",
+   "ms": 1104
+  },
+  {
+   "voz": "Laura",
+   "momento": "maravilla",
+   "texto": "No guidebook mentions this.",
+   "archivo": "cae14751d09c9f85.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "desvio_no",
+   "texto": "Fine. I'll make a note of it.",
+   "archivo": "d07c4b33dfa6426a.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "desvio_no",
+   "texto": "So inflexible.",
+   "archivo": "3dce463008eb0231.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "Laura",
+   "momento": "desvio_no",
+   "texto": "I see how it is.",
+   "archivo": "4a59d9ff2d6daa77.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "All good, but the sooner we leave, the better.",
+   "archivo": "b238538433ae3bc1.mp3",
+   "ms": 2448
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "On time so far. Keep it up.",
+   "archivo": "aaed83eff0621533.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "I have a meeting at the destination. I'm counting on you.",
+   "archivo": "7e801322b100f72c.mp3",
+   "ms": 3024
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Comfortable, yes. Now, let's hurry.",
+   "archivo": "5a74315c9b34bf4f.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Fine, for now. For now.",
+   "archivo": "733fa9d2c7d2a267.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "You fly carefully, don't you? Tell me you do.",
+   "archivo": "fa969983cd9bec0a.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "I've taken a pill. I'm... calm.",
+   "archivo": "e5792d8c8f3ecdab.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "I like this seat. It has a seatbelt. Two seatbelts would be better.",
+   "archivo": "f1430d3d59bba927.mp3",
+   "ms": 3528
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Will we pass anything pretty?",
+   "archivo": "57174edbb0be34e9.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "What an interesting ship! Can I take a photo of you?",
+   "archivo": "b5dfd2c01c89fbdc.mp3",
+   "ms": 2760
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "They say there are lovely views on this route.",
+   "archivo": "585e42dfedc7f550.mp3",
+   "ms": 2448
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "I'm saving my battery for the best part.",
+   "archivo": "f0b93355eb77ca14.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "All in order here.",
+   "archivo": "dec3d39cf25dac7f.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Good seat. Good trip.",
+   "archivo": "ccc562bcac002a5c.mp3",
+   "ms": 1152
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Don't worry about me.",
+   "archivo": "9d6b330a277112ee.mp3",
+   "ms": 1152
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Whatever you say, captain.",
+   "archivo": "7586b4135db86907.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "We're short on time, you know that?",
+   "archivo": "01ce651a822d5606.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Fewer stops and more engine, please.",
+   "archivo": "ff3aeb888abe1194.mp3",
+   "ms": 1920
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "My watch and I are starting to get nervous.",
+   "archivo": "f43908c7d017adc4.mp3",
+   "ms": 2280
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "That last jolt... was it necessary?",
+   "archivo": "8e4c5d9de222d1c4.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "My hands are sweating.",
+   "archivo": "9f28d08f1db1fa50.mp3",
+   "ms": 1200
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "How much longer? Just asking.",
+   "archivo": "728b9eeef292c56a.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "The photos from earlier came out blurry.",
+   "archivo": "bac193a4cfe5c971.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "I was expecting a bit more scenery and a bit less shaking.",
+   "archivo": "e7a5d64694223192.mp3",
+   "ms": 3072
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Well, well, there's room for improvement.",
+   "archivo": "0b0b3973c24271d1.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "There have been better days.",
+   "archivo": "7589fbb69e052b4d.mp3",
+   "ms": 1512
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "I'm holding on, I'm holding on.",
+   "archivo": "27fe54e253b8803c.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "A few bumps, but nothing serious.",
+   "archivo": "4c5c096097738b03.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "I intend to file a complaint.",
+   "archivo": "d9e5515850ec4f16.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Neither fast nor comfortable. Congratulations.",
+   "archivo": "cc0e7788f3ab3308.mp3",
+   "ms": 2448
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Don't talk to me. Just fly.",
+   "archivo": "fa79cdb2d61bcae5.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "I can't take any more. I really can't take any more.",
+   "archivo": "2ac8a041e70b2340.mp3",
+   "ms": 2760
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "I want to get off. Now.",
+   "archivo": "22ac6ffc4c4596de.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "If I survive, I'm becoming a farmer.",
+   "archivo": "98fed1cd015d9667.mp3",
+   "ms": 1920
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "This looks nothing like the brochure.",
+   "archivo": "0d3ba63120c21562.mp3",
+   "ms": 1992
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "I'm going to write a very long review.",
+   "archivo": "3730331a4d716ec9.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Give me back my money and my photos.",
+   "archivo": "2294a89e72d6b2e8.mp3",
+   "ms": 1920
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "Look, I'm not so calm anymore.",
+   "archivo": "36b1d7b73638962d.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "That's as far as I go.",
+   "archivo": "3dabefcfb2f10fe0.mp3",
+   "ms": 1200
+  },
+  {
+   "voz": "Laura",
+   "momento": "charla",
+   "texto": "That was too much, even for me.",
+   "archivo": "2844a64079dd8262.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "bajada_no",
+   "texto": "Oh well, all the way, then.",
+   "archivo": "8ea1685335b453e8.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "bajada_no",
+   "texto": "Fine. I'll walk back.",
+   "archivo": "bc26f60c1d1e457e.mp3",
+   "ms": 1152
+  },
+  {
+   "voz": "Laura",
+   "momento": "bajada_no",
+   "texto": "It wouldn't have cost you much.",
+   "archivo": "32b167919d791e6a.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia",
+   "texto": "I... I feel terrible. I need a doctor.",
+   "archivo": "2176ca30bd39de54.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia",
+   "texto": "Somebody help me! My chest!",
+   "archivo": "d3c9dba961316c23.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia",
+   "texto": "I think I'm going to faint...",
+   "archivo": "e55aa7c9b7554c4d.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia",
+   "texto": "My water broke! It's coming! It's coming now!",
+   "archivo": "0e995829f9f26225.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia",
+   "texto": "I can't see properly... everything is spinning...",
+   "archivo": "1c67e183097e2c4a.mp3",
+   "ms": 2616
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "Another detour? Well... it's for a good cause, I suppose.",
+   "archivo": "d1e51c4f0c19a89c.mp3",
+   "ms": 3024
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "My meeting can wait. I suppose.",
+   "archivo": "7ee9be3e772b4b71.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "Oh no, they're dying! They're dying!",
+   "archivo": "75e15dc9979069e2.mp3",
+   "ms": 1920
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "Now I feel ill too.",
+   "archivo": "fb8ebc68d692d71c.mp3",
+   "ms": 1056
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "Quickly, pilot!",
+   "archivo": "b5b38af26fa88af2.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "Hang in there, we're almost there.",
+   "archivo": "794ae054717d04c3.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "Easy, the pilot knows what they're doing.",
+   "archivo": "82774acd11810158.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_otros",
+   "texto": "Take a deep breath. Not long now.",
+   "archivo": "38111972b488a482.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_no",
+   "texto": "What do you mean, no?!",
+   "archivo": "4064970915bd067e.mp3",
+   "ms": 1200
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_no",
+   "texto": "I can't believe it.",
+   "archivo": "b3f7b5a94b8824da.mp3",
+   "ms": 1056
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_no",
+   "texto": "Everyone is going to hear about this.",
+   "archivo": "a0587fb26f864687.mp3",
+   "ms": 1992
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_ok",
+   "texto": "We made it in time! Thank you, pilot.",
+   "archivo": "453ce2c64cb15ef4.mp3",
+   "ms": 1992
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_ok",
+   "texto": "You saved my life.",
+   "archivo": "b0b3531d0b76fb5f.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_ok",
+   "texto": "Thank you. Really, thank you.",
+   "archivo": "9c404550dd156802.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_tarde",
+   "texto": "That was very close. Too close.",
+   "archivo": "cd32c52b56d914bd.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "urgencia_tarde",
+   "texto": "They'll see me, but only just.",
+   "archivo": "f7d0889219fc99a6.mp3",
+   "ms": 1608
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla",
+   "texto": "Look at that! Out of the window!",
+   "archivo": "c6f7303af1a88f4d.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla",
+   "texto": "Everyone to this side, you can see everything!",
+   "archivo": "39bc4ffdf2ae8dbb.mp3",
+   "ms": 2448
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla",
+   "texto": "Group photo with the view!",
+   "archivo": "840e2c0286397c2b.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla",
+   "texto": "There, there, look!",
+   "archivo": "edd1ae7cbb404c19.mp3",
+   "ms": 1056
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_vuelve",
+   "texto": "Fiiine, I'm going back.",
+   "archivo": "e9491aa05966a56f.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_vuelve",
+   "texto": "What a killjoy.",
+   "archivo": "90da0b20fb3f0dde.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_vuelve",
+   "texto": "All right, all right, back to my seat.",
+   "archivo": "39ee1e23464d6322.mp3",
+   "ms": 2040
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_corta",
+   "texto": "But I didn't get the photo!",
+   "archivo": "d4ccbafcf741b6f6.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_corta",
+   "texto": "One more second! Just one!",
+   "archivo": "fc0d8a63fda362d2.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_corta",
+   "texto": "Not one photo. Not one.",
+   "archivo": "41c88a11515daf9c.mp3",
+   "ms": 1248
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_miedo",
+   "texto": "Why is the ship tilting?",
+   "archivo": "10d2bd0eb116a81d.mp3",
+   "ms": 1320
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_miedo",
+   "texto": "Sit down, we're tipping over!",
+   "archivo": "c4845e95f95dbf82.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_miedo",
+   "texto": "Please, everyone back to your seats.",
+   "archivo": "97f2587c9ae75397.mp3",
+   "ms": 1920
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_fin",
+   "texto": "What a view. Worth every credit.",
+   "archivo": "e405db1c58b4ea72.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_fin",
+   "texto": "There, I'm going back to my seat.",
+   "archivo": "055927d531280008.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Laura",
+   "momento": "ventanilla_fin",
+   "texto": "It came out beautifully. Thank you, pilot.",
+   "archivo": "3976200b3a779935.mp3",
+   "ms": 2256
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "The stars are stretching! They're stretching!",
+   "archivo": "81e1e1d578053465.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "Oh my God, oh my God, oh my God...",
+   "archivo": "e075ec271f67b0c2.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "I'm never leaving my planet again. Never.",
+   "archivo": "6d87ba6046c0154f.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "Look at that! Hyperspace!",
+   "archivo": "1186738a8077f5fc.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "Now this is a trip!",
+   "archivo": "ca0ef9e7e302b00a.mp3",
+   "ms": 1056
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "Not even on the postcards!",
+   "archivo": "4e6fe92bb3636e5b.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "Yes! A shortcut!",
+   "archivo": "2ee6b1d49ec38e7f.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "Finally, some urgency.",
+   "archivo": "8bc7ee7950f2abad.mp3",
+   "ms": 1200
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "This is how you get there on time.",
+   "archivo": "53f3d8755f51a150.mp3",
+   "ms": 1824
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "This always turns my stomach.",
+   "archivo": "f94c86e6bd1b9057.mp3",
+   "ms": 1560
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "There. It's over.",
+   "archivo": "c18b77ed95be53b3.mp3",
+   "ms": 936
+  },
+  {
+   "voz": "Laura",
+   "momento": "salto",
+   "texto": "Phew. Another system.",
+   "archivo": "e5e8723a1c2b3310.mp3",
+   "ms": 1152
+  },
+  {
+   "voz": "Laura",
+   "momento": "se_queda",
+   "texto": "Hey! I'm not on board!",
+   "archivo": "352879cf106dbcfe.mp3",
+   "ms": 1200
+  },
+  {
+   "voz": "Laura",
+   "momento": "se_queda",
+   "texto": "You're leaving without me? Hey!",
+   "archivo": "99d599e2ff354360.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "Laura",
+   "momento": "se_queda",
+   "texto": "Wait! My ticket!",
+   "archivo": "8e9d91fafe11c90a.mp3",
+   "ms": 888
+  },
+  {
+   "voz": "Laura",
+   "momento": "de_pie",
+   "texto": "I'm standing up! I'm standing up!",
+   "archivo": "b0cd0d3483bb9803.mp3",
+   "ms": 1776
+  },
+  {
+   "voz": "Laura",
+   "momento": "de_pie",
+   "texto": "Ow! Give us some warning!",
+   "archivo": "5860a54380596682.mp3",
+   "ms": 1368
+  },
+  {
+   "voz": "Laura",
+   "momento": "de_pie",
+   "texto": "I nearly fell!",
+   "archivo": "71ddbf4f62dc5f03.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "Laura",
+   "momento": "vuelve_asiento",
+   "texto": "Up again? Fine, then.",
+   "archivo": "b37b6bb912b446c5.mp3",
+   "ms": 1152
+  },
+  {
+   "voz": "Laura",
+   "momento": "vuelve_asiento",
+   "texto": "We're leaving already? But I was getting off.",
+   "archivo": "5e2b2814ffc2df16.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "Laura",
+   "momento": "vuelve_asiento",
+   "texto": "This is a kidnapping.",
+   "archivo": "99f311cdd40e9ee0.mp3",
+   "ms": 1152
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "That was a bit rough, but keep going, keep going.",
+   "archivo": "caa49049d13c7a74.mp3",
+   "ms": 2808
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "My coffee just changed seats.",
+   "archivo": "244cb6d060a17f84.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Well, at least we're going fast.",
+   "archivo": "6d684b7b5de131b3.mp3",
+   "ms": 1848
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "That bump just deleted half my report.",
+   "archivo": "859caaee7691684d.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "I have a meeting, not a rodeo.",
+   "archivo": "819c0a23753af4df.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Fine, fine, but don't break anything.",
+   "archivo": "569350f8c0f8b5f2.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Slower, please!",
+   "archivo": "1b422ac19f516218.mp3",
+   "ms": 912
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Is it normal for it to move this much?",
+   "archivo": "184dafc04dfb879e.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "I think I'm going to be sick.",
+   "archivo": "02e7e5057dd9c9cb.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Please, please, please...",
+   "archivo": "25d5da0cc3a2b847.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "I promised myself I'd never fly again. I promised.",
+   "archivo": "252becee7b3bfa76.mp3",
+   "ms": 2856
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Was that noise something important?",
+   "archivo": "6815f67e601d6171.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "I'm not looking. I'm not looking. I'm not looking.",
+   "archivo": "76464da48877d16e.mp3",
+   "ms": 2856
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Whoa! I almost dropped my camera.",
+   "archivo": "ea5562b79f23063b.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Is this included in the price?",
+   "archivo": "7db233bdf472d0f1.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Smoother, the photos aren't coming out.",
+   "archivo": "6daf98d2dd491078.mp3",
+   "ms": 2256
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Everything came out blurry.",
+   "archivo": "944caf8d55c8cb74.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Hey, the scenery isn't going anywhere!",
+   "archivo": "dac8744ae0ca6d3b.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Ahem.",
+   "archivo": "5cc197a065adef16.mp3",
+   "ms": 360
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Felt that one.",
+   "archivo": "47669366132f02a5.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "What a jolt.",
+   "archivo": "3e04b8897dfbcc00.mp3",
+   "ms": 744
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "Well, well.",
+   "archivo": "30ce604f0207cb14.mp3",
+   "ms": 672
+  },
+  {
+   "voz": "andrea",
+   "momento": "queja",
+   "texto": "My stomach went for a little trip there.",
+   "archivo": "f61048519eb86dd9.mp3",
+   "ms": 2304
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Get there fast, I said. Not get there in pieces.",
+   "archivo": "f0076cfc37c98198.mp3",
+   "ms": 2760
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Hey, I'd like to arrive alive!",
+   "archivo": "37d0d6c00577c033.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "I'm taking this off the fare.",
+   "archivo": "9a85505ab5f4f37b.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Let me off! Let me off now!",
+   "archivo": "fc709c89d507e192.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "This is the end. Tell my mother I loved her.",
+   "archivo": "2abcdf42f4bb70c8.mp3",
+   "ms": 2520
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Help!",
+   "archivo": "310fea58e8ed440f.mp3",
+   "ms": 360
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Lord of the heavens, if I get out of this I promise never to complain again.",
+   "archivo": "8ccc8dae73c4015d.mp3",
+   "ms": 4296
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Breathe. One, two... ow!",
+   "archivo": "74e2004974539286.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "This review is going to be famous, and not in a good way.",
+   "archivo": "4d81f6cf237c1fcd.mp3",
+   "ms": 3240
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "This wasn't in the brochure!",
+   "archivo": "999bdb055a693dac.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "I asked for a ride, not a centrifuge.",
+   "archivo": "b5f2414e66439ab1.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Right, that's enough now, isn't it?",
+   "archivo": "aa25634d38503993.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Even I have a limit.",
+   "archivo": "b011b97f051e343e.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "andrea",
+   "momento": "grave",
+   "texto": "Excuse me, are you doing this on purpose?",
+   "archivo": "45f7726f7aa2af55.mp3",
+   "ms": 2352
+  },
+  {
+   "voz": "andrea",
+   "momento": "lento",
+   "texto": "Are we there yet?",
+   "archivo": "9f9ad56160336f47.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "andrea",
+   "momento": "lento",
+   "texto": "Can't you go any faster?",
+   "archivo": "ed9c5d5bcbec8a69.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "andrea",
+   "momento": "lento",
+   "texto": "At this rate I'll arrive for my meeting's funeral.",
+   "archivo": "ae24ff730f78ab32.mp3",
+   "ms": 2856
+  },
+  {
+   "voz": "andrea",
+   "momento": "lento",
+   "texto": "I'm paying you to get there, not to sightsee.",
+   "archivo": "e9d4f1334af2ad4b.mp3",
+   "ms": 2568
+  },
+  {
+   "voz": "andrea",
+   "momento": "lento",
+   "texto": "My grandmother on crutches would be faster.",
+   "archivo": "bc1804cdf43c34f3.mp3",
+   "ms": 2472
+  },
+  {
+   "voz": "andrea",
+   "momento": "lento",
+   "texto": "I could have done this on a speeder.",
+   "archivo": "5d02b7f91a402779.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "Bravo, pilot!",
+   "archivo": "fb2e83adce68325c.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "What a landing!",
+   "archivo": "bcd7e2dee309c723.mp3",
+   "ms": 912
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "Didn't even feel it. Applause!",
+   "archivo": "cfc9e824cf5fbf77.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "That's how you land!",
+   "archivo": "f3797504cf988cd2.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "Bravo, bravo!",
+   "archivo": "3f54d46e0b3c0b05.mp3",
+   "ms": 792
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "Like a feather. Bravo!",
+   "archivo": "24f741339f9e5af5.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "Now that's flying!",
+   "archivo": "399bdcbe331cd4fc.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "andrea",
+   "momento": "aplauso",
+   "texto": "A round of applause for the one up front.",
+   "archivo": "43feaabe8c6248c7.mp3",
+   "ms": 2352
+  },
+  {
+   "voz": "andrea",
+   "momento": "aterrizaje_duro",
+   "texto": "Ow! My back.",
+   "archivo": "22d235d0064f9b92.mp3",
+   "ms": 744
+  },
+  {
+   "voz": "andrea",
+   "momento": "aterrizaje_duro",
+   "texto": "Was that a landing or a fall?",
+   "archivo": "d307edd7c5448211.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "aterrizaje_duro",
+   "texto": "I think I left a tooth on the seat.",
+   "archivo": "0559054130a05016.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "aterrizaje_duro",
+   "texto": "Ow! Have we arrived, or were we shot down?",
+   "archivo": "7a5375abf9431cfa.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "andrea",
+   "momento": "aterrizaje_duro",
+   "texto": "My knees will never forgive you for this.",
+   "archivo": "252642036fd60b6f.mp3",
+   "ms": 2352
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "What was that? What was that?!",
+   "archivo": "182acab6d127b58f.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "My stomach is in my throat.",
+   "archivo": "6e50481e8f1f0413.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "Warn us first, for the love of everything!",
+   "archivo": "ec2f63e97a216e3d.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "Hey, you can't see anything like this!",
+   "archivo": "8e64330089ade4aa.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "All streaks. How pretty. How useless.",
+   "archivo": "3c07d2df40858f86.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "That's it, that's it! Faster!",
+   "archivo": "db2659779d931954.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "That's what I like.",
+   "archivo": "55c18db767403432.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "Phew, the warp.",
+   "archivo": "7c2b6cc966b63b14.mp3",
+   "ms": 912
+  },
+  {
+   "voz": "andrea",
+   "momento": "curvatura",
+   "texto": "This always tickles.",
+   "archivo": "6aa75f8a442a6596.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "andrea",
+   "momento": "maravilla",
+   "texto": "Look at that! Worth every credit!",
+   "archivo": "f32bce563cc9dd2a.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "andrea",
+   "momento": "maravilla",
+   "texto": "What a wonder... literally.",
+   "archivo": "ec67f6c0441f6c5a.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "maravilla",
+   "texto": "Photo, photo, photo!",
+   "archivo": "4f722608c5b2508a.mp3",
+   "ms": 1176
+  },
+  {
+   "voz": "andrea",
+   "momento": "maravilla",
+   "texto": "No guidebook mentions this.",
+   "archivo": "339b3ca71e0e94f7.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "desvio_no",
+   "texto": "Fine. I'll make a note of it.",
+   "archivo": "f6c2a1cfafb75cc6.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "desvio_no",
+   "texto": "So inflexible.",
+   "archivo": "1acadc60af74eed1.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "andrea",
+   "momento": "desvio_no",
+   "texto": "I see how it is.",
+   "archivo": "8830893a5c0a5c94.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "All good, but the sooner we leave, the better.",
+   "archivo": "df00d5f7d473c167.mp3",
+   "ms": 2640
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "On time so far. Keep it up.",
+   "archivo": "9cbd09455816524f.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "I have a meeting at the destination. I'm counting on you.",
+   "archivo": "716728eba2811ebf.mp3",
+   "ms": 3240
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Comfortable, yes. Now, let's hurry.",
+   "archivo": "c9fee9e02bd8bee5.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Fine, for now. For now.",
+   "archivo": "28819b190fee73e1.mp3",
+   "ms": 1344
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "You fly carefully, don't you? Tell me you do.",
+   "archivo": "cd3537e00f9e1f0f.mp3",
+   "ms": 2568
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "I've taken a pill. I'm... calm.",
+   "archivo": "88da4b86b88157ad.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "I like this seat. It has a seatbelt. Two seatbelts would be better.",
+   "archivo": "21fa86f62feb67e1.mp3",
+   "ms": 3816
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Will we pass anything pretty?",
+   "archivo": "2ec3d0a5f0a12dde.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "What an interesting ship! Can I take a photo of you?",
+   "archivo": "4d30d65432f7f656.mp3",
+   "ms": 2976
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "They say there are lovely views on this route.",
+   "archivo": "8a116d2a1342d8f6.mp3",
+   "ms": 2640
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "I'm saving my battery for the best part.",
+   "archivo": "f8db4528d922a1b0.mp3",
+   "ms": 2304
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "All in order here.",
+   "archivo": "dbf8ec17316e79d3.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Good seat. Good trip.",
+   "archivo": "03a68a0ac655af70.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Don't worry about me.",
+   "archivo": "c63dbc6d31d73e8e.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Whatever you say, captain.",
+   "archivo": "55a141544305f41b.mp3",
+   "ms": 1512
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "We're short on time, you know that?",
+   "archivo": "52c5ac9efd691907.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Fewer stops and more engine, please.",
+   "archivo": "3e888dbd291a1cbc.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "My watch and I are starting to get nervous.",
+   "archivo": "ef48a2e55961798a.mp3",
+   "ms": 2472
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "That last jolt... was it necessary?",
+   "archivo": "ea56d265c3ae0d37.mp3",
+   "ms": 2016
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "My hands are sweating.",
+   "archivo": "64009ff323aab93f.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "How much longer? Just asking.",
+   "archivo": "340fe79d32bf0b53.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "The photos from earlier came out blurry.",
+   "archivo": "a5f0ba7216207094.mp3",
+   "ms": 2304
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "I was expecting a bit more scenery and a bit less shaking.",
+   "archivo": "de8d41a8f33fa7ef.mp3",
+   "ms": 3312
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Well, well, there's room for improvement.",
+   "archivo": "e0caa592becbad48.mp3",
+   "ms": 2352
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "There have been better days.",
+   "archivo": "91e193f826e08256.mp3",
+   "ms": 1632
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "I'm holding on, I'm holding on.",
+   "archivo": "23b15570d5983697.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "A few bumps, but nothing serious.",
+   "archivo": "5bed96245cc11cfe.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "I intend to file a complaint.",
+   "archivo": "0301416447461cd5.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Neither fast nor comfortable. Congratulations.",
+   "archivo": "4e86df284d688ce7.mp3",
+   "ms": 2640
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Don't talk to me. Just fly.",
+   "archivo": "0cbb66f1e6ab5125.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "I can't take any more. I really can't take any more.",
+   "archivo": "3f4b6851ab98e240.mp3",
+   "ms": 2976
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "I want to get off. Now.",
+   "archivo": "f4e71f4cd091d3ad.mp3",
+   "ms": 1344
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "If I survive, I'm becoming a farmer.",
+   "archivo": "ebd7fc767f271849.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "This looks nothing like the brochure.",
+   "archivo": "1d52d7840352d9e2.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "I'm going to write a very long review.",
+   "archivo": "ee8df707f2964211.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Give me back my money and my photos.",
+   "archivo": "66548433be077918.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "Look, I'm not so calm anymore.",
+   "archivo": "ac97eaed80869c27.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "That's as far as I go.",
+   "archivo": "719fa285058b6421.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "andrea",
+   "momento": "charla",
+   "texto": "That was too much, even for me.",
+   "archivo": "53403ac1913562e2.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "bajada_no",
+   "texto": "Oh well, all the way, then.",
+   "archivo": "6c4bbca20597b34f.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "bajada_no",
+   "texto": "Fine. I'll walk back.",
+   "archivo": "753bfaa7329dccb0.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "andrea",
+   "momento": "bajada_no",
+   "texto": "It wouldn't have cost you much.",
+   "archivo": "7858fe326271f892.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia",
+   "texto": "I... I feel terrible. I need a doctor.",
+   "archivo": "42d1acbfd3e233f5.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia",
+   "texto": "Somebody help me! My chest!",
+   "archivo": "8f203cec27dd50d1.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia",
+   "texto": "I think I'm going to faint...",
+   "archivo": "4f069c47cdb34de4.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia",
+   "texto": "My water broke! It's coming! It's coming now!",
+   "archivo": "9419767ad07bd6f1.mp3",
+   "ms": 2568
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia",
+   "texto": "I can't see properly... everything is spinning...",
+   "archivo": "d59612ae88e5335d.mp3",
+   "ms": 2808
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "Another detour? Well... it's for a good cause, I suppose.",
+   "archivo": "b7e7d45056d22bef.mp3",
+   "ms": 3240
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "My meeting can wait. I suppose.",
+   "archivo": "252c5adc0e6567a5.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "Oh no, they're dying! They're dying!",
+   "archivo": "4a46eebfc6c9dc70.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "Now I feel ill too.",
+   "archivo": "660a6b2de238eceb.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "Quickly, pilot!",
+   "archivo": "b38627f0bac8baa8.mp3",
+   "ms": 912
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "Hang in there, we're almost there.",
+   "archivo": "5510edc7e0c886ee.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "Easy, the pilot knows what they're doing.",
+   "archivo": "9d2da582e9a6d4b6.mp3",
+   "ms": 2352
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_otros",
+   "texto": "Take a deep breath. Not long now.",
+   "archivo": "6e2e2ba26114b9a7.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_no",
+   "texto": "What do you mean, no?!",
+   "archivo": "2046fe2d186ebc60.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_no",
+   "texto": "I can't believe it.",
+   "archivo": "d7a0c3488aac8443.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_no",
+   "texto": "Everyone is going to hear about this.",
+   "archivo": "cc3941e05587be50.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_ok",
+   "texto": "We made it in time! Thank you, pilot.",
+   "archivo": "e5a2235809088775.mp3",
+   "ms": 2136
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_ok",
+   "texto": "You saved my life.",
+   "archivo": "c29e6764b9807831.mp3",
+   "ms": 1080
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_ok",
+   "texto": "Thank you. Really, thank you.",
+   "archivo": "67f3f333917ff49c.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_tarde",
+   "texto": "That was very close. Too close.",
+   "archivo": "6b66f9dc89b5fdfb.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "urgencia_tarde",
+   "texto": "They'll see me, but only just.",
+   "archivo": "4590e2b934bec7e6.mp3",
+   "ms": 1728
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla",
+   "texto": "Look at that! Out of the window!",
+   "archivo": "354d10b81c8da5c6.mp3",
+   "ms": 1848
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla",
+   "texto": "Everyone to this side, you can see everything!",
+   "archivo": "e0585f69b3330e53.mp3",
+   "ms": 2640
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla",
+   "texto": "Group photo with the view!",
+   "archivo": "55defab53c140d8e.mp3",
+   "ms": 1512
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla",
+   "texto": "There, there, look!",
+   "archivo": "bfbfa598e7d3b7e2.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_vuelve",
+   "texto": "Fiiine, I'm going back.",
+   "archivo": "d9a4105868a20ea7.mp3",
+   "ms": 1344
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_vuelve",
+   "texto": "What a killjoy.",
+   "archivo": "fa8af4b0c5315c32.mp3",
+   "ms": 912
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_vuelve",
+   "texto": "All right, all right, back to my seat.",
+   "archivo": "2c40c4ac80981cc1.mp3",
+   "ms": 2184
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_corta",
+   "texto": "But I didn't get the photo!",
+   "archivo": "1c1df5943ed02497.mp3",
+   "ms": 1584
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_corta",
+   "texto": "One more second! Just one!",
+   "archivo": "8a41984dfedbfe5d.mp3",
+   "ms": 1512
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_corta",
+   "texto": "Not one photo. Not one.",
+   "archivo": "44790c11059695ff.mp3",
+   "ms": 1344
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_miedo",
+   "texto": "Why is the ship tilting?",
+   "archivo": "7b7c922c111af151.mp3",
+   "ms": 1416
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_miedo",
+   "texto": "Sit down, we're tipping over!",
+   "archivo": "6b43c10408847914.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_miedo",
+   "texto": "Please, everyone back to your seats.",
+   "archivo": "bb66bb7ec4bcb399.mp3",
+   "ms": 2088
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_fin",
+   "texto": "What a view. Worth every credit.",
+   "archivo": "5b83452a634cd828.mp3",
+   "ms": 1848
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_fin",
+   "texto": "There, I'm going back to my seat.",
+   "archivo": "8269476f26939d8e.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "andrea",
+   "momento": "ventanilla_fin",
+   "texto": "It came out beautifully. Thank you, pilot.",
+   "archivo": "778bbceacc0f8f07.mp3",
+   "ms": 2400
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "The stars are stretching! They're stretching!",
+   "archivo": "d4db9b7441f1cca3.mp3",
+   "ms": 2568
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "Oh my God, oh my God, oh my God...",
+   "archivo": "6c68a711b8dd5205.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "I'm never leaving my planet again. Never.",
+   "archivo": "303265b282b3fdb3.mp3",
+   "ms": 2352
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "Look at that! Hyperspace!",
+   "archivo": "56644a872ded7cf7.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "Now this is a trip!",
+   "archivo": "7f798f10b76e7b08.mp3",
+   "ms": 1128
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "Not even on the postcards!",
+   "archivo": "29f924f195eec50b.mp3",
+   "ms": 1512
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "Yes! A shortcut!",
+   "archivo": "7202c9f2ea6183d7.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "Finally, some urgency.",
+   "archivo": "e975b5be05db52e5.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "This is how you get there on time.",
+   "archivo": "d1990aea76efdb5c.mp3",
+   "ms": 1968
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "This always turns my stomach.",
+   "archivo": "e5f8bbb72071a2a3.mp3",
+   "ms": 1680
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "There. It's over.",
+   "archivo": "228162efd87d2703.mp3",
+   "ms": 1008
+  },
+  {
+   "voz": "andrea",
+   "momento": "salto",
+   "texto": "Phew. Another system.",
+   "archivo": "ffc41dc20a99a79d.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "andrea",
+   "momento": "se_queda",
+   "texto": "Hey! I'm not on board!",
+   "archivo": "d1a71b7317c1b0e9.mp3",
+   "ms": 1296
+  },
+  {
+   "voz": "andrea",
+   "momento": "se_queda",
+   "texto": "You're leaving without me? Hey!",
+   "archivo": "cc3f550f346a95a2.mp3",
+   "ms": 1800
+  },
+  {
+   "voz": "andrea",
+   "momento": "se_queda",
+   "texto": "Wait! My ticket!",
+   "archivo": "fcc8cf2a3ba0e1f6.mp3",
+   "ms": 960
+  },
+  {
+   "voz": "andrea",
+   "momento": "de_pie",
+   "texto": "I'm standing up! I'm standing up!",
+   "archivo": "23a41ab5af7d9881.mp3",
+   "ms": 1896
+  },
+  {
+   "voz": "andrea",
+   "momento": "de_pie",
+   "texto": "Ow! Give us some warning!",
+   "archivo": "25dcd0a017cd8c53.mp3",
+   "ms": 1464
+  },
+  {
+   "voz": "andrea",
+   "momento": "de_pie",
+   "texto": "I nearly fell!",
+   "archivo": "504df45abbc0757d.mp3",
+   "ms": 840
+  },
+  {
+   "voz": "andrea",
+   "momento": "vuelve_asiento",
+   "texto": "Up again? Fine, then.",
+   "archivo": "5241cfede4b28710.mp3",
+   "ms": 1224
+  },
+  {
+   "voz": "andrea",
+   "momento": "vuelve_asiento",
+   "texto": "We're leaving already? But I was getting off.",
+   "archivo": "d6a2cd962eb107ff.mp3",
+   "ms": 2568
+  },
+  {
+   "voz": "andrea",
+   "momento": "vuelve_asiento",
+   "texto": "This is a kidnapping.",
+   "archivo": "8e6faba89410592b.mp3",
+   "ms": 1224
+  }
+ ]
+}

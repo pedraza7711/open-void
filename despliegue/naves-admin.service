@@ -1,0 +1,21 @@
+[Unit]
+Description=Mando de eventos de Red Estelar (admin/ del VPS)
+After=naves.service
+
+[Service]
+User=naves
+WorkingDirectory=/opt/naves/admin
+ExecStart=/usr/bin/node app.js
+# Solo dentro de la maquina (127.0.0.1:8090). Se llega desde casa con
+# abrir_admin_vps.bat, que lo trae por SSH.
+Environment=ADMIN_PUERTO=8090
+# La IA del mando es el llama-server del PC de casa: abrir_admin_vps.bat lo
+# presta al VPS en el 8081 mientras esta abierto. Sin el, los eventos se
+# crean a mano.
+Environment=NAVES_IA_BACKEND=llamacpp
+Environment=LLAMACPP_URL=http://127.0.0.1:8081
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

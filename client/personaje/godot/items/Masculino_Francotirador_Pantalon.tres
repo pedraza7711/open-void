@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Francotirador_Pantalon"
+cuerpo = "Masculino"
+slot = "Piernas"
+nodo_malla = "Masculino_Francotirador_Pantalon"
+escena_suelta = "res://personaje/exportados/prendas/Masculino/Francotirador_Pantalon.glb"
+oculta_partes = PackedStringArray("Piernas")
+capa = "reemplazo"
+oculta_slots = PackedStringArray()
+conjunto = "Francotirador"

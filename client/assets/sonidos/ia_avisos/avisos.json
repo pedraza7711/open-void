@@ -1,0 +1,326 @@
+{
+ "terreno": [
+  {
+   "texto": "Terreno.",
+   "archivo": "terreno_1.mp3"
+  },
+  {
+   "texto": "Terreno, capitán. Delante, para ser exacta.",
+   "archivo": "terreno_2.mp3"
+  },
+  {
+   "texto": "Hay terreno delante. Se lo comento por si le parece relevante.",
+   "archivo": "terreno_3.mp3"
+  }
+ ],
+ "sube": [
+  {
+   "texto": "Suba, capitán.",
+   "archivo": "sube_1.mp3"
+  },
+  {
+   "texto": "Suba, capitán. Ahora, si no es mucha molestia.",
+   "archivo": "sube_2.mp3"
+  },
+  {
+   "texto": "Le ruego que suba. Ya.",
+   "archivo": "sube_3.mp3"
+  }
+ ],
+ "descenso": [
+  {
+   "texto": "Baja demasiado deprisa.",
+   "archivo": "descenso_1.mp3"
+  },
+  {
+   "texto": "Ese descenso no es un aterrizaje, capitán. Es una opinión.",
+   "archivo": "descenso_2.mp3"
+  },
+  {
+   "texto": "Velocidad de descenso excesiva. Como casi todo lo que hace usted.",
+   "archivo": "descenso_3.mp3"
+  }
+ ],
+ "rasante": [
+  {
+   "texto": "Muy bajo, capitán. Los pájaros empiezan a quejarse.",
+   "archivo": "rasante_1.mp3"
+  },
+  {
+   "texto": "Vuela usted tan bajo que voy a tener que cobrarle peaje al suelo.",
+   "archivo": "rasante_2.mp3"
+  },
+  {
+   "texto": "Rasante. Supongo que es a propósito.",
+   "archivo": "rasante_3.mp3"
+  }
+ ],
+ "fuerzas_g": [
+  {
+   "texto": "Cuidado con las fuerzas, capitán. Lo necesito consciente.",
+   "archivo": "fuerzas_g_1.mp3"
+  },
+  {
+   "texto": "Si sigue apretando así, va a dormirse en el peor momento.",
+   "archivo": "fuerzas_g_2.mp3"
+  },
+  {
+   "texto": "Esa maniobra le ha dejado sin sangre en la cabeza. Se nota.",
+   "archivo": "fuerzas_g_3.mp3"
+  }
+ ],
+ "perdida": [
+  {
+   "texto": "Pérdida. Baje el morro.",
+   "archivo": "perdida_1.mp3"
+  },
+  {
+   "texto": "Pérdida, capitán. El casco ha dejado de sostenernos. Baje el morro y acelere.",
+   "archivo": "perdida_2.mp3"
+  },
+  {
+   "texto": "Estamos en pérdida. Las alas no son decorativas, pero tampoco hacen milagros.",
+   "archivo": "perdida_3.mp3"
+  }
+ ],
+ "turbulencia": [
+  {
+   "texto": "Turbulencias. Le recomiendo no derramar nada.",
+   "archivo": "turbulencia_1.mp3"
+  },
+  {
+   "texto": "El aire está revuelto, capitán. Sujete la palanca con las dos manos, o con la que le quede.",
+   "archivo": "turbulencia_2.mp3"
+  },
+  {
+   "texto": "Zona de turbulencia. Si se marea, la bolsa está donde siempre.",
+   "archivo": "turbulencia_3.mp3"
+  }
+ ],
+ "viento": [
+  {
+   "texto": "Viento cruzado fuerte. Corrija la deriva.",
+   "archivo": "viento_1.mp3"
+  },
+  {
+   "texto": "Viento de costado, capitán. Nos empuja; usted decide si nos dejamos.",
+   "archivo": "viento_2.mp3"
+  },
+  {
+   "texto": "Rachas laterales. Este aterrizaje va a tener carácter.",
+   "archivo": "viento_3.mp3"
+  }
+ ],
+ "hielo": [
+  {
+   "texto": "Se está formando hielo en el casco, capitán. Pesa más y sustenta menos, como usted después de comer.",
+   "archivo": "hielo_1.mp3"
+  },
+  {
+   "texto": "Hielo en el casco. Yo no tiraría tanto del morro: ahora entramos antes en pérdida.",
+   "archivo": "hielo_2.mp3"
+  },
+  {
+   "texto": "Llevamos hielo encima. Salir del frío sería una idea excelente, y no lo digo a menudo.",
+   "archivo": "hielo_3.mp3"
+  }
+ ],
+ "hielo_fuerte": [
+  {
+   "texto": "Mucho hielo, capitán. La nave pesa y el ala ya no da para tanto. Salga del frío.",
+   "archivo": "hielo_fuerte_1.mp3"
+  },
+  {
+   "texto": "El hielo nos está ganando. Velocidad, morro suave y fuera de aquí, por favor.",
+   "archivo": "hielo_fuerte_2.mp3"
+  }
+ ],
+ "hielo_fuera": [
+  {
+   "texto": "Ya no queda hielo. Puede volver a volar como siempre. Es decir, regular.",
+   "archivo": "hielo_fuera_1.mp3"
+  },
+  {
+   "texto": "El casco está limpio otra vez. El frío no ha podido con nosotros; usted casi.",
+   "archivo": "hielo_fuera_2.mp3"
+  }
+ ],
+ "empuje_torcido": [
+  {
+   "texto": "Un motor no empuja como los demás. La nave tira hacia ese lado; corríjalo con la guiñada.",
+   "archivo": "empuje_torcido_1.mp3"
+  },
+  {
+   "texto": "Empuje desigual, capitán. Si nota que la nave se le va de lado, no es usted. Por una vez.",
+   "archivo": "empuje_torcido_2.mp3"
+  },
+  {
+   "texto": "Tenemos un motor flojo. Mantener el rumbo le va a costar trabajo. Más del habitual.",
+   "archivo": "empuje_torcido_3.mp3"
+  }
+ ],
+ "tor_bien": [
+  {
+   "texto": "Así. Lo tengo con las dos torretas.",
+   "archivo": "tor_bien_1.mp3"
+  },
+  {
+   "texto": "Perfecto, capitán. Quieto ahí y déjeme a mí.",
+   "archivo": "tor_bien_2.mp3"
+  },
+  {
+   "texto": "Ese ángulo me sirve. No lo toque.",
+   "archivo": "tor_bien_3.mp3"
+  },
+  {
+   "texto": "Las dos torretas tienen tiro. Hasta usted lo ha hecho bien.",
+   "archivo": "tor_bien_4.mp3"
+  }
+ ],
+ "tor_levanta_ala_estribor": [
+  {
+   "texto": "Levante el ala de estribor.",
+   "archivo": "tor_levanta_ala_estribor_1.mp3"
+  },
+  {
+   "texto": "Está arriba, a estribor. Levante esa ala y lo tengo con las dos.",
+   "archivo": "tor_levanta_ala_estribor_2.mp3"
+  },
+  {
+   "texto": "Ala de estribor arriba, capitán. Solo me llega la dorsal.",
+   "archivo": "tor_levanta_ala_estribor_3.mp3"
+  }
+ ],
+ "tor_levanta_ala_babor": [
+  {
+   "texto": "Levante el ala de babor.",
+   "archivo": "tor_levanta_ala_babor_1.mp3"
+  },
+  {
+   "texto": "Está arriba, a babor. Levante esa ala y lo tengo con las dos.",
+   "archivo": "tor_levanta_ala_babor_2.mp3"
+  },
+  {
+   "texto": "Ala de babor arriba, capitán. Solo me llega la dorsal.",
+   "archivo": "tor_levanta_ala_babor_3.mp3"
+  }
+ ],
+ "tor_baja_ala_estribor": [
+  {
+   "texto": "Baje el ala de estribor.",
+   "archivo": "tor_baja_ala_estribor_1.mp3"
+  },
+  {
+   "texto": "Lo tenemos debajo, a estribor. Baje esa ala y entra la dorsal.",
+   "archivo": "tor_baja_ala_estribor_2.mp3"
+  },
+  {
+   "texto": "Ala de estribor abajo, capitán. La ventral sola no da abasto.",
+   "archivo": "tor_baja_ala_estribor_3.mp3"
+  }
+ ],
+ "tor_baja_ala_babor": [
+  {
+   "texto": "Baje el ala de babor.",
+   "archivo": "tor_baja_ala_babor_1.mp3"
+  },
+  {
+   "texto": "Lo tenemos debajo, a babor. Baje esa ala y entra la dorsal.",
+   "archivo": "tor_baja_ala_babor_2.mp3"
+  },
+  {
+   "texto": "Ala de babor abajo, capitán. La ventral sola no da abasto.",
+   "archivo": "tor_baja_ala_babor_3.mp3"
+  }
+ ],
+ "tor_alabee": [
+  {
+   "texto": "Alabee. Lo quiero de costado.",
+   "archivo": "tor_alabee_1.mp3"
+  },
+  {
+   "texto": "Lo tenemos justo encima o justo debajo. Alabee y póngamelo de lado.",
+   "archivo": "tor_alabee_2.mp3"
+  },
+  {
+   "texto": "Gire sobre el eje, capitán. De costado me llegan las dos torretas.",
+   "archivo": "tor_alabee_3.mp3"
+  }
+ ],
+ "tor_gire": [
+  {
+   "texto": "Gire un poco. Póngamelo de costado.",
+   "archivo": "tor_gire_1.mp3"
+  },
+  {
+   "texto": "Lo tenemos en la cola, o en la proa a ras. Gire y que entre por un lado.",
+   "archivo": "tor_gire_2.mp3"
+  },
+  {
+   "texto": "Así no le veo bien. Gire hasta dejarlo de costado.",
+   "archivo": "tor_gire_3.mp3"
+  }
+ ],
+ "tor_morro": [
+  {
+   "texto": "Lo tiene delante. Ese es suyo, capitán.",
+   "archivo": "tor_morro_1.mp3"
+  },
+  {
+   "texto": "Está en su morro. Dispare usted, que para algo tiene cañones.",
+   "archivo": "tor_morro_2.mp3"
+  },
+  {
+   "texto": "Blanco delante. Le cedo el honor. No lo desperdicie.",
+   "archivo": "tor_morro_3.mp3"
+  }
+ ],
+ "tor_seguro": [
+  {
+   "texto": "Las armas siguen en seguro. Quítelo y le hago un favor.",
+   "archivo": "tor_seguro_1.mp3"
+  },
+  {
+   "texto": "Me disparan y yo con el seguro puesto. Cuando quiera, capitán.",
+   "archivo": "tor_seguro_2.mp3"
+  },
+  {
+   "texto": "Seguro puesto. Puedo apuntar, pero no disparar. Usted decide.",
+   "archivo": "tor_seguro_3.mp3"
+  }
+ ],
+ "tor_quieto": [
+  {
+   "texto": "Deje de dar bandazos. Así no acierto.",
+   "archivo": "tor_quieto_1.mp3"
+  },
+  {
+   "texto": "Si sujeta la nave, acierto. Si no, adornamos el espacio.",
+   "archivo": "tor_quieto_2.mp3"
+  },
+  {
+   "texto": "Estabilice, capitán. Las torretas no son adivinas.",
+   "archivo": "tor_quieto_3.mp3"
+  }
+ ],
+ "tor_lejos": [
+  {
+   "texto": "Está fuera de alcance. Acérquese o déjelo ir.",
+   "archivo": "tor_lejos_1.mp3"
+  },
+  {
+   "texto": "Demasiado lejos para las torretas.",
+   "archivo": "tor_lejos_2.mp3"
+  }
+ ],
+ "ala_tocada": [
+  {
+   "texto": "Tenemos un costado tocado. Sustenta menos y la nave tiende a caer hacia él.",
+   "archivo": "ala_tocada_1.mp3"
+  },
+  {
+   "texto": "Una góndola dañada, capitán. Si la nave se le inclina sola, ya sabe por qué.",
+   "archivo": "ala_tocada_2.mp3"
+  }
+ ]
+}

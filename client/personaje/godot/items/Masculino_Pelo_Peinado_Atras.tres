@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Pelo_Peinado_Atras"
+cuerpo = "Masculino"
+slot = "Pelo"
+nodo_malla = "Masculino_Pelo_Peinado_Atras"
+escena_suelta = "res://personaje/exportados/prendas/Masculino/Pelo_Peinado_Atras.glb"
+oculta_partes = PackedStringArray()
+capa = "superpuesta"
+oculta_slots = PackedStringArray()
+conjunto = ""

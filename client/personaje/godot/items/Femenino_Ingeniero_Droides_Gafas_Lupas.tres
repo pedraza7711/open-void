@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Ingeniero_Droides_Gafas_Lupas"
+cuerpo = "Femenino"
+slot = "Cara"
+nodo_malla = "Femenino_Ingeniero_Droides_Gafas_Lupas"
+escena_suelta = "res://personaje/exportados/prendas/Femenino/Ingeniero_Droides_Gafas_Lupas.glb"
+oculta_partes = PackedStringArray()
+capa = "superpuesta"
+oculta_slots = PackedStringArray()
+conjunto = "Ingeniero_Droides"

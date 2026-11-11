@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Asesino_Oscuro_Mascara"
+cuerpo = "Masculino"
+slot = "Cara"
+nodo_malla = "Masculino_Asesino_Oscuro_Mascara"
+escena_suelta = "res://personaje/exportados/prendas/Masculino/Asesino_Oscuro_Mascara.glb"
+oculta_partes = PackedStringArray()
+capa = "superpuesta"
+oculta_slots = PackedStringArray("Vello_Facial")
+conjunto = "Asesino_Oscuro"

@@ -1,0 +1,597 @@
+{
+"prefijo": "ha_",
+"familia": "antenas",
+"suelo": [
+"ha_balizas_suelo"
+],
+"piezas": {
+"ha_torre_a": [
+[
+0.0,
+13.0,
+0.0,
+4.4,
+26.0,
+4.4
+]
+],
+"ha_torre_b": [
+[
+0.0,
+7.0,
+0.0,
+4.4,
+14.0,
+4.4
+]
+],
+"ha_torre_caida": [
+[
+0.0,
+1.1,
+0.0,
+3.6,
+2.2,
+25.0
+]
+],
+"ha_caseta": [
+[
+0.35,
+1.4,
+0.0,
+5.1,
+2.8,
+3.2
+]
+],
+"ha_repetidor_a": [
+[
+0.0,
+6.0,
+0.0,
+1.2,
+12.0,
+1.2
+]
+],
+"ha_repetidor_b": [
+[
+0.0,
+3.5,
+0.0,
+0.8,
+7.0,
+0.8
+]
+],
+"ha_parabolica_a": [
+[
+0.0,
+1.7,
+0.0,
+2.8,
+3.4,
+2.8
+]
+],
+"ha_parabolica_b": [
+[
+0.0,
+2.4,
+0.3,
+4.8,
+4.8,
+1.8
+]
+],
+"ha_faro_a": [
+[
+0.0,
+8.0,
+0.0,
+3.6,
+16.0,
+3.6
+]
+],
+"ha_faro_b": [
+[
+0.0,
+4.5,
+0.0,
+2.8,
+9.0,
+2.8
+]
+],
+"ha_balizas_suelo": [],
+"ha_meteo_mastil": [
+[
+0.0,
+5.0,
+0.0,
+0.6,
+10.0,
+0.6
+]
+],
+"ha_meteo_garita": [
+[
+0.0,
+1.0,
+0.0,
+1.2,
+2.0,
+1.0
+]
+],
+"ha_meteo_globos": [
+[
+0.0,
+1.1,
+0.0,
+3.2,
+2.2,
+3.2
+]
+],
+"ha_paneles_a": [
+[
+0.0,
+0.7,
+0.0,
+8.8,
+1.4,
+2.0
+]
+],
+"ha_paneles_b": [
+[
+0.0,
+0.7,
+0.0,
+11.0,
+1.4,
+2.0
+]
+],
+"ha_baterias": [
+[
+0.0,
+0.9,
+0.0,
+3.0,
+1.8,
+0.9
+]
+],
+"ha_generador_a": [
+[
+-0.75,
+1.2,
+0.0,
+6.5,
+2.4,
+2.2
+]
+],
+"ha_aerogenerador_a": [
+[
+0.0,
+6.0,
+0.0,
+1.0,
+12.0,
+1.0
+]
+],
+"ha_aerogenerador_b": [
+[
+0.0,
+5.0,
+0.0,
+1.0,
+10.0,
+1.0
+]
+],
+"ha_poste": [
+[
+0.0,
+4.0,
+0.0,
+0.4,
+8.0,
+0.4
+]
+],
+"ha_bobinas": [
+[
+-0.1,
+0.55,
+-0.45,
+4.0,
+1.1,
+3.9
+]
+],
+"ha_bidones": [
+[
+0.0,
+0.45,
+0.0,
+3.2,
+0.9,
+2.8
+]
+]
+},
+"anclas": {
+"ha_torre_a": {
+"baliza": [
+[
+0.0,
+29.65,
+0.0
+]
+],
+"luz": [
+[
+0.0,
+29.6,
+0.0,
+1.0,
+0.12,
+0.05,
+18.0
+]
+],
+"nucleo": [
+[
+0.0,
+1.0,
+0.0
+]
+]
+},
+"ha_torre_b": {
+"nucleo": [
+[
+0.0,
+1.0,
+0.0
+]
+]
+},
+"ha_torre_caida": {},
+"ha_caseta": {
+"nucleo": [
+[
+0.0,
+1.0,
+-1.7
+]
+]
+},
+"ha_repetidor_a": {
+"baliza": [
+[
+0.0,
+12.12,
+0.0
+]
+],
+"nucleo": [
+[
+0.0,
+0.8,
+0.8
+]
+]
+},
+"ha_repetidor_b": {
+"nucleo": [
+[
+0.9,
+0.5,
+0.0
+]
+]
+},
+"ha_parabolica_a": {
+"nucleo": [
+[
+0.0,
+1.0,
+0.0
+]
+]
+},
+"ha_parabolica_b": {},
+"ha_faro_a": {
+"luz": [
+[
+0.0,
+16.9,
+0.0,
+1.0,
+0.95,
+0.85,
+40.0
+]
+],
+"baliza": [
+[
+0.0,
+16.9,
+0.0
+]
+],
+"fx": [
+[
+0.0,
+16.9,
+0.0,
+"faro"
+]
+],
+"nucleo": [
+[
+0.0,
+1.0,
+-1.9
+]
+]
+},
+"ha_faro_b": {
+"luz": [
+[
+0.0,
+9.4,
+0.0,
+1.0,
+0.95,
+0.9,
+25.0
+]
+],
+"baliza": [
+[
+0.0,
+9.4,
+0.0
+]
+],
+"nucleo": [
+[
+0.0,
+1.0,
+0.0
+]
+]
+},
+"ha_balizas_suelo": {
+"baliza": [
+[
+0.0,
+0.5,
+-4.0
+],
+[
+0.0,
+0.5,
+0.0
+],
+[
+0.0,
+0.5,
+4.0
+]
+]
+},
+"ha_meteo_mastil": {
+"nucleo": [
+[
+0.0,
+0.8,
+0.4
+]
+]
+},
+"ha_meteo_garita": {
+"nucleo": [
+[
+0.0,
+1.4,
+-0.6
+]
+]
+},
+"ha_meteo_globos": {
+"nucleo": [
+[
+0.0,
+1.0,
+-1.7
+]
+]
+},
+"ha_paneles_a": {
+"nucleo": [
+[
+0.0,
+1.0,
+-1.2
+]
+]
+},
+"ha_paneles_b": {},
+"ha_baterias": {
+"nucleo": [
+[
+1.0,
+1.0,
+-0.5
+]
+]
+},
+"ha_generador_a": {
+"fx": [
+[
+1.6,
+3.9,
+0.4,
+"humo"
+]
+],
+"nucleo": [
+[
+2.7,
+1.2,
+0.0
+]
+]
+},
+"ha_aerogenerador_a": {
+"nucleo": [
+[
+0.0,
+1.0,
+0.0
+]
+]
+},
+"ha_aerogenerador_b": {},
+"ha_poste": {
+"nucleo": [
+[
+0.0,
+1.0,
+0.2
+]
+]
+},
+"ha_bobinas": {},
+"ha_bidones": {}
+},
+"huellas": {
+"ha_torre_a": [
+5.4,
+5.4
+],
+"ha_torre_b": [
+10.0,
+6.0
+],
+"ha_torre_caida": [
+5.0,
+26.0
+],
+"ha_caseta": [
+5.4,
+3.6
+],
+"ha_repetidor_a": [
+11.4,
+11.4
+],
+"ha_repetidor_b": [
+2.8,
+2.8
+],
+"ha_parabolica_a": [
+6.4,
+6.4
+],
+"ha_parabolica_b": [
+5.4,
+3.4
+],
+"ha_faro_a": [
+4.8,
+4.8
+],
+"ha_faro_b": [
+3.6,
+3.6
+],
+"ha_balizas_suelo": [
+1.0,
+9.0
+],
+"ha_meteo_mastil": [
+8.4,
+8.4
+],
+"ha_meteo_garita": [
+1.6,
+1.4
+],
+"ha_meteo_globos": [
+7.4,
+3.6
+],
+"ha_paneles_a": [
+9.2,
+2.4
+],
+"ha_paneles_b": [
+11.4,
+8.0
+],
+"ha_baterias": [
+3.4,
+1.6
+],
+"ha_generador_a": [
+8.2,
+2.6
+],
+"ha_aerogenerador_a": [
+3.0,
+3.0
+],
+"ha_aerogenerador_b": [
+7.0,
+6.0
+],
+"ha_poste": [
+2.6,
+2.6
+],
+"ha_bobinas": [
+6.0,
+5.2
+],
+"ha_bidones": [
+3.8,
+3.4
+]
+},
+"alturas": {
+"ha_torre_a": 29.8,
+"ha_torre_b": 20.0,
+"ha_torre_caida": 2.6,
+"ha_caseta": 3.6,
+"ha_repetidor_a": 12.3,
+"ha_repetidor_b": 7.2,
+"ha_parabolica_a": 7.0,
+"ha_parabolica_b": 5.0,
+"ha_faro_a": 18.4,
+"ha_faro_b": 11.4,
+"ha_balizas_suelo": 0.7,
+"ha_meteo_mastil": 10.3,
+"ha_meteo_garita": 2.1,
+"ha_meteo_globos": 3.2,
+"ha_paneles_a": 1.6,
+"ha_paneles_b": 1.8,
+"ha_baterias": 1.9,
+"ha_generador_a": 3.9,
+"ha_aerogenerador_a": 17.0,
+"ha_aerogenerador_b": 13.0,
+"ha_poste": 8.2,
+"ha_bobinas": 1.9,
+"ha_bidones": 0.95
+}
+}

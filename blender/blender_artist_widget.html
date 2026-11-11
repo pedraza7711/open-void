@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: transparent;
+    color: var(--foreground, #e4e4e7);
+    padding: 0;
+    width: 100%;
+  }
+  .card {
+    background: var(--card, #18181b);
+    border: 1px solid var(--border, #27272a);
+    border-radius: 12px;
+    padding: 16px;
+    width: 100%;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  }
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border, #27272a);
+    margin-bottom: 14px;
+  }
+  .header-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--foreground, #f4f4f5);
+  }
+  .badge {
+    background: rgba(249, 115, 22, 0.15);
+    color: #f97316;
+    border: 1px solid rgba(249, 115, 22, 0.3);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .subtitle {
+    font-size: 12px;
+    color: var(--muted-foreground, #a1a1aa);
+    margin-top: 2px;
+  }
+  .grid-presets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .btn-preset {
+    background: var(--card, #27272a);
+    border: 1px solid var(--border, #3f3f46);
+    color: var(--foreground, #e4e4e7);
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .btn-preset:hover {
+    background: #3f3f46;
+    border-color: #f97316;
+    transform: translateY(-1px);
+  }
+  .btn-preset span {
+    font-size: 11px;
+    color: var(--muted-foreground, #a1a1aa);
+  }
+  .form-section {
+    background: rgba(0,0,0,0.2);
+    border: 1px solid var(--border, #27272a);
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 16px;
+  }
+  .form-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted-foreground, #a1a1aa);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .form-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .input-field, .select-field {
+    flex: 1;
+    background: #09090b;
+    border: 1px solid var(--border, #27272a);
+    border-radius: 6px;
+    padding: 8px 10px;
+    color: #f4f4f5;
+    font-size: 12px;
+    outline: none;
+  }
+  .input-field:focus, .select-field:focus {
+    border-color: #f97316;
+  }
+  .btn-generate {
+    width: 100%;
+    background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: opacity 0.2s ease;
+    box-shadow: 0 2px 10px rgba(249, 115, 22, 0.3);
+  }
+  .btn-generate:hover {
+    opacity: 0.9;
+  }
+  .recent-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted-foreground, #a1a1aa);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .recent-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .render-card {
+    background: #09090b;
+    border: 1px solid var(--border, #27272a);
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+  }
+  .render-card:hover {
+    border-color: #f97316;
+  }
+  .render-img {
+    width: 100%;
+    height: 90px;
+    object-fit: cover;
+    display: block;
+    background: #18181b;
+  }
+  .render-info {
+    padding: 6px 8px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #e4e4e7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .render-sub {
+    font-size: 10px;
+    color: #a1a1aa;
+    font-weight: 400;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="header">
+    <div>
+      <div class="header-title">
+        <span>🎨 Bot Artista 3D Blender</span>
+        <span class="badge">AAA Game Assets</span>
+      </div>
+      <div class="subtitle">Generador y Optimizador Profesional de Modelos 3D (.glb / .blend)</div>
+    </div>
+  </div>
+
+  <!-- Presets Rpidos -->
+  <div class="grid-presets">
+    <button class="btn-preset" data-hermes-send="Crea una nave espacial de combate ligera con cañones láser y propulsores emisivos en Blender con el bot artista">
+      🚀 Nave de Caza Sci-Fi
+      <span>Nave espacial con PBR y motores</span>
+    </button>
+    <button class="btn-preset" data-hermes-send="Crea un outpost o base espacial modular con antenas y esclusa de aire en Blender con el bot artista">
+      🛰️ Outpost / Base 3D
+      <span>Estación planetaria modular</span>
+    </button>
+    <button class="btn-preset" data-hermes-send="Crea un vehículo rover espacial de 6 ruedas para exploración de superficie en Blender con el bot artista">
+      🚙 Rover Terrestre 3D
+      <span>Vehículo de exploración 6x6</span>
+    </button>
+    <button class="btn-preset" data-hermes-send="Crea una torreta defensiva láser automatizada de doble cañón en Blender con el bot artista">
+      ⚔️ Torreta Láser 3D
+      <span>Prop de defensa automatizado</span>
+    </button>
+  </div>
+
+  <!-- Formulario Personalizado -->
+  <div class="form-section">
+    <div class="form-title">⚙️ Generador de Asset Personalizado</div>
+    <div class="form-row">
+      <input type="text" id="assetName" class="input-field" placeholder="Nombre del Asset (ej: Tanque_Mineria)">
+      <select id="assetType" class="select-field">
+        <option value="Nave Espacial">🚀 Nave Espacial</option>
+        <option value="Estación / Base">🛰️ Estación / Base</option>
+        <option value="Vehículo">🚙 Vehículo Terrestre</option>
+        <option value="Torreta / Arma">⚔️ Torreta / Arma</option>
+        <option value="Prop Industrial">🏭 Prop Industrial</option>
+      </select>
+    </div>
+    <div class="form-row">
+      <select id="assetStyle" class="select-field">
+        <option value="Sci-Fi Industrial">Sci-Fi Industrial</option>
+        <option value="Cyberpunk Neón">Cyberpunk Neón</option>
+        <option value="Militar Pesado">Militar Pesado</option>
+        <option value="Alienígena Orgánico">Alienígena Orgánico</option>
+      </select>
+      <select id="assetDetail" class="select-field">
+        <option value="Alta Definición AAA (PBR)">Detalle AAA (PBR + Greebles)</option>
+        <option value="Mid-Poly Optimizado">Mid-Poly Optimizado</option>
+        <option value="Low-Poly Retro PSX">Low-Poly Retro PSX</option>
+      </select>
+    </div>
+    <button class="btn-generate" onclick="sendCustomAsset()">
+      <span>🎨 Generar Asset en Blender 5.2</span>
+    </button>
+  </div>
+
+  <!-- Galera de Renders Recientes -->
+  <div class="recent-title">🖼️ Renders Recientes de Blender</div>
+  <div class="recent-grid">
+    <div class="render-card" data-hermes-send="Muestra los detalles del modelo NOMAD generado en Blender">
+      <img class="render-img" src="file:///E:/naves mmo/blender/nomad_preview.png" alt="Nave NOMAD" onerror="this.src='https://via.placeholder.com/200x90/18181b/f97316?text=NOMAD+3D'">
+      <div class="render-info">
+        <div>🚀 NOMAD Ship</div>
+        <div class="render-sub">19 piezas • PBR</div>
+      </div>
+    </div>
+    <div class="render-card" data-hermes-send="Muestra los detalles del modelo Estación Outpost generado en Blender">
+      <img class="render-img" src="file:///E:/naves mmo/blender/estacion_outpost_preview.png" alt="Estación Outpost" onerror="this.src='https://via.placeholder.com/200x90/18181b/f97316?text=Outpost+3D'">
+      <div class="render-info">
+        <div>🛰️ Outpost Base</div>
+        <div class="render-sub">Modular • 4.1k pol</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function sendCustomAsset() {
+  const name = document.getElementById('assetName').value.trim() || 'Nuevo_Asset_3D';
+  const type = document.getElementById('assetType').value;
+  const style = document.getElementById('assetStyle').value;
+  const detail = document.getElementById('assetDetail').value;
+  
+  const prompt = `Crea un asset 3D de tipo "${type}" llamado "${name}" con estilo "${style}" y nivel de detalle "${detail}" utilizando el bot artista de Blender 5.2. Genera la geometría en bpy, materiales PBR y exporta el archivo GLB.`;
+  
+  if (window.hermes && window.hermes.send) {
+    window.hermes.send(prompt);
+  } else {
+    console.log("Prompt a Hermes:", prompt);
+  }
+}
+</script>
+
+</body>
+</html>

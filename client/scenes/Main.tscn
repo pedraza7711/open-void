@@ -1,0 +1,688 @@
+[gd_scene load_steps=12 format=3 uid="uid://main_scene_001"]
+
+[ext_resource type="Script" path="res://scripts/MainManager.gd" id="1_main_script"]
+[ext_resource type="PackedScene" uid="uid://ship_scene_001" path="res://scenes/Ship.tscn" id="2_ship_scene"]
+[ext_resource type="Script" path="res://scripts/CameraOrbit.gd" id="3_camera_script"]
+[ext_resource type="Script" path="res://scripts/SpaceEnvironment.gd" id="4_space_env_script"]
+[ext_resource type="Shader" path="res://shaders/nebula_sky.gdshader" id="5_nebula_sky"]
+[ext_resource type="Script" path="res://scripts/DraggablePanel.gd" id="6_draggable_panel"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nebula_sky"]
+shader = ExtResource("5_nebula_sky")
+shader_parameter/deep_space_color = Color(0.004, 0.008, 0.02, 1)
+shader_parameter/nebula_cold = Color(0.06, 0.24, 0.60, 1)
+shader_parameter/nebula_cyan = Color(0.18, 0.62, 0.82, 1)
+shader_parameter/nebula_violet = Color(0.26, 0.13, 0.42, 1)
+shader_parameter/nebula_warm = Color(0.52, 0.26, 0.12, 1)
+shader_parameter/nebula_intensity = 1.05
+shader_parameter/nebula_scale = 1.35
+shader_parameter/nebula_contrast = 2.7
+shader_parameter/star_intensity = 1.0
+shader_parameter/dust_lane_strength = 0.70
+shader_parameter/sun_glow_strength = 0.30
+
+[sub_resource type="Sky" id="Sky_space"]
+sky_material = SubResource("ShaderMaterial_nebula_sky")
+radiance_size = 3
+process_mode = 2
+
+[sub_resource type="Environment" id="Environment_space"]
+background_mode = 2
+sky = SubResource("Sky_space")
+ambient_light_source = 3
+ambient_light_color = Color(0.22, 0.235, 0.27, 1)
+ambient_light_sky_contribution = 0.22
+ambient_light_energy = 0.24
+reflected_light_source = 2
+tonemap_mode = 3
+tonemap_exposure = 1.0
+tonemap_white = 6.0
+ssao_enabled = true
+ssao_radius = 2.5
+ssao_intensity = 2.6
+ssao_power = 1.6
+ssao_detail = 0.6
+ssil_enabled = false
+ssil_radius = 6.0
+ssil_intensity = 0.7
+sdfgi_enabled = false
+glow_enabled = true
+glow_normalized = true
+glow_intensity = 0.75
+glow_strength = 1.0
+glow_bloom = 0.05
+glow_blend_mode = 1
+glow_hdr_threshold = 0.95
+glow_hdr_scale = 2.0
+glow_levels/1 = 0.4
+glow_levels/2 = 0.8
+glow_levels/3 = 1.0
+glow_levels/4 = 1.0
+glow_levels/5 = 0.5
+glow_levels/6 = 0.15
+glow_levels/7 = 0.0
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.0006
+volumetric_fog_albedo = Color(0.35, 0.52, 0.85, 1)
+volumetric_fog_emission = Color(0.02, 0.06, 0.16, 1)
+volumetric_fog_emission_energy = 0.05
+volumetric_fog_anisotropy = 0.82
+volumetric_fog_length = 260.0
+volumetric_fog_detail_spread = 2.0
+volumetric_fog_gi_inject = 0.0
+volumetric_fog_ambient_inject = 0.0
+adjustment_enabled = true
+adjustment_brightness = 1.0
+adjustment_contrast = 1.05
+adjustment_saturation = 1.02
+
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_grid"]
+size = Vector2(800, 800)
+subdivide_width = 25
+subdivide_depth = 25
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_grid"]
+transparency = 1
+albedo_color = Color(0.1, 0.4, 0.85, 0.1)
+emission_enabled = true
+emission = Color(0.05, 0.3, 0.7, 1)
+emission_energy_multiplier = 0.3
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_main_script")
+ship_scene = ExtResource("2_ship_scene")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_space")
+
+[node name="SpaceEnvironment" type="Node3D" parent="."]
+script = ExtResource("4_space_env_script")
+
+[node name="StarLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.848, 0, 0.53, 0.4357, 0.5697, 0.6971, -0.302, 0.822, -0.483, 0, 50, 0)
+light_color = Color(1, 0.96, 0.89, 1)
+light_energy = 2.6
+light_specular = 1.2
+light_volumetric_fog_energy = 0.5
+shadow_enabled = true
+shadow_bias = 0.04
+shadow_normal_bias = 1.5
+directional_shadow_max_distance = 200.0
+
+[node name="FillLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866025, 0.353553, -0.353553, 0, -0.707107, -0.707107, -0.5, -0.612372, 0.612372, 0, -50, 0)
+light_color = Color(0.34, 0.40, 0.52, 1)
+light_energy = 0.30
+light_specular = 0.3
+
+[node name="RimLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.5, -0.6, 0.62, 0, 0.72, 0.69, -0.86, 0.35, -0.36, 0, 0, 0)
+light_color = Color(0.48, 0.64, 0.86, 1)
+light_energy = 0.55
+light_specular = 0.8
+light_volumetric_fog_energy = 0.3
+
+[node name="CameraOrbit" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.866025, 0.5, 0, -0.5, 0.866025, 0, 15, 25)
+script = ExtResource("3_camera_script")
+
+[node name="ShipsContainer" type="Node3D" parent="."]
+
+[node name="SpaceGrid" type="MeshInstance3D" parent="."]
+visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, 0)
+mesh = SubResource("PlaneMesh_grid")
+surface_material_override/0 = SubResource("StandardMaterial3D_grid")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="HUD" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PilotPanel" type="PanelContainer" parent="CanvasLayer/HUD"]
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 1
+anchors_preset = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 296.0
+offset_bottom = 132.0
+script = ExtResource("6_draggable_panel")
+
+[node name="Margin" type="MarginContainer" parent="CanvasLayer/HUD/PilotPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="VBox" type="VBoxContainer" parent="CanvasLayer/HUD/PilotPanel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="PilotName" type="Label" parent="CanvasLayer/HUD/PilotPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.42, 0.9, 1, 1)
+text = "🚀 Piloto"
+
+[node name="PilotCredits" type="Label" parent="CanvasLayer/HUD/PilotPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "💳 0 créditos"
+
+[node name="PilotCargo" type="Label" parent="CanvasLayer/HUD/PilotPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.58, 0.68, 0.78, 1)
+text = "📦 0 / 500 m³"
+
+[node name="PilotSystem" type="Label" parent="CanvasLayer/HUD/PilotPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.58, 0.68, 0.78, 1)
+text = "📍 Sistema: —"
+
+[node name="StatusLabel" type="Label" parent="CanvasLayer/HUD"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -420.0
+offset_top = 12.0
+offset_right = 420.0
+offset_bottom = 76.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 6
+text = "Conectando a Open Void..."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OverviewPanel" type="PanelContainer" parent="CanvasLayer/HUD"]
+custom_minimum_size = Vector2(360, 280)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -380.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = 348.0
+grow_horizontal = 0
+script = ExtResource("6_draggable_panel")
+
+[node name="Margin" type="MarginContainer" parent="CanvasLayer/HUD/OverviewPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBox" type="VBoxContainer" parent="CanvasLayer/HUD/OverviewPanel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="TitleRow" type="HBoxContainer" parent="CanvasLayer/HUD/OverviewPanel/Margin/VBox"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="CanvasLayer/HUD/OverviewPanel/Margin/VBox/TitleRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.42, 0.9, 1, 1)
+text = "📡 VISIÓN GENERAL"
+
+[node name="OverviewCount" type="Label" parent="CanvasLayer/HUD/OverviewPanel/Margin/VBox/TitleRow"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.58, 0.68, 0.78, 1)
+text = "0 contactos"
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/HUD/OverviewPanel/Margin/VBox"]
+layout_mode = 2
+
+[node name="Scroll" type="ScrollContainer" parent="CanvasLayer/HUD/OverviewPanel/Margin/VBox"]
+custom_minimum_size = Vector2(340, 240)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="OverviewList" type="VBoxContainer" parent="CanvasLayer/HUD/OverviewPanel/Margin/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 3
+
+[node name="TargetLockPanel" type="PanelContainer" parent="CanvasLayer/HUD"]
+visible = false
+custom_minimum_size = Vector2(340, 130)
+layout_mode = 1
+anchors_preset = 0
+offset_left = 16.0
+offset_top = 150.0
+offset_right = 356.0
+offset_bottom = 332.0
+script = ExtResource("6_draggable_panel")
+
+[node name="Margin" type="MarginContainer" parent="CanvasLayer/HUD/TargetLockPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="VBox" type="VBoxContainer" parent="CanvasLayer/HUD/TargetLockPanel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="TargetTitle" type="Label" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.42, 0.9, 1, 1)
+text = "🎯 TARGET FIJADO: Ninguno"
+horizontal_alignment = 1
+
+[node name="TargetStats" type="Label" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)
+text = "Escudo: 100% | Armadura: 100% | Estructura: 100%"
+horizontal_alignment = 1
+
+[node name="Bars" type="VBoxContainer" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="ShieldRow" type="HBoxContainer" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox/Bars"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="ShieldName" type="Label" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox/Bars/ShieldRow"]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.42, 0.9, 1, 1)
+text = "🛡️ Escudo"
+
+[node name="ShieldBar" type="ProgressBar" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox/Bars/ShieldRow"]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 100.0
+value = 100.0
+show_percentage = false
+
+[node name="ArmorRow" type="HBoxContainer" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox/Bars"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="ArmorName" type="Label" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox/Bars/ArmorRow"]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 0.76, 0.25, 1)
+text = "🟠 Blindaje"
+
+[node name="ArmorBar" type="ProgressBar" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox/Bars/ArmorRow"]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 100.0
+value = 100.0
+show_percentage = false
+
+[node name="HullRow" type="HBoxContainer" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox/Bars"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="HullName" type="Label" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox/Bars/HullRow"]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 0.38, 0.32, 1)
+text = "🔴 Casco"
+
+[node name="HullBar" type="ProgressBar" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox/Bars/HullRow"]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 100.0
+value = 100.0
+show_percentage = false
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox"]
+layout_mode = 2
+
+[node name="HBoxActions" type="HBoxContainer" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="BtnApproach" type="Button" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox/HBoxActions"]
+custom_minimum_size = Vector2(0, 34)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Aproximarse"
+
+[node name="BtnFormacion" type="Button" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox/HBoxActions"]
+custom_minimum_size = Vector2(0, 34)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Formación"
+
+[node name="BtnUnlock" type="Button" parent="CanvasLayer/HUD/TargetLockPanel/Margin/VBox/HBoxActions"]
+custom_minimum_size = Vector2(0, 34)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Liberar"
+
+[node name="ModulePanel" type="PanelContainer" parent="CanvasLayer/HUD"]
+custom_minimum_size = Vector2(390, 60)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -195.0
+offset_top = -84.0
+offset_right = 195.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("6_draggable_panel")
+
+[node name="Margin" type="MarginContainer" parent="CanvasLayer/HUD/ModulePanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBox" type="HBoxContainer" parent="CanvasLayer/HUD/ModulePanel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="BtnLaser" type="Button" parent="CanvasLayer/HUD/ModulePanel/Margin/HBox"]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+text = "[F1] Láser de Plasma"
+
+[node name="BtnLand" type="Button" parent="CanvasLayer/HUD/ModulePanel/Margin/HBox"]
+custom_minimum_size = Vector2(118, 40)
+layout_mode = 2
+text = "🛬 Posar [L]"
+
+[node name="BtnStop" type="Button" parent="CanvasLayer/HUD/ModulePanel/Margin/HBox"]
+custom_minimum_size = Vector2(88, 40)
+layout_mode = 2
+text = "Detener"
+
+[node name="CargoPanel" type="PanelContainer" parent="CanvasLayer/HUD"]
+custom_minimum_size = Vector2(252, 0)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -268.0
+offset_top = -246.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 0
+grow_vertical = 0
+script = ExtResource("6_draggable_panel")
+
+[node name="Margin" type="MarginContainer" parent="CanvasLayer/HUD/CargoPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="VBox" type="VBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="CargoTitle" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.42, 0.9, 1, 1)
+text = "📦 BODEGA DE CARGA"
+
+[node name="CargoBar" type="ProgressBar" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+max_value = 500.0
+show_percentage = false
+
+[node name="PesoLabel" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.45, 0.55, 0.65, 1)
+text = ""
+
+[node name="CapacitorTitle" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.42, 0.9, 1, 1)
+text = "⚡ CONDENSADOR"
+
+[node name="CapacitorBar" type="ProgressBar" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+max_value = 100.0
+show_percentage = false
+
+[node name="RowVeldspar" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowVeldspar"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "🔶 Veldspar"
+
+[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowVeldspar"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)
+text = "0 u"
+horizontal_alignment = 2
+
+[node name="RowScordite" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowScordite"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "🔷 Scordite"
+
+[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowScordite"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)
+text = "0 u"
+horizontal_alignment = 2
+
+[node name="RowPyroxeres" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowPyroxeres"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "🟣 Pyroxeres"
+
+[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowPyroxeres"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)
+text = "0 u"
+horizontal_alignment = 2
+
+[node name="RowAgua" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowAgua"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "💧 Agua Pesada"
+
+[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowAgua"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)
+text = "0 u"
+horizontal_alignment = 2
+
+[node name="RowSalmuera" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowSalmuera"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "🧂 Salmuera"
+
+[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowSalmuera"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)
+text = "0 u"
+horizontal_alignment = 2
+
+[node name="RowCristal" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowCristal"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "💠 Cristal Abisal"
+
+[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowCristal"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)
+text = "0 u"
+horizontal_alignment = 2
+
+[node name="RowClatrato" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowClatrato"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "🔥 Clatrato de Gas"
+
+[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowClatrato"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)
+text = "0 u"
+horizontal_alignment = 2
+
+[node name="RowSardina" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowSardina"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "🐟 Sardina Estelar"
+
+[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowSardina"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)
+text = "0 u"
+horizontal_alignment = 2
+
+[node name="RowAtun" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowAtun"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "🐟 Atún de Plata"
+
+[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowAtun"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)
+text = "0 u"
+horizontal_alignment = 2
+
+[node name="RowBacalao" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowBacalao"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "🐟 Bacalao Polar"
+
+[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowBacalao"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)
+text = "0 u"
+horizontal_alignment = 2
+
+[node name="RowCalamar" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowCalamar"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "🦑 Calamar Abisal"
+
+[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowCalamar"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)
+text = "0 u"
+horizontal_alignment = 2
+
+[node name="CargoHint" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.45, 0.55, 0.65, 1)
+text = "Vende tu carga en estaciones y ciudades"

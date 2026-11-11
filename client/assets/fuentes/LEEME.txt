@@ -1,0 +1,11 @@
+Fuentes del juego (licencia SIL Open Font License 1.1, ver OFL_*.txt):
+
+- Exo2.ttf (variable, eje wght): la interfaz. Exo2_normal.tres (peso 450) es la
+  fuente por defecto del proyecto (gui/theme/custom_font) y Exo2_negrita.tres
+  (700) la negrita del tema comun (UIStyle).
+- Rajdhani-*.ttf: las pantallas de la cabina y del speeder (MFDLienzo,
+  PantallaSpeederLienzo), condensada como la Bahnschrift de Windows que usaban. Va en Bold, y
+  Rajdhani_negrita.tres (Bold reforzada) para la negrita; la matricula del casco
+  (PinturaNave) tambien, porque las fuentes variables no se pueden extruir.
+
+Descargadas de github.com/google/fonts (ofl/exo2, ofl/rajdhani) el 21/10/2026.

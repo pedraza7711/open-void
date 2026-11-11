@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ConjuntoEquipable" load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/conjunto_equipable.gd" id="1"]
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="0"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Soldado_Republica_Traje.tres" id="2"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Soldado_Republica_Pechera.tres" id="3"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Soldado_Republica_Hombreras.tres" id="4"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Soldado_Republica_Brazales.tres" id="5"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Soldado_Republica_Musleras.tres" id="6"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Soldado_Republica_Rodilleras.tres" id="7"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Soldado_Republica_Grebas.tres" id="8"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Soldado_Republica_Pantalon.tres" id="9"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Soldado_Republica_Botas.tres" id="10"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Soldado_Republica_Guantes.tres" id="11"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Soldado_Republica_Cinturon.tres" id="12"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Soldado_Republica_Casco.tres" id="13"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Masculino_Soldado_Republica_Mochila.tres" id="14"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Soldado_Republica"
+cuerpo = "Masculino"
+items = Array[ExtResource("0")]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12"), ExtResource("13"), ExtResource("14")])

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemEquipable" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "Sacerdote_Solar_Halo"
+cuerpo = "Femenino"
+slot = "Espalda"
+nodo_malla = "Femenino_Sacerdote_Solar_Halo"
+escena_suelta = "res://personaje/exportados/prendas/Femenino/Sacerdote_Solar_Halo.glb"
+oculta_partes = PackedStringArray()
+capa = "superpuesta"
+oculta_slots = PackedStringArray()
+conjunto = "Sacerdote_Solar"

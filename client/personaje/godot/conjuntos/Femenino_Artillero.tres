@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ConjuntoEquipable" load_steps=14 format=3]
+
+[ext_resource type="Script" path="res://personaje/godot/conjunto_equipable.gd" id="1"]
+[ext_resource type="Script" path="res://personaje/godot/item_equipable.gd" id="0"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Artillero_Traje.tres" id="2"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Artillero_Pechera.tres" id="3"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Artillero_Hombreras.tres" id="4"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Artillero_Rodilleras.tres" id="5"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Artillero_Pantalon.tres" id="6"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Artillero_Botas.tres" id="7"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Artillero_Guantes.tres" id="8"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Artillero_Cinturon.tres" id="9"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Artillero_Mascara_Gas.tres" id="10"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Artillero_Casco.tres" id="11"]
+[ext_resource type="Resource" path="res://personaje/godot/items/Femenino_Artillero_Generador.tres" id="12"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Artillero"
+cuerpo = "Femenino"
+items = Array[ExtResource("0")]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12")])
