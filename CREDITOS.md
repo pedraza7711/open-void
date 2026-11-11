@@ -26,6 +26,9 @@ ajeno del que se sirve. **Cualquier versión derivada tiene que conservarlo.**
 - **F5-TTS** (código MIT; pesos CC BY-NC 4.0) — Yushen Chen y colaboradores (SWivid), y el modelo afinado
   **F5-Spanish** de jpgallegoar. Generan las voces (IA de la nave, torre, radio, locutor y viajeros), que por eso
   van con CC BY-NC 4.0.
+- **Stable Audio Open 1.0** (Stability AI Community License) — **Powered by Stability AI.** Con este modelo se
+  generaron los sonidos de pasos, caídas, posados, viento, costa, fauna suelta, latido y respiración de
+  `client/assets/sonido/biomas/` (los que antes faltaban). https://stability.ai
 
 ## Ideas y fórmulas (sin código ni assets copiados)
 
