@@ -1137,7 +1137,7 @@ cargaSistema(Galaxia.SISTEMA_INICIO);
 // al lado, puede entrar; sin ella escucha en todas las interfaces, como siempre.
 const HOST = process.env.NAVES_HOST || undefined;
 servidorHttp.listen(PORT, HOST);
-console.log(`[Servidor MMO Espacial 3D - Red Estelar & Minería EVE] Escuchando en ws://${HOST || 'localhost'}:${PORT}`);
+console.log(`[Open Void] Escuchando en ws://${HOST || 'localhost'}:${PORT}`);
 Yacimientos.guarda();
 BasesMundo.guarda();
 CarrerasMundo.guarda();
