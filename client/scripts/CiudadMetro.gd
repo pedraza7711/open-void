@@ -411,6 +411,97 @@ func _monta_tren() -> void:
 	_pon_tren(float(ESTACIONES["hangar"]["x"]))
 	# Cartel de destino en el frontal.
 	_rotulo(_tren, "SUBTE", Vector3(LARGO_TREN - 0.3, 2.55, 0.0), -PI * 0.5, 64, 0.006)
+	_monta_sonidos()
+
+
+# ============================================================
+#  Sonido: la marcha del tren y el ascensor
+#
+#  El tren lleva su propio sonido 3D (se oye dentro y, mas lejos, desde el anden cuando pasa); sube de
+#  volumen y de tono con la velocidad. El ascensor zumba mientras baja o sube y da un aviso al llegar.
+# ============================================================
+
+const SON_TREN := "res://assets/sonido/subte_marcha.ogg"
+const SON_ASCENSOR := "res://assets/sonido/ascensor_marcha.ogg"
+const SON_LLEGA := "res://assets/sonido/ascensor_llega.ogg"
+const DB_TREN := -6.0
+const DB_ASCENSOR := -10.0
+const DB_LLEGA := -12.0
+
+var _son_tren: AudioStreamPlayer3D
+var _son_asc: AudioStreamPlayer
+var _son_llega: AudioStreamPlayer
+var _vol_tren := 0.0
+var _vol_asc := 0.0
+var _estado_antes := ""
+
+
+static func _bucle(ruta: String) -> AudioStream:
+	var s = load(ruta) if ResourceLoader.exists(ruta) else null
+	if s is AudioStreamOggVorbis:
+		s.loop = true
+	return s
+
+
+func _bus() -> String:
+	return "Entorno" if AudioServer.get_bus_index("Entorno") != -1 else "Master"
+
+
+func _monta_sonidos() -> void:
+	_son_tren = AudioStreamPlayer3D.new()
+	_son_tren.stream = _bucle(SON_TREN)
+	_son_tren.unit_size = 8.0
+	_son_tren.max_distance = 120.0
+	_son_tren.position = Vector3(0.0, 1.5, 0.0)
+	_son_tren.bus = _bus()
+	_tren.add_child(_son_tren)
+	_son_asc = AudioStreamPlayer.new()
+	_son_asc.stream = _bucle(SON_ASCENSOR)
+	_son_asc.bus = _bus()
+	add_child(_son_asc)
+	_son_llega = AudioStreamPlayer.new()
+	_son_llega.stream = load(SON_LLEGA) if ResourceLoader.exists(SON_LLEGA) else null
+	_son_llega.volume_db = DB_LLEGA
+	_son_llega.bus = _bus()
+	add_child(_son_llega)
+
+
+## 0..1: lo rapido que va el tren ahora (la derivada del smootherstep de _mueve_tren, que vale 1,875 en medio).
+func _velocidad_tren() -> float:
+	if _viaje.is_empty():
+		return 0.0
+	var t := (_ahora_ms() - float(_viaje["t0"])) / 1000.0
+	if t <= 0.0:
+		return 0.0
+	var k := clampf(t / float(_viaje["dur"]), 0.0, 1.0)
+	return 30.0 * k * k * (1.0 - k) * (1.0 - k) / 1.875
+
+
+func _sonidos(delta: float) -> void:
+	if _son_tren == null or not is_instance_valid(_son_tren):
+		return
+	# Tren: un poco de rumor ya al arrancar y al frenar, para que no aparezca de golpe.
+	var v := _velocidad_tren()
+	var obj := 0.0 if v <= 0.0 else clampf(0.15 + v, 0.0, 1.0)
+	_vol_tren = move_toward(_vol_tren, obj, delta * 1.5)
+	_pon_bucle(_son_tren, _vol_tren, DB_TREN)
+	_son_tren.pitch_scale = 0.75 + 0.35 * v
+	# Ascensor: mientras dura el "descenso" (bajar o subir, tambien el de la cantina).
+	var en_asc := _estado == "descenso"
+	_vol_asc = move_toward(_vol_asc, 1.0 if en_asc else 0.0, delta * (2.0 if en_asc else 3.0))
+	_pon_bucle(_son_asc, _vol_asc, DB_ASCENSOR)
+	if _estado_antes == "descenso" and not en_asc and _son_llega.stream != null:
+		_son_llega.play()
+	_estado_antes = _estado
+
+
+func _pon_bucle(p: Node, vol: float, db: float) -> void:
+	if p.stream == null:
+		return
+	p.volume_db = db + linear_to_db(maxf(vol, 0.0001))
+	if vol > 0.003 and not p.playing:
+		p.play(randf() * maxf(p.stream.get_length() - 1.0, 0.0))
+	p.stream_paused = vol <= 0.003
 
 
 func _pon_tren(x: float) -> void:
@@ -665,6 +756,7 @@ func _process(delta: float) -> void:
 	_ajusta_reloj(delta)
 	_puertas(delta)
 	_mueve_tren(delta)
+	_sonidos(delta)
 	_fundido.color.a = move_toward(_fundido.color.a, _fund_obj, delta * 2.5)
 	if _piloto == null:
 		_aviso.text = ""

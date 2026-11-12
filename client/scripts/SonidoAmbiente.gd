@@ -76,7 +76,7 @@ const SUELOS_HIERBA := ["hierba", "hierba_seca", "musgo"]
 const DB_LECHO := -8.0
 const DB_VIENTO := -10.0
 const DB_PUNTUAL := -6.0
-const DB_PASO := -9.0
+const DB_PASO := -20.0
 
 var _nave: Node = null
 
@@ -409,6 +409,13 @@ func _actualiza_pasos(delta: float) -> void:
 	# Un teletransporte (bajar de la nave, entrar al hangar) no es un paso.
 	if horiz.length() > 3.0 * escala:
 		horiz = Vector3.ZERO
+	# Anclado a algo que se mueve (el tren del subte, la cabina del ascensor): lo lleva el vehiculo,
+	# no camina. Sin esto el viaje en subte sonaba a pasos todo el recorrido.
+	var anclado: bool = _piloto.get("ancla") != null and is_instance_valid(_piloto.get("ancla"))
+	if anclado:
+		horiz = Vector3.ZERO
+		_acumulado = 0.0
+		_en_suelo = true
 	# Sobre el terreno de un planeta no hay colision: el suelo lo calcula el
 	# propio PilotFPSController (relieve analitico) y is_on_floor() da siempre
 	# falso. Sin esto no habia pasos, ni huellas, en campo abierto.

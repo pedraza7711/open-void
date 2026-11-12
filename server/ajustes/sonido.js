@@ -250,7 +250,7 @@ module.exports = [
     },
     {
         id: 'ambiente_pasos_db', grupo: 'Música y ambiente', lado: 'cliente', archivo: 'client/scripts/SonidoAmbiente.gd', c: 'DB_PASO',
-        nombre: 'Pasos', min: -40, max: 6, paso: 0.5, defecto: -9, unidad: 'dB',
+        nombre: 'Pasos', min: -40, max: 6, paso: 0.5, defecto: -20, unidad: 'dB',
         explica: 'El volumen de los pasos del piloto.',
     },
     {
