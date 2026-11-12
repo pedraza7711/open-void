@@ -19,6 +19,7 @@ Todo esto sale de scripts del proyecto, sin modelos ni texturas ajenas:
 - **Fauna**: yermón, estelero, cavador y tolmo (`blender/*.py`).
 - **Bases y estaciones `scifi_*.glb`, buggy y astronauta**: `blender/asset_XX_*.py` y `blender/piloto_astronauta.py`.
 - **Planetas, nubes, agua y cielo**: shaders propios.
+- **Fondo del login** (`client/assets/ui/fondo_login.webp`): una captura del propio juego (confirmado el 12/11/2026).
 - **Speeder, torretas y props espaciales**: carpeta `naves/`; el README de los props dice que todos los diseños son originales.
 
 ## 2. De terceros, con licencia que permite publicarlos (✅ con créditos)
