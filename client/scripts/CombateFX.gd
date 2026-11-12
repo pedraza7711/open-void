@@ -60,7 +60,7 @@ var _malla_anillo: TorusMesh
 var _sonidos: Dictionary = {}
 # Sonidos de archivo que elige el usuario. Si alguno falta, se usa el
 # sintetizado de siempre (_sintetiza).
-const SONIDO_LASER := "res://assets/sonido/laser_blaster_corto.mp3"
+const SONIDO_LASER := "res://assets/sonido/laser_nave.mp3"
 const SONIDO_MISIL_PROPIO := "res://assets/sonido/tracking_missile.mp3"
 const SONIDO_MISIL_ENTRANTE := "res://assets/sonido/scify_misile_incomin.mp3"
 # La alarma de misil entrante: una sola a la vez, aunque lancen una salva.

@@ -67,7 +67,7 @@ var vm: Node3D = null       # el FPS (brazos y arma)
 var piloto: Node = null     # PilotFPSController del que cuelga la camara
 # El sonido de los disparos (de todas las armas, de los enemigos y de las
 # torretas): una grabacion, con un tono por arma para distinguirlas.
-const DISPARO := "res://assets/sonido/disparo_blaster.mp3"
+const DISPARO := "res://assets/sonido/disparo_pistola.mp3"
 const TONO := {"pistola_ligera": 1.12, "blaster": 0.95, "rifle_pulsos": 1.3, "rifle_precision": 0.62, "torreta": 0.78}
 
 var estacion: Node3D = null

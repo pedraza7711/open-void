@@ -11,8 +11,10 @@ extends SceneTree
 # -una pieza de nave y un conjunto de ropa-, vuelve al hangar en el tren y sube de nuevo a la bahia.
 # Comprueba que nunca cae al vacio, que las puertas dejan pasar y que el tren llega a su sitio.
 
-const Hangar = preload("res://scripts/HangarCiudad.gd")
-const Metro = preload("res://scripts/CiudadMetro.gd")
+# load() y no preload(): con --script el banco se compila ANTES de que existan los autoloads, y la galeria
+# (GaleriaTiendas.gd) y la cantina usan Idioma; con preload no compilaban ("Identifier not found: Idioma").
+var Hangar
+var Metro
 
 
 class MainFalso extends Node:
@@ -41,6 +43,8 @@ func comprueba(n: String, c: bool, d: String = "") -> void:
 
 
 func _initialize() -> void:
+	Hangar = load("res://scripts/HangarCiudad.gd")
+	Metro = load("res://scripts/CiudadMetro.gd")
 	Engine.time_scale = 4.0
 	_ejecuta.call_deferred()
 

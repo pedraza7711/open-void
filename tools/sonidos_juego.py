@@ -1,6 +1,9 @@
 """
 SONIDOS DEL JUEGO, SINTETIZADOS (10/11/2026)
 
+RETIRADO: desde el 11/11/2026 los sonidos del juego son de Stable Audio Open (E:/SONIDOS IA) y el
+usuario prefirio esos. Ejecutar esto SOBRESCRIBE los del juego: queda solo como herramienta de reserva.
+
 Sustituye a los sonidos y la musica que venian de ElevenLabs (plan gratuito, sin licencia comercial)
 y de fuentes desconocidas: todo sale de aqui con numpy, sin muestras de fuera, como los del tolmo
 (tools/sonidos_tolmo.py). Mismos nombres de archivo que antes, asi que el juego no cambia. Copia de
@@ -226,7 +229,7 @@ def puerta(abre):
     return sala(s, 0.03, 0.25)
 
 
-def blaster(seg, f_ini, f_fin, semilla, cola=0.25):
+def disparo(seg, f_ini, f_fin, semilla, cola=0.25):
     t = t_de(seg)
     caida = np.exp(-t / 0.09)
     f = f_fin + (f_ini - f_fin) * caida
@@ -600,10 +603,8 @@ SONIDOS = {
     "pasillo": (S + "/ambient_sci-fi_corri_.mp3", mono(lambda: bucle(pasillo_estacion(6.4, 51)))),
     "puerta_abre": (S + "/door open.mp3", mono(lambda: puerta(True))),
     "puerta_cierra": (S + "/close door.mp3", mono(lambda: puerta(False))),
-    "blaster": (S + "/disparo_blaster.mp3", mono(lambda: blaster(1.2, 2400, 300, 61))),
-    "blaster_corto": (S + "/laser_blaster_corto.mp3", mono(lambda: blaster(0.36, 2800, 500, 62, 0.08))),
-    "blaster_largo": (S + "/laser_blaster_single.mp3", mono(lambda: blaster(2.0, 1900, 180, 63, 0.5))),
-    "pistola": (S + "/pistol_blaster_shot_#2-1790562440682.mp3", mono(lambda: blaster(1.2, 3200, 600, 64))),
+    "disparo": (S + "/disparo_pistola.mp3", mono(lambda: disparo(1.2, 2400, 300, 61))),
+    "laser": (S + "/laser_nave.mp3", mono(lambda: disparo(0.36, 2800, 500, 62, 0.08))),
     "apaga": (S + "/off.mp3", mono(lambda: encendido(False))),
     "enciende": (S + "/on.mp3", mono(lambda: encendido(True))),
     "progreso": (S + "/progress_bar.mp3", mono(barra_progreso)),
@@ -614,12 +615,6 @@ SONIDOS = {
     "motor_atmosfera": (S + "/thruster_atmosfera_bucle.ogg", mono(lambda: bucle(motor(8.0, 73, "atmosfera")))),
     "motor_espacio": (S + "/thruster_espacio_bucle.ogg", mono(lambda: bucle(motor(9.8, 74, "espacio")))),
     "motor_oceano": (S + "/thruster_oceano_bucle.ogg", mono(lambda: bucle(motor(8.0, 75, "oceano")))),
-    # Los de musica/ de 8 s eran las mismas tomas sin recortar (los usan bancos del servidor).
-    "m_atmosfera": ("musica/atmosfera.mp3", mono(lambda: viento(8.0, 81, 1.0, 1000))),
-    "m_mar": ("musica/ocean_open_water._lo_#3-1790299124619.mp3", mono(lambda: mar(8.0, 82))),
-    "m_motor_atmosfera": ("musica/thruster_atmosfera.mp3", mono(lambda: motor(8.0, 83, "atmosfera"))),
-    "m_motor_espacio": ("musica/thruster_espacio.mp3", mono(lambda: motor(8.0, 84, "espacio"))),
-    "m_motor_oceano": ("musica/trhuster_ocean.mp3", mono(lambda: motor(8.0, 85, "oceano"))),
     "musica": ("musica/espacio_retro_80.mp3", musica_retro),
 }
 for _b in ["aurora_dia", "aurora_noche", "bosque_dia", "bosque_noche", "desierto_dia", "desierto_noche",

@@ -58,7 +58,7 @@ Ninguno de estos va en el `.pck` del juego. Basta con dejarlos fuera de lo que s
 
 ## 5. Necesito tu respuesta (⚠️)
 
-1. **Sonidos y música:** desde el 11/11/2026 todos los sonidos del juego son de **Stable Audio Open** (propios, CC BY-SA, «Powered by Stability AI»); los de ElevenLabs se sustituyeron uno a uno, con el mismo volumen medio. De ElevenLabs solo queda la música de fondo `espacio_retro_80.mp3` y 7 archivos sin usar, excluidos de la licencia en LICENCIAS.md. Originales en `_copias/sonidos_elevenlabs_2026-11-10`.
+1. **Sonidos y música:** desde el 11/11/2026 todos los sonidos del juego son de **Stable Audio Open** (propios, CC BY-SA, «Powered by Stability AI»); los de ElevenLabs se sustituyeron uno a uno, con el mismo volumen medio. De ElevenLabs solo queda la música de fondo `espacio_retro_80.mp3`, excluida de la licencia en LICENCIAS.md (los 7 archivos que el juego no usaba se borraron el 11/11). Originales en `_copias/sonidos_elevenlabs_2026-11-10`.
 2. **Voces del juego (F5-TTS).** **Respuesta (10/11):** las voces de referencia no son de nadie, salvo la tuya, modificada para hacer los distintos personajes. Con eso el permiso está resuelto. Queda la **licencia de los modelos** (consultada el 10/11 en Hugging Face):
    - `SWivid/F5-TTS` (motor `f5-english`, las voces inglesas): **CC BY-NC 4.0**, sin uso comercial.
    - `jpgallegoar/F5-Spanish` (las voces en español): la ficha se contradice. La etiqueta dice CC BY-NC 4.0 y el texto dice CC0. Además está afinado a partir del modelo base, que es NC.
