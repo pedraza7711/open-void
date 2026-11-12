@@ -6,7 +6,7 @@ extends SceneTree
 #
 # Entra como PilotoCarga en el espacio de Jita con la Freelancer de "Vecino"
 # a 34 m (server/tests/_companero_cabina.js), que le propone un intercambio,
-# pone 600 cr y una caja de Veldspar refinado, se pone Listo cuando el piloto
+# pone 600 cr y una caja de Feldespato refinado, se pone Listo cuando el piloto
 # lo esta y confirma despues de el. Fotos:
 #   propuesta.png   la tarjeta "Vecino te propone un intercambio"
 #   objetivo.png    Vecino fijado: su ficha con Comerciar, y Comerciar en el objetivo
@@ -94,10 +94,10 @@ func _arranca() -> void:
 	if not await _hasta(func(): return inter.abierto and not inter.cartera.is_empty(), 10.0):
 		print("  MAL  no se abre la mesa")
 	await _espera(1.0)
-	# Lo que pone el piloto: 2.500 cr, 6 de Veldspar, un botiquin y su caja.
+	# Lo que pone el piloto: 2.500 cr, 6 de Feldespato, un botiquin y su caja.
 	inter._creditos.value = 2500
 	inter._mi_oferta["creditos"] = 2500
-	inter._mi_oferta["mineral"] = {"Veldspar": 6}
+	inter._mi_oferta["mineral"] = {"Feldespato": 6}
 	inter._mi_oferta["objetos"] = [{"id": "botiquin", "n": 1}]
 	for c in inter.cartera.get("cajas", []):
 		inter._mi_oferta["cajas"].append(str(c.get("id", "")))

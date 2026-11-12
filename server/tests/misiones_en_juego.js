@@ -317,14 +317,14 @@ async function hasta(cond, ms = 4000) {
     ana.manda('c_board', {}); carla.manda('c_board', {});
     const punto = { x: 30000, y: 500, z: 30000 };
     tp(carla, punto); tp(beto, { x: punto.x + 40, y: punto.y, z: punto.z }); tp(ana, { x: punto.x - 300, y: punto.y, z: punto.z });
-    await carla.pide('c_prueba_dote', { creditos: 1000, mineral: { Veldspar: 15, Pyroxeres: 8 } }, 's_prueba_dote');
-    await beto.pide('c_prueba_dote', { creditos: beto.creditos(), mineral: { Scordite: 6 } }, 's_prueba_dote');
+    await carla.pide('c_prueba_dote', { creditos: 1000, mineral: { Feldespato: 15, Piroxeno: 8 } }, 's_prueba_dote');
+    await beto.pide('c_prueba_dote', { creditos: beto.creditos(), mineral: { Corindón: 6 } }, 's_prueba_dote');
     await espera(300);
     carla.manda('c_test_kill', {});
     comprueba('Carla recibe la clave de su contenedor', await hasta(() => carla.oyo('Clave:')), carla.avisos.slice(-1)[0]);
     const clave = (carla.avisos.find((a) => a.includes('Clave:')) || '').match(/Clave: (\d{4}-[A-Z]{2})/);
     comprueba('...con su GPS (flotando, en el inicio, donde cayo)', await hasta(() => carla.conts && carla.conts.mios.some((c) => c.estado === 'flotando'
-        && c.sistema === MUNDO.INICIO && Math.abs(c.x - punto.x) < 5 && c.mineral.Veldspar === 15)), JSON.stringify(carla.conts && carla.conts.mios));
+        && c.sistema === MUNDO.INICIO && Math.abs(c.x - punto.x) < 5 && c.mineral.Feldespato === 15)), JSON.stringify(carla.conts && carla.conts.mios));
     const idK = carla.conts.mios[0].id;
     comprueba('se ve en el mundo, con su dueña en el nombre', await hasta(() => beto.mundo.some((e) => e.entityType === 'contenedor'
         && e.contenedorId === idK && /CarlaMision/.test(e.name))));
@@ -339,21 +339,21 @@ async function hasta(cond, ms = 4000) {
     comprueba('el GPS de Carla se apaga', await hasta(() => carla.conts && carla.conts.mios.some((c) => c.id === idK && c.estado === 'robado'
         && c.x === undefined)), JSON.stringify(carla.conts && carla.conts.mios));
     comprueba('Beto lo lleva cerrado', await hasta(() => beto.conts && beto.conts.llevo.some((c) => c.id === idK && !c.abierto && c.mineral === undefined)));
-    r = await beto.pide('c_loot_container', { id: idK, mineral: { Veldspar: 5 } }, 's_contenedor_result');
+    r = await beto.pide('c_loot_container', { id: idK, mineral: { Feldespato: 5 } }, 's_contenedor_result');
     comprueba('sin clave no saca nada', r && !r.ok && r.motivo === 'cerrado', r && r.motivo);
     r = await beto.pide('c_container_clave', { id: idK, clave: '0000-ZZ' }, 's_contenedor_result');
     comprueba('clave mala', r && !r.ok && r.motivo === 'clave_mal', r && r.motivo);
     r = await beto.pide('c_container_clave', { id: idK, clave: clave ? clave[1] : '' }, 's_contenedor_result');
     comprueba('con la clave que le "dice" Carla, abre', r && r.ok, r && r.motivo);
-    r = await beto.pide('c_loot_container', { id: idK, mineral: { Pyroxeres: 8 } }, 's_contenedor_result');
-    comprueba('y saca los 8 de Pyroxeres', r && r.ok && await hasta(() => beto.yo.cargoHold.Pyroxeres === 8), r && r.texto);
+    r = await beto.pide('c_loot_container', { id: idK, mineral: { Piroxeno: 8 } }, 's_contenedor_result');
+    comprueba('y saca los 8 de Piroxeno', r && r.ok && await hasta(() => beto.yo.cargoHold.Piroxeno === 8), r && r.texto);
     carla.avisos = [];
     beto.manda('c_test_kill', {});
     comprueba('muere Beto: el de Carla vuelve a flotar y su GPS emite', await hasta(() => carla.conts && carla.conts.mios.some((c) => c.id === idK
         && c.estado === 'flotando'))
         && carla.oyo('vuelve a emitir'));
-    comprueba('...y cae otro con lo de Beto (Scordite y Pyroxeres)', await hasta(() => beto.conts && beto.conts.mios.some((c) => c.mineral.Scordite === 6
-        && c.mineral.Pyroxeres === 8)), JSON.stringify(beto.conts && beto.conts.mios));
+    comprueba('...y cae otro con lo de Beto (Corindón y Piroxeno)', await hasta(() => beto.conts && beto.conts.mios.some((c) => c.mineral.Corindón === 6
+        && c.mineral.Piroxeno === 8)), JSON.stringify(beto.conts && beto.conts.mios));
     const idKB = beto.conts.mios[0].id;
     comprueba('los dos se ven en el mundo', await hasta(() => ana.mundo.filter((e) => e.entityType === 'contenedor').length === 2));
     // Carla vuelve a por lo suyo.
@@ -361,13 +361,13 @@ async function hasta(cond, ms = 4000) {
     const kC = carla.conts.mios.find((c) => c.id === idK);
     tp(carla, { x: kC.x + 20, y: kC.y, z: kC.z }); await espera(250);
     r = await carla.pide('c_loot_container', { id: idK }, 's_contenedor');
-    comprueba('Carla abre el suyo sin clave y ve lo que hay', r && r.contenedor.mio && r.contenedor.abierto && r.contenedor.mineral.Veldspar === 15
+    comprueba('Carla abre el suyo sin clave y ve lo que hay', r && r.contenedor.mio && r.contenedor.abierto && r.contenedor.mineral.Feldespato === 15
         && r.contenedor.cajas.length === 0, JSON.stringify(r && r.contenedor));
-    r = await carla.pide('c_loot_container', { id: idK, mineral: { Veldspar: 25 } }, 's_contenedor_result');
+    r = await carla.pide('c_loot_container', { id: idK, mineral: { Feldespato: 25 } }, 's_contenedor_result');
     comprueba('no le cabe mas de lo que hay', r && !r.ok && r.motivo === 'no_hay', r && r.motivo);
-    r = await carla.pide('c_loot_container', { id: idK, mineral: { Veldspar: 10 } }, 's_contenedor_result');
-    comprueba('elige 10 de Veldspar; el resto se queda flotando', r && r.ok && !r.vacio && await hasta(() => carla.yo.cargoHold.Veldspar === 10));
-    r = await carla.pide('c_loot_container', { id: idK, mineral: { Veldspar: 5 } }, 's_contenedor_result');
+    r = await carla.pide('c_loot_container', { id: idK, mineral: { Feldespato: 10 } }, 's_contenedor_result');
+    comprueba('elige 10 de Feldespato; el resto se queda flotando', r && r.ok && !r.vacio && await hasta(() => carla.yo.cargoHold.Feldespato === 10));
+    r = await carla.pide('c_loot_container', { id: idK, mineral: { Feldespato: 5 } }, 's_contenedor_result');
     comprueba('con lo ultimo, el contenedor desaparece', r && r.ok && r.vacio && await hasta(() => !ana.mundo.some((e) => e.contenedorId === idK)));
     // Ana se lleva el de Beto y lo suelta: rescate pagado.
     const kB = beto.conts.mios.find((c) => c.id === idKB);
@@ -384,7 +384,7 @@ async function hasta(cond, ms = 4000) {
     console.log('--- Escolta ---');
     await hasta(() => beto.yo && !beto.yo.isDestroyed, 12000);
     tp(ana, naveEn(puesto)); tp(carla, naveEn(puesto)); await espera(200);
-    await ana.pide('c_prueba_dote', { creditos: 5000, mineral: { Veldspar: 50 } }, 's_prueba_dote');
+    await ana.pide('c_prueba_dote', { creditos: 5000, mineral: { Feldespato: 50 } }, 's_prueba_dote');
     const otro = ps.find((p) => p.id !== puesto.id && p.tipo !== 'puerto_industrial') || ps.find((p) => p.id !== puesto.id);
     let tab = await ana.pide('c_escoltas_pide', {}, 's_escoltas');
     comprueba('el tablon de escoltas trae destinos y lo que vale la carga', tab && tab.destinos.some((d) => d.id === otro.id) && tab.valorCarga === 400,

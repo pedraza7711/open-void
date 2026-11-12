@@ -62,7 +62,7 @@ func _monta() -> void:
 	# CAJAS=N: N cajas de refinado guardadas, para ver el almacen de detras de la casa.
 	var n_cajas := int(OS.get_environment("CAJAS")) if OS.get_environment("CAJAS") != "" else 0
 	if n_cajas > 0:
-		var minerales := ["Veldspar", "Scordite", "Agua Pesada", "Pyroxeres"]
+		var minerales := ["Feldespato", "Corindón", "Agua Pesada", "Piroxeno"]
 		var cajas := []
 		for i in range(n_cajas):
 			cajas.append({"id": "k%d" % i, "talla": "M", "categoria": "mineral", "mineral": minerales[i % 4], "mia": true})

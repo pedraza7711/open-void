@@ -199,23 +199,23 @@ console.log('--- El contenedor ---');
 {
     const archivo = path.join(process.env.NAVES_DATA, 'cont_prueba.json');
     const dep = new Deposito(archivo);
-    const muerto = { token: 'tM', name: 'Muerto', cargoHold: { Veldspar: 40, Scordite: 0, Pyroxeres: 10 }, cargoCapacity: 2500 };
-    const caja1 = Cajas.crea({ producto: 'ref_veldspar', token: 'tM' }, { tipo: 'bodega', token: 'tM', x: 0, y: 0, z: 0 });
+    const muerto = { token: 'tM', name: 'Muerto', cargoHold: { Feldespato: 40, Corindón: 0, Piroxeno: 10 }, cargoCapacity: 2500 };
+    const caja1 = Cajas.crea({ producto: 'ref_feldespato', token: 'tM' }, { tipo: 'bodega', token: 'tM', x: 0, y: 0, z: 0 });
     const cajaContrato = Cajas.crea({ producto: 'componentes', token: 'tM', contratoId: '#1' }, { tipo: 'bodega', token: 'tM', x: 1, y: 0, z: 0 });
     const pos = { systemId: 'Jita', x: 100, y: 0, z: 0 };
     const k = dep.creaAlMorir(muerto, [caja1], pos, 1000, azarCon(3));
-    comprueba('cae con el mineral y la caja propia', k && k.mineral.Veldspar === 40 && k.mineral.Pyroxeres === 10 && k.cajas.length === 1
-        && !('Scordite' in k.mineral), JSON.stringify(k && k.mineral));
-    comprueba('la bodega de mineral queda vacia', muerto.cargoHold.Veldspar === 0 && muerto.cargoHold.Pyroxeres === 0);
+    comprueba('cae con el mineral y la caja propia', k && k.mineral.Feldespato === 40 && k.mineral.Piroxeno === 10 && k.cajas.length === 1
+        && !('Corindón' in k.mineral), JSON.stringify(k && k.mineral));
+    comprueba('la bodega de mineral queda vacia', muerto.cargoHold.Feldespato === 0 && muerto.cargoHold.Piroxeno === 0);
     comprueba('la caja esta en el contenedor (y la de contrato, no)', Cajas.get(caja1.id).ubicacion.tipo === 'contenedor'
         && Cajas.get(cajaContrato.id).ubicacion.tipo === 'bodega');
     comprueba('con una clave legible', /^\d{4}-[A-Z]{2}$/.test(k.clave), k.clave);
-    comprueba('sin nada, no cae ningun contenedor', dep.creaAlMorir({ token: 'tZ', cargoHold: { Veldspar: 0 } }, [], pos) === null);
+    comprueba('sin nada, no cae ningun contenedor', dep.creaAlMorir({ token: 'tZ', cargoHold: { Feldespato: 0 } }, [], pos) === null);
     const pd = dep.paraDueño(k);
     comprueba('el dueño ve la clave y donde flota (GPS)', pd.clave === k.clave && pd.estado === 'flotando' && pd.sistema === 'Jita' && pd.x === 100);
     const ladron = { token: 'tL', name: 'Ladron', cargoHold: {}, cargoCapacity: 500 };
     comprueba('el dueño no se lo lleva entero', dep.recoge(k.id, muerto).motivo === 'es_tuyo');
-    comprueba('un tercero no puede sacar nada', dep.sacaMineral(k.id, ladron, { Veldspar: 1 }).motivo === 'cerrado');
+    comprueba('un tercero no puede sacar nada', dep.sacaMineral(k.id, ladron, { Feldespato: 1 }).motivo === 'cerrado');
     const po = dep.paraOtro(k, 'tL');
     comprueba('un tercero no ve el contenido', !po.abierto && po.mineral === undefined && po.nCajas === 1 && po.dueño === 'Muerto');
     comprueba('un tercero se lo lleva cerrado', dep.recoge(k.id, ladron, 2000).ok && k.ubicacion.tipo === 'nave' && k.ubicacion.token === 'tL');
@@ -235,31 +235,31 @@ console.log('--- El contenedor ---');
     ab = dep.abre(k.id, 'tL', k.clave.toLowerCase().replace('-', ' '), 3200 + 11 * 60000);
     comprueba('pasado el rato, la buena abre (sin mirar mayusculas ni guiones)', ab.ok && dep.puedeAbrir(k, 'tL'));
     // Nada se anida: muere el ladron con el contenedor.
-    ladron.cargoHold = { Veldspar: 5 };
+    ladron.cargoHold = { Feldespato: 5 };
     const sueltos = dep.sueltaTodos('tL', { systemId: 'Amamake', x: 0, y: 0, z: 0 }, 4000);
     const suyo = dep.creaAlMorir(ladron, [], { systemId: 'Amamake', x: 0, y: 0, z: 0 }, 4000, azarCon(9));
     comprueba('muere el ladron: el ajeno cae por su cuenta, con su dueño y su clave', sueltos.length === 1 && sueltos[0].dueño === 'tM'
         && sueltos[0].ubicacion.tipo === 'espacio' && sueltos[0].ubicacion.systemId === 'Amamake');
-    comprueba('...y otro con la carga del ladron', suyo && suyo.dueño === 'tL' && suyo.mineral.Veldspar === 5 && suyo.id !== k.id);
+    comprueba('...y otro con la carga del ladron', suyo && suyo.dueño === 'tL' && suyo.mineral.Feldespato === 5 && suyo.id !== k.id);
     comprueba('el GPS del dueño vuelve a emitir', dep.paraDueño(k).estado === 'flotando' && dep.paraDueño(k).sistema === 'Amamake');
     // El dueño saca lo que quiere y le cabe.
     muerto.cargoHold = {};
     muerto.cargoCapacity = 30 * 25;   // 30 unidades de mineral
-    comprueba('el dueño no saca mas de lo que hay', dep.sacaMineral(k.id, muerto, { Veldspar: 41 }).motivo === 'no_hay');
-    comprueba('ni lo que no le cabe', dep.sacaMineral(k.id, muerto, { Veldspar: 31 }).motivo === 'no_cabe');
-    comprueba('ni cantidades raras', dep.sacaMineral(k.id, muerto, { Veldspar: -3 }).motivo === 'pedido_invalido'
-        && dep.sacaMineral(k.id, muerto, { Veldspar: 1.5 }).motivo === 'pedido_invalido');
-    let s1 = dep.sacaMineral(k.id, muerto, { Pyroxeres: 10, Veldspar: 20 });
-    comprueba('elige: los 10 de Pyroxeres y 20 de Veldspar', s1.ok && muerto.cargoHold.Pyroxeres === 10 && muerto.cargoHold.Veldspar === 20
-        && k.mineral.Veldspar === 20 && !k.mineral.Pyroxeres && !s1.vacio);
+    comprueba('el dueño no saca mas de lo que hay', dep.sacaMineral(k.id, muerto, { Feldespato: 41 }).motivo === 'no_hay');
+    comprueba('ni lo que no le cabe', dep.sacaMineral(k.id, muerto, { Feldespato: 31 }).motivo === 'no_cabe');
+    comprueba('ni cantidades raras', dep.sacaMineral(k.id, muerto, { Feldespato: -3 }).motivo === 'pedido_invalido'
+        && dep.sacaMineral(k.id, muerto, { Feldespato: 1.5 }).motivo === 'pedido_invalido');
+    let s1 = dep.sacaMineral(k.id, muerto, { Piroxeno: 10, Feldespato: 20 });
+    comprueba('elige: los 10 de Piroxeno y 20 de Feldespato', s1.ok && muerto.cargoHold.Piroxeno === 10 && muerto.cargoHold.Feldespato === 20
+        && k.mineral.Feldespato === 20 && !k.mineral.Piroxeno && !s1.vacio);
     // Reinicio: lo que flota sigue ahi.
     const dep2 = new Deposito(archivo);
     dep2.carga();
-    comprueba('sobrevive a un reinicio', dep2.get(k.id) && dep2.get(k.id).mineral.Veldspar === 20 && dep2.get(suyo.id));
+    comprueba('sobrevive a un reinicio', dep2.get(k.id) && dep2.get(k.id).mineral.Feldespato === 20 && dep2.get(suyo.id));
     // El ladron (con la clave) se lleva el resto; vacio desaparece.
     ladron.cargoHold = {}; ladron.cargoCapacity = 5000;
-    s1 = dep.sacaMineral(k.id, ladron, { Veldspar: 20 });
-    comprueba('con la clave, el ladron saca como el dueño', s1.ok && ladron.cargoHold.Veldspar === 20 && !s1.vacio);
+    s1 = dep.sacaMineral(k.id, ladron, { Feldespato: 20 });
+    comprueba('con la clave, el ladron saca como el dueño', s1.ok && ladron.cargoHold.Feldespato === 20 && !s1.vacio);
     s1 = dep.quitaCaja(k.id, caja1.id, 'Ladron');
     comprueba('vacio, desaparece en el acto', s1.ok && s1.vacio && !dep.get(k.id));
     // Soltar y caducar.
@@ -280,7 +280,7 @@ console.log('--- La aduana ---');
         SOLAR_SYSTEMS: { Jita: { security: 1.0 }, Amamake: { security: 0.4 } } });
     const ladron = { token: 'tAduana', name: 'Aduana', systemId: 'Jita' };
     comprueba('sin nada ajeno, el mercado atiende', Cont.bloqueoMercado(ladron) === '');
-    const k = Cont.deposito.creaAlMorir({ token: 'tDueña', name: 'Dueña', cargoHold: { Veldspar: 3 } }, [], { systemId: 'Jita', x: 0, y: 0, z: 0 });
+    const k = Cont.deposito.creaAlMorir({ token: 'tDueña', name: 'Dueña', cargoHold: { Feldespato: 3 } }, [], { systemId: 'Jita', x: 0, y: 0, z: 0 });
     Cont.deposito.recoge(k.id, ladron);
     comprueba('con un contenedor ajeno, en Jita no', /dudosa procedencia/.test(Cont.bloqueoMercado(ladron)), Cont.bloqueoMercado(ladron));
     ladron.systemId = 'Amamake';
@@ -293,11 +293,11 @@ console.log('--- La escolta ---');
     const tab = new Tablon(path.join(process.env.NAVES_DATA, 'escoltas_prueba.json'));
     const k1 = Cajas.crea({ producto: 'nucleos', token: 'tMer' }, { tipo: 'bodega', token: 'tMer', x: 0, y: 0, z: 0 });
     const k2 = Cajas.crea({ producto: 'herramientas', token: 'tMer' }, { tipo: 'bodega', token: 'tMer', x: 1, y: 0, z: 0 });
-    const antes = cargaDe([k1, k2], { Veldspar: 100 });
+    const antes = cargaDe([k1, k2], { Feldespato: 100 });
     comprueba('la carga se valora: cajas y mineral', antes.valor === k1.valor + k2.valor + 100 * 8, antes.valor);
-    comprueba('llega toda: fraccion 1', fraccion(antes, cargaDe([k1, k2], { Veldspar: 100 })) === 1);
-    comprueba('lo comprado por el camino no suma', fraccion(antes, cargaDe([k1, k2], { Veldspar: 500, Scordite: 50 })) === 1);
-    const f = fraccion(antes, cargaDe([k2], { Veldspar: 100 }));
+    comprueba('llega toda: fraccion 1', fraccion(antes, cargaDe([k1, k2], { Feldespato: 100 })) === 1);
+    comprueba('lo comprado por el camino no suma', fraccion(antes, cargaDe([k1, k2], { Feldespato: 500, Corindón: 50 })) === 1);
+    const f = fraccion(antes, cargaDe([k2], { Feldespato: 100 }));
     comprueba('sin la caja de nucleos, la parte que vale el resto', Math.abs(f - (k2.valor + 800) / antes.valor) < 1e-9, f.toFixed(3));
     const mer = { token: 'tMer', name: 'Mercante', credits: 3000, systemId: 'Jita' };
     const esc = { token: 'tEsc', name: 'Escolta' };

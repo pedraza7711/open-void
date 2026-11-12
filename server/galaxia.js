@@ -264,8 +264,8 @@ function colocaLuna(P, R, Rm, puestas, rnd) {
 
 // --- Contenido ---
 
-const MENAS_ALTA = [['Veldspar', 5], ['Scordite', 4], ['Pyroxeres', 1]];
-const MENAS_BAJA = [['Pyroxeres', 4], ['Agua Pesada', 3], ['Scordite', 2]];
+const MENAS_ALTA = [['Feldespato', 5], ['Corindón', 4], ['Piroxeno', 1]];
+const MENAS_BAJA = [['Piroxeno', 4], ['Agua Pesada', 3], ['Corindón', 2]];
 
 /**
  * La definicion de un sistema generado, con el MISMO formato que las de

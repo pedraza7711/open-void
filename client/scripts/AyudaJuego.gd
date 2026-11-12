@@ -419,7 +419,7 @@ func _pinta_wiki() -> void:
 				partes.append(tr("[color=%s]También sale en:[/color]  %s") % [GRIS, "  ·  ".join(otros)])
 		elif lista.is_empty():
 			_cuenta.text = tr("sin resultados")
-			partes.append(tr("No hay nada con «%s». Prueba con otra palabra: un material (veldspar), un sitio (polos, mar, gaseoso), un uso (motor, botiquín) o una ciudad (astillero).") % _escapa(consulta))
+			partes.append(tr("No hay nada con «%s». Prueba con otra palabra: un material (feldespato), un sitio (polos, mar, gaseoso), un uso (motor, botiquín) o una ciudad (astillero).") % _escapa(consulta))
 		else:
 			_cuenta.text = tr("%d resultado%s") % [lista.size(), "" if lista.size() == 1 else "s"]
 			for f in lista:
@@ -1032,7 +1032,7 @@ R | Escáner de largo alcance: te dice hacia dónde y a cuántos km está el yac
 * Al acercarte empieza un [b]pitido[/b], cada vez más rápido. Un pitido doble te avisa de que ya estás dentro de la zona.
 * De cerca, el [b]radar[/b] lo pinta y el visor [b]térmico[/b] ({U}) resalta las vetas.
 * En el espacio también hay [b]asteroides[/b] (en muchos sistemas, no en todos): fíjalos con un clic.
-* Cada bioma da su mineral: Veldspar en las montañas, Scordite en desiertos y mesetas, Pyroxeres junto a la lava y Agua Pesada en los polos. Pulsa un nombre para ver su ficha.
+* Cada bioma da su mineral: Feldespato en las montañas, Corindón en desiertos y mesetas, Piroxeno junto a la lava y Agua Pesada en los polos. Pulsa un nombre para ver su ficha.
 * En el mar hay yacimientos submarinos (Salmuera, Cristal Abisal, Clatrato de Gas).
 
 ##Extraer

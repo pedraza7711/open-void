@@ -75,9 +75,9 @@ var btn_minar: Button = null
 @onready var peso_label: Label = $CanvasLayer/HUD/CargoPanel/Margin/VBox/PesoLabel
 @onready var capacitor_bar: ProgressBar = $CanvasLayer/HUD/CargoPanel/Margin/VBox/CapacitorBar
 @onready var cargo_value_labels: Dictionary = {
-	"Veldspar": $CanvasLayer/HUD/CargoPanel/Margin/VBox/RowVeldspar/Val,
-	"Scordite": $CanvasLayer/HUD/CargoPanel/Margin/VBox/RowScordite/Val,
-	"Pyroxeres": $CanvasLayer/HUD/CargoPanel/Margin/VBox/RowPyroxeres/Val,
+	"Feldespato": $CanvasLayer/HUD/CargoPanel/Margin/VBox/RowFeldespato/Val,
+	"Corindón": $CanvasLayer/HUD/CargoPanel/Margin/VBox/RowCorindón/Val,
+	"Piroxeno": $CanvasLayer/HUD/CargoPanel/Margin/VBox/RowPiroxeno/Val,
 	"Agua Pesada": $CanvasLayer/HUD/CargoPanel/Margin/VBox/RowAgua/Val,
 	# Los del mar (yacimientos submarinos): su fila solo se ve si se llevan.
 	"Salmuera": $CanvasLayer/HUD/CargoPanel/Margin/VBox/RowSalmuera/Val,
@@ -2299,7 +2299,7 @@ func _eventos_de_otros_sistemas() -> Array:
 	return out
 
 
-# Lo que es un evento, en corto: "Escasez de Veldspar", "Combate"...
+# Lo que es un evento, en corto: "Escasez de Feldespato", "Combate"...
 static func nombre_evento(e: Dictionary) -> String:
 	var rec := str(e.get("recurso", ""))
 	match str(e.get("tipo", "")):

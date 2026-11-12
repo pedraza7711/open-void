@@ -31,7 +31,7 @@ Todo esto sale de scripts del proyecto, sin modelos ni texturas ajenas:
 | Rocas y asteroides hechos con RockForm | `blender/rockform`, `client/assets/rocas` | GPL-2.0 o posterior (addon) | Lo generado es nuestro; mencionar RockForm en los créditos |
 | Ideas del cielo de Physical Atmosphere 2 | `client/shaders/cielo_planeta.gdshaderinc` | Python GPL-3.0; sus shaders con licencia propia (EULA) | Solo se tomaron fórmulas, no su código. GPL-3 es compatible con AGPL. Créditos |
 | Recetas de relieve de TrueTERRAIN | `PlanetTerrain.gd`, `planet_terrain.gdshaderinc` | GPL-3.0 o posterior | Solo ideas y parámetros (arquetipos y surcos). Créditos |
-| Addon godot-codely | `client/addons/godot-codely` | MIT | Es una herramienta de editor: mejor quitarla de lo publicado o dejar su `LICENSE` |
+| ~~Addon godot-codely~~ | — | — | **Quitado el 11/11/2026**: era ajeno y sin licencia; desactivado en el proyecto y apartado en `_copias/addon_godot_codely_2026-11-11` |
 | Motor Godot (compilación propia en doble precisión) | `E:\godot_src` | MIT | Aviso de Godot en los créditos |
 
 ## 3. Ya sustituido: falta borrarlo (🔁)
@@ -64,6 +64,7 @@ Ninguno de estos va en el `.pck` del juego. Basta con dejarlos fuera de lo que s
    - `jpgallegoar/F5-Spanish` (las voces en español): la ficha se contradice. La etiqueta dice CC BY-NC 4.0 y el texto dice CC0. Además está afinado a partir del modelo base, que es NC.
    - No está claro si el audio que sale de un modelo NC hereda la restricción, así que lo prudente es tratarlo como NC. **Propuesta:** publicar las voces aparte, en su carpeta, con licencia CC BY-NC 4.0 y un aviso. El resto del juego sigue con CC BY-SA. Si algún día se quiere todo libre, hay que regenerarlas con un motor de pesos libres (por ejemplo Kokoro, Apache-2.0, aunque no clona voces).
 3. **La nave Cendal Laborer** (`naves/nave_freelancer_max`). **Respuesta (10/11):** por dentro no se parece en nada a la Freelancer MAX; por fuera, un poco. Riesgo bajo. Para quedar tranquilos se puede alejar algo más el exterior (proporciones de las góndolas, alas, morro) y quitar del README la mención a Star Citizen y sus referencias.
+5. ~~Minerales con nombres de EVE Online~~: **renombrados el 11/11/2026** (Veldspar → Feldespato, Scordite → Corindón, Pyroxeres → Piroxeno; en inglés Feldspar, Corundum, Pyroxene). Las partidas guardadas se convierten solas al arrancar el servidor (`server/migraciones.js`, con copia en `data/_antes_minerales_2026-11-11`).
 4. ~~Scripts con nombres de franquicias~~: **borrados el 10/11** (`build_drake_cutlass*.py`, `build_starcitizen_ship.py`, `build_eve_ship.py`, `build_eve_heavy_cruiser.py`). `client/assets/ship_player.glb` queda; es geometría propia que solo sirve de respaldo.
 
 ## 6. Para publicar

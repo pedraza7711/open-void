@@ -137,19 +137,19 @@ async function main() {
     const EMPIEZA_EN = 25 * 1000;
     const hallazgo = {
         id: 'adm_banco_hallazgo', tipo: 'descubrimiento', sistema: INICIO, ciudadId: ciudad.id,
-        recurso: 'Pyroxeres', cuantos: 4, mena: 40, impacto: -0.4,
+        recurso: 'Piroxeno', cuantos: 4, mena: 40, impacto: -0.4,
         inicio: ahora + EMPIEZA_EN, texto: 'BANCO: veta programada cerca de ' + ciudad.nombre + '.',
         campana: 'camp_banco',
     };
     const batallaLejana = {
         id: 'adm_banco_batalla', tipo: 'batalla', sistema: INICIO, ciudadId: ciudad.id,
-        recurso: 'Scordite', faccionA: 'guardia', faccionB: 'pirata', cuantos: 6, bandoA: 3,
+        recurso: 'Corindón', faccionA: 'guardia', faccionB: 'pirata', cuantos: 6, bandoA: 3,
         inicio: ahora + 60 * 60 * 1000, texto: 'BANCO: batalla programada para dentro de una hora.',
         campana: 'camp_banco',
     };
     const imposible = {
         id: 'adm_banco_imposible', tipo: 'batalla', sistema: INICIO, ciudadId: ciudad.id,
-        recurso: 'Scordite', faccionA: 'guardia', faccionB: 'civil',
+        recurso: 'Corindón', faccionA: 'guardia', faccionB: 'civil',
         inicio: ahora + 60 * 1000, texto: 'BANCO: esto no deberia entrar.',
     };
     Buzon.deja(hallazgo);

@@ -321,8 +321,8 @@ func _dibuja_nave(r: Vector2) -> void:
 	_texto(Vector2(x, yb - 5.0), tr("BODEGA %d/%d") % [
 		int(datos.get("usado", 0)), int(cap)], VERDE, 7)
 	yb += 9.0
-	for par in [["VELD", "Veldspar"], ["SCOR", "Scordite"],
-			["PYRO", "Pyroxeres"], ["AGUA", "Agua Pesada"],
+	for par in [["VELD", "Feldespato"], ["SCOR", "Corindón"],
+			["PYRO", "Piroxeno"], ["AGUA", "Agua Pesada"],
 			["SALM", "Salmuera"], ["CRIS", "Cristal Abisal"], ["CLAT", "Clatrato de Gas"],
 			["SARD", "Sardina Estelar"], ["ATUN", "Atún de Plata"], ["BACA", "Bacalao Polar"], ["CALA", "Calamar Abisal"]]:
 		var v := float(bodega.get(par[1], 0.0))

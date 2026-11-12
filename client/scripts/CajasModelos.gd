@@ -22,8 +22,8 @@ const COLORES := {
 # el logo (assets/cajas/logos, tools/logos_minerales.py) en las cuatro caras
 # y en la tapa, sobre los paneles oscuros del modelo.
 const COLOR_REFINADO := {
-	"Veldspar": Color(1.0, 0.69, 0.23), "Scordite": Color(0.24, 0.9, 0.75),
-	"Agua Pesada": Color(0.35, 0.63, 1.0), "Pyroxeres": Color(0.8, 0.41, 1.0),
+	"Feldespato": Color(1.0, 0.69, 0.23), "Corindón": Color(0.24, 0.9, 0.75),
+	"Agua Pesada": Color(0.35, 0.63, 1.0), "Piroxeno": Color(0.8, 0.41, 1.0),
 	"Salmuera": Color(1.0, 0.7, 0.84), "Cristal Abisal": Color(0.26, 0.95, 0.68),
 	"Clatrato de Gas": Color(1.0, 0.5, 0.26),
 }
@@ -36,7 +36,11 @@ static var _mat_banda: Dictionary = {}
 
 
 static func id_mineral(mineral: String) -> String:
-	return mineral.to_lower().replace(" ", "_")
+	# Sin acentos: el archivo de «Corindón» es corindon.png.
+	var id := mineral.to_lower().replace(" ", "_")
+	for par in [["á", "a"], ["é", "e"], ["í", "i"], ["ó", "o"], ["ú", "u"], ["ñ", "n"]]:
+		id = id.replace(par[0], par[1])
+	return id
 
 
 static func color_mineral(mineral: String) -> Color:

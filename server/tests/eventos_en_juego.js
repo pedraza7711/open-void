@@ -63,13 +63,13 @@ const r = Eventos.valida({
     planetaId: MUNDO.PRINCIPAL.id,
     ciudadId: 'banco_sin_ciudad',
     ciudadNombre: 'Ciudad del banco',
-    recurso: 'Pyroxeres',
+    recurso: 'Piroxeno',
     x: 2500, y: 200, z: 4000,
     cuantos: 4, mena: 400, impacto: -0.5, semilla: 777,
     inicio: ahora - 60 * 1000,          // ya empezado: entramos a mitad
     duracionEfectoMs: 60 * 60 * 1000,
     duracionRecuperacionMs: 3 * 60 * 60 * 1000,
-    texto: 'Veta de Pyroxeres del banco de pruebas.',
+    texto: 'Veta de Piroxeno del banco de pruebas.',
 }, ahora);
 if (!r.ok) { console.log('el evento del banco no valida: ' + r.razon); restaura(); process.exit(2); }
 
@@ -80,7 +80,7 @@ const r2 = Eventos.valida({
     id: 'ev_banco_viejo',
     tipo: 'descubrimiento', sistema: MUNDO.INICIO, planetaId: MUNDO.PRINCIPAL.id,
     ciudadId: 'banco_sin_ciudad', ciudadNombre: 'Ciudad del banco',
-    recurso: 'Scordite', x: 2500, y: 200, z: 4000,
+    recurso: 'Corindón', x: 2500, y: 200, z: 4000,
     cuantos: 3, mena: 200, impacto: -0.3, semilla: 999,
     inicio: ahora - 2 * 60 * 60 * 1000,
     duracionEfectoMs: 60 * 60 * 1000,
@@ -140,7 +140,7 @@ setTimeout(() => {
             console.log('--- Al entrar ---');
             const titulares = (m.noticias || []).map((n) => n.texto);
             comprueba('llega el titular de lo que ya esta pasando',
-                titulares.some((t) => t.includes('Pyroxeres')),
+                titulares.some((t) => t.includes('Piroxeno')),
                 JSON.stringify(titulares));
             comprueba('y tambien el del que ya se agoto pero sigue vivo',
                 titulares.length === 2, String(titulares.length));
@@ -159,7 +159,7 @@ setTimeout(() => {
                 cuantos + ' de ' + idsEsperados.length);
             const roca = (m.ships || []).find((s) => s.id === idsEsperados[0]);
             comprueba('y llevan el mineral del evento',
-                roca && roca.oreType === 'Pyroxeres',
+                roca && roca.oreType === 'Piroxeno',
                 roca ? String(roca.oreType) : 'no esta');
             comprueba('con mena dentro', roca && roca.oreAmount === 400,
                 roca ? String(roca.oreAmount) : '-');

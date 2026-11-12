@@ -142,7 +142,7 @@ if (process.env.MISIONES) {
 // COMERCIO=1: ademas comercia con el piloto de la prueba (server/comercio.js),
 // para ver el intercambio en el juego real (client/tests/comercio_fotos.gd).
 // Le propone un intercambio hasta que lo acepta; en la mesa pone 600 cr y la
-// caja de Veldspar refinado de su bodega; se pone Listo en cuanto el otro lo
+// caja de Feldespato refinado de su bodega; se pone Listo en cuanto el otro lo
 // esta, y confirma unos segundos despues de que el otro confirme.
 if (process.env.COMERCIO) {
     const destino = process.env.PILOTO || 'PilotoCarga';
@@ -162,7 +162,7 @@ if (process.env.COMERCIO) {
             ofrecido = true;
             setTimeout(() => {
                 manda({ type: 'c_trade_oferta', oferta: { creditos: 600, cajas: [cajaId] } });
-                manda({ type: 'c_chat', canal: 'cerca', texto: 'Te dejo el Veldspar refinado y 600 cr. ¿Qué me das?' });
+                manda({ type: 'c_chat', canal: 'cerca', texto: 'Te dejo el Feldespato refinado y 600 cr. ¿Qué me das?' });
             }, 2500);
         }
         if (m.type !== 's_trade') return;

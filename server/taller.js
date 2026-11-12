@@ -74,8 +74,8 @@ const INV_MAX = 80;                 // componentes + piezas guardados en el tall
 // `stats`: lo que se mide del resultado y que atributos pesan en cada una.
 // En un componente las stats SON atributos (salen con ese nombre); en una
 // pieza son `principal` (lo que mejora el modulo) y `aguante`.
-const METAL = ['Veldspar', 'Pyroxeres', 'Scordite'];
-const CONDUCTOR = ['Scordite', 'Salmuera', 'Cristal Abisal'];
+const METAL = ['Feldespato', 'Piroxeno', 'Corindón'];
+const CONDUCTOR = ['Corindón', 'Salmuera', 'Cristal Abisal'];
 const COMBUSTIBLE = ['Agua Pesada', 'Clatrato de Gas', 'Hidrógeno', 'Helio-3'];
 const CRISTAL = ['Cristal Abisal', 'Salmuera', 'Agua Pesada'];
 const ORGANICO = ['Sardina Estelar', 'Atún de Plata', 'Bacalao Polar', 'Calamar Abisal'];

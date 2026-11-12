@@ -3,7 +3,7 @@
  *  LOTES DE RECURSO
  *
  *  El mineral deja de ser todo igual. Cada sistema tiene, por clase de
- *  recurso (Veldspar, Helio-3, Sardina Estelar...), entre dos y cuatro
+ *  recurso (Feldespato, Helio-3, Sardina Estelar...), entre dos y cuatro
  *  LOTES vivos a la vez. Un lote tiene nombre propio y cinco atributos del
  *  1 al 1000:
  *
@@ -67,10 +67,10 @@ const ATTR_COMUN = { pur: 300, dur: 300, con: 300, ene: 300, est: 300 };
 // Rangos por clase: lo que hace que cada recurso sirva para algo distinto.
 // [min, max] de cada atributo.
 const RANGOS = {
-    'Veldspar':        { pur: [150, 650], dur: [300, 800], con: [50, 350], ene: [50, 300], est: [200, 700] },
-    'Scordite':        { pur: [200, 700], dur: [200, 600], con: [300, 800], ene: [100, 400], est: [150, 600] },
+    'Feldespato':        { pur: [150, 650], dur: [300, 800], con: [50, 350], ene: [50, 300], est: [200, 700] },
+    'Corindón':        { pur: [200, 700], dur: [200, 600], con: [300, 800], ene: [100, 400], est: [150, 600] },
     'Agua Pesada':     { pur: [300, 800], dur: [50, 250], con: [100, 400], ene: [400, 850], est: [200, 600] },
-    'Pyroxeres':       { pur: [300, 900], dur: [400, 900], con: [200, 600], ene: [200, 600], est: [300, 800] },
+    'Piroxeno':       { pur: [300, 900], dur: [400, 900], con: [200, 600], ene: [200, 600], est: [300, 800] },
     'Salmuera':        { pur: [200, 600], dur: [50, 300], con: [400, 850], ene: [200, 500], est: [100, 450] },
     'Cristal Abisal':  { pur: [450, 950], dur: [100, 450], con: [500, 950], ene: [150, 500], est: [300, 750] },
     'Clatrato de Gas': { pur: [250, 700], dur: [50, 250], con: [100, 350], ene: [550, 950], est: [100, 400] },

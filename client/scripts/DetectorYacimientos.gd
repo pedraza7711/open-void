@@ -57,7 +57,7 @@ var _baliza_nodos: Dictionary = {}     # id -> MeshInstance3D
 const BALIZA_ALTO := 260.0
 const BALIZA_VER := 25000.0
 const COLOR_MINERAL := {
-	"Veldspar": Color(1.0, 0.65, 0.3), "Scordite": Color(0.75, 0.8, 0.9), "Pyroxeres": Color(0.8, 0.5, 1.0),
+	"Feldespato": Color(1.0, 0.65, 0.3), "Corindón": Color(0.75, 0.8, 0.9), "Piroxeno": Color(0.8, 0.5, 1.0),
 	"Agua Pesada": Color(0.5, 0.85, 1.0), "Salmuera": Color(1.0, 0.85, 0.9), "Cristal Abisal": Color(0.4, 1.0, 0.8),
 	"Clatrato de Gas": Color(1.0, 0.6, 0.45),
 }

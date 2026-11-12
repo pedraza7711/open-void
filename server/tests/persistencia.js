@@ -37,11 +37,11 @@ console.log('--- limpiaCargoHold: una ficha rota no se puede volver a guardar ro
     // un resto de batalla. `null` es justo la forma que toma un NaN al
     // pasar por JSON.stringify, asi que la funcion tiene que curarlo, no
     // solo rechazar un NaN en caliente.
-    const curada = Persist.limpiaCargoHold({ Veldspar: 40, 'Agua Pesada': null, Pyroxeres: NaN, Scordite: -5 });
+    const curada = Persist.limpiaCargoHold({ Feldespato: 40, 'Agua Pesada': null, Piroxeno: NaN, Corindón: -5 });
     comprueba('un null se convierte en 0', curada['Agua Pesada'] === 0);
-    comprueba('un NaN tambien', curada.Pyroxeres === 0);
-    comprueba('un negativo tambien -no se puede minar carga negativa', curada.Scordite === 0);
-    comprueba('lo que ya estaba bien se queda igual', curada.Veldspar === 40);
+    comprueba('un NaN tambien', curada.Piroxeno === 0);
+    comprueba('un negativo tambien -no se puede minar carga negativa', curada.Corindón === 0);
+    comprueba('lo que ya estaba bien se queda igual', curada.Feldespato === 40);
     comprueba('una bodega vacia o sin definir no revienta',
         Object.keys(Persist.limpiaCargoHold(undefined)).length === 0
         && Object.keys(Persist.limpiaCargoHold({})).length === 0);

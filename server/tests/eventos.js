@@ -42,7 +42,7 @@ function nuevo(extra) {
         planetaId: 'p1',
         ciudadId: 'c1',
         ciudadNombre: 'Refinería Beta',
-        recurso: 'Pyroxeres',
+        recurso: 'Piroxeno',
         x: 100, y: 0, z: 200,
         cuantos: 5,
         mena: 400,
@@ -51,7 +51,7 @@ function nuevo(extra) {
         inicio: T0,
         duracionEfectoMs: 2 * HORA,
         duracionRecuperacionMs: 24 * HORA,
-        texto: 'Veta de Pyroxeres cerca de Refinería Beta.',
+        texto: 'Veta de Piroxeno cerca de Refinería Beta.',
     }, extra || {}), T0);
     if (!r.ok) throw new Error('el evento de prueba no valida: ' + r.razon);
     return r.evento;
@@ -61,7 +61,7 @@ console.log('--- La curva de un descubrimiento ---');
 {
     const ev = nuevo();
     const lista = [ev];
-    const mod = (t) => Eventos.modificadorPrecio(lista, 'c1', 'Pyroxeres', t);
+    const mod = (t) => Eventos.modificadorPrecio(lista, 'c1', 'Piroxeno', t);
 
     comprueba('antes de empezar no pasa nada',
         Eventos.fuerza(ev, T0 - HORA) === 0 && mod(T0 - HORA) === 1.0);
@@ -114,9 +114,9 @@ console.log('--- Reiniciar el servidor a media hora del evento ---');
     comprueba('el evento guardado se vuelve a validar', revivido.ok === true,
         revivido.razon || '');
 
-    const antes = Eventos.modificadorPrecio([ev], 'c1', 'Pyroxeres', aMitad);
+    const antes = Eventos.modificadorPrecio([ev], 'c1', 'Piroxeno', aMitad);
     const despues = Eventos.modificadorPrecio([revivido.evento], 'c1',
-        'Pyroxeres', aMitad);
+        'Piroxeno', aMitad);
     comprueba('y el mundo esta exactamente igual que si no se hubiera caido',
         Math.abs(antes - despues) < 1e-9,
         antes.toFixed(4) + ' frente a ' + despues.toFixed(4));
@@ -145,7 +145,7 @@ console.log('--- Lo que llega de fuera se acota ---');
     // El dia que los eventos los escriba una herramienta con ayuda de una
     // IA, esto es lo unico que separa al mundo de un JSON absurdo.
     const bestial = Eventos.valida({
-        tipo: 'descubrimiento', sistema: 'Jita', recurso: 'Veldspar',
+        tipo: 'descubrimiento', sistema: 'Jita', recurso: 'Feldespato',
         inicio: T0, cuantos: 5000, mena: 999999, impacto: -4.0,
         duracionEfectoMs: 999 * HORA, duracionRecuperacionMs: 9999 * HORA,
         texto: 'x'.repeat(5000),
@@ -170,7 +170,7 @@ console.log('--- Lo que llega de fuera se acota ---');
     // un solo jugador conectado.
     {
         const b = Eventos.valida({
-            tipo: 'batalla', sistema: 'Jita', recurso: 'Pyroxeres',
+            tipo: 'batalla', sistema: 'Jita', recurso: 'Piroxeno',
             inicio: T0, cuantos: 10, bandoA: 5,
             faccionA: 'guardia', faccionB: 'pirata',
             mena: 70, impacto: 0,
@@ -192,7 +192,7 @@ console.log('--- Lo que llega de fuera se acota ---');
     // quien patrulla por defecto.
     {
         const p = Eventos.valida({
-            tipo: 'patrulla', sistema: 'Jita', recurso: 'Pyroxeres',
+            tipo: 'patrulla', sistema: 'Jita', recurso: 'Piroxeno',
             inicio: T0, cuantos: 3, bandoA: 99, mena: 40, impacto: 0.5,
             duracionEfectoMs: HORA, duracionRecuperacionMs: HORA, texto: 'x',
         }, T0);
@@ -220,19 +220,19 @@ console.log('--- Lo que llega de fuera se acota ---');
     // convoy se de por descargado cuando ya trajo toda su carga-.
     {
         const c = Eventos.valida({
-            tipo: 'convoy', sistema: 'Jita', recurso: 'Pyroxeres',
+            tipo: 'convoy', sistema: 'Jita', recurso: 'Piroxeno',
             inicio: T0, cuantos: 6, impacto: 0.4, volumen: 300,
             duracionEfectoMs: HORA, duracionRecuperacionMs: HORA, texto: 'x',
             ciudadId: 'c1',
         }, T0);
         comprueba('un convoy no trae rocas, aunque le pidan',
             c.ok && c.evento.cuantos === 0, 'cuantos ' + (c.ok ? c.evento.cuantos : '-'));
-        const entregado = Eventos.entrega([c.evento], 'c1', 'Pyroxeres', 120, T0);
+        const entregado = Eventos.entrega([c.evento], 'c1', 'Piroxeno', 120, T0);
         comprueba('entregar carga de un convoy la descuenta de su propio volumen',
             c.ok && entregado === 120 && c.evento.movido === 120,
             'entregado ' + entregado + ', movido ' + (c.ok ? c.evento.movido : '-'));
         comprueba('y al entregarlo todo deja de ser un sitio al que ir',
-            c.ok && Eventos.entrega([c.evento], 'c1', 'Pyroxeres', 999, T0) > 0
+            c.ok && Eventos.entrega([c.evento], 'c1', 'Piroxeno', 999, T0) > 0
                 && !Eventos.navegable(c.evento, T0),
             'restante ' + (c.ok ? Eventos.restante(c.evento) : '-'));
     }
@@ -241,7 +241,7 @@ console.log('--- Lo que llega de fuera se acota ---');
     // asteroidesDe(), forzado a una unidad y sin tocar precios.
     {
         const s = Eventos.valida({
-            tipo: 'socorro', sistema: 'Jita', recurso: 'Pyroxeres',
+            tipo: 'socorro', sistema: 'Jita', recurso: 'Piroxeno',
             inicio: T0, cuantos: 9, impacto: -0.5, mena: 150,
             duracionEfectoMs: HORA, duracionRecuperacionMs: HORA, texto: 'x',
         }, T0);
@@ -260,7 +260,7 @@ console.log('--- Lo que llega de fuera se acota ---');
             recurso: 'Kriptonita', inicio: T0 }, T0).ok === false);
     comprueba('un tipo desconocido se rechaza',
         Eventos.valida({ tipo: 'invasion', sistema: 'Jita',
-            recurso: 'Veldspar', inicio: T0 }, T0).ok === false);
+            recurso: 'Feldespato', inicio: T0 }, T0).ok === false);
     comprueba('basura se rechaza', Eventos.valida('hola', T0).ok === false);
 
     // Aunque se apilen eventos, el precio no puede desplomarse a cero.
@@ -268,7 +268,7 @@ console.log('--- Lo que llega de fuera se acota ---');
     for (let i = 0; i < 10; i++) {
         muchos.push(nuevo({ id: 'ev' + i, impacto: -0.6 }));
     }
-    const m = Eventos.modificadorPrecio(muchos, 'c1', 'Pyroxeres', T0);
+    const m = Eventos.modificadorPrecio(muchos, 'c1', 'Piroxeno', T0);
     comprueba('apilando eventos el precio no llega a cero',
         m >= Eventos.MOD_MINIMO - 1e-9, m.toFixed(4));
 }
@@ -279,12 +279,12 @@ console.log('--- Una escasez sube el precio y no trae rocas ---');
     const esc = nuevo({
         id: 'ev_escasez', tipo: 'escasez', impacto: 0.5, cuantos: 8,
         duracionEfectoMs: 3 * HORA, duracionRecuperacionMs: 8 * HORA,
-        texto: Eventos.redacta('escasez', 'Pyroxeres', 'Puerto Delta', 'Jita'),
+        texto: Eventos.redacta('escasez', 'Piroxeno', 'Puerto Delta', 'Jita'),
     });
     comprueba('no trae ni un asteroide', esc.cuantos === 0
         && Eventos.asteroidesDe(esc).length === 0,
         'pedimos 8 y salen ' + esc.cuantos);
-    const mod = (t) => Eventos.modificadorPrecio([esc], 'c1', 'Pyroxeres', t);
+    const mod = (t) => Eventos.modificadorPrecio([esc], 'c1', 'Piroxeno', t);
     comprueba('el precio SUBE mientras dura', mod(T0) > 1.4, mod(T0).toFixed(2));
     comprueba('a las tres horas empieza a corregirse',
         mod(T0 + 3 * HORA + 4 * HORA) < mod(T0), mod(T0 + 7 * HORA).toFixed(2));
@@ -293,16 +293,16 @@ console.log('--- Una escasez sube el precio y no trae rocas ---');
 
     const tabla = Eventos.preciosDe([esc], 'refineria', 'c1', T0);
     comprueba('la tabla lo refleja',
-        tabla['Pyroxeres'] > Economy.priceTable('refineria')['Pyroxeres'],
-        Economy.priceTable('refineria')['Pyroxeres'] + ' -> ' + tabla['Pyroxeres']);
+        tabla['Piroxeno'] > Economy.priceTable('refineria')['Piroxeno'],
+        Economy.priceTable('refineria')['Piroxeno'] + ' -> ' + tabla['Piroxeno']);
     comprueba('el texto dice que pagan de mas',
-        esc.texto.includes('Escasez') && esc.texto.includes('Pyroxeres'),
+        esc.texto.includes('Escasez') && esc.texto.includes('Piroxeno'),
         esc.texto);
 
     // Un hallazgo y una escasez del mismo mineral en la misma ciudad se
     // cancelan en parte, no se pisan.
     const hallazgo = nuevo({ id: 'ev_h', impacto: -0.4 });
-    const juntos = Eventos.modificadorPrecio([esc, hallazgo], 'c1', 'Pyroxeres', T0);
+    const juntos = Eventos.modificadorPrecio([esc, hallazgo], 'c1', 'Piroxeno', T0);
     comprueba('un hallazgo y una escasez a la vez se compensan',
         juntos > 0.8 && juntos < 1.1, juntos.toFixed(3));
 }
@@ -331,9 +331,9 @@ console.log('--- Solo afecta a lo suyo ---');
 {
     const ev = nuevo();
     comprueba('otro mineral de la misma ciudad no se toca',
-        Eventos.modificadorPrecio([ev], 'c1', 'Veldspar', T0) === 1.0);
+        Eventos.modificadorPrecio([ev], 'c1', 'Feldespato', T0) === 1.0);
     comprueba('el mismo mineral en otra ciudad tampoco',
-        Eventos.modificadorPrecio([ev], 'c2', 'Pyroxeres', T0) === 1.0);
+        Eventos.modificadorPrecio([ev], 'c2', 'Piroxeno', T0) === 1.0);
 }
 
 console.log('');
@@ -346,17 +346,17 @@ console.log('--- La tabla que se enseña es la que se cobra ---');
     const tabla = Eventos.preciosDe([ev], 'refineria', 'c1', T0);
     const base = Economy.priceTable('refineria');
     comprueba('el mineral del evento baja',
-        tabla['Pyroxeres'] < base['Pyroxeres'],
-        base['Pyroxeres'] + ' -> ' + tabla['Pyroxeres']);
-    comprueba('los demas no', tabla['Veldspar'] === base['Veldspar']);
-    comprueba('y nunca baja de 1', tabla['Pyroxeres'] >= 1);
+        tabla['Piroxeno'] < base['Piroxeno'],
+        base['Piroxeno'] + ' -> ' + tabla['Piroxeno']);
+    comprueba('los demas no', tabla['Feldespato'] === base['Feldespato']);
+    comprueba('y nunca baja de 1', tabla['Piroxeno'] >= 1);
 
-    const nave = { cargoHold: { Pyroxeres: 10 }, credits: 0 };
-    const venta = Economy.applySale(nave, 'refineria', 'Pyroxeres', tabla);
+    const nave = { cargoHold: { Piroxeno: 10 }, credits: 0 };
+    const venta = Economy.applySale(nave, 'refineria', 'Piroxeno', tabla);
     comprueba('vender cobra exactamente lo de la tabla',
         // Por la pureza del lote (lotes.js): sin lote, el comun paga 0,88.
-        venta.ok && nave.credits === Math.round(10 * tabla['Pyroxeres'] * 0.88),
-        nave.credits + ' por ' + Math.round(10 * tabla['Pyroxeres'] * 0.88));
+        venta.ok && nave.credits === Math.round(10 * tabla['Piroxeno'] * 0.88),
+        nave.credits + ' por ' + Math.round(10 * tabla['Piroxeno'] * 0.88));
 }
 
 console.log('');

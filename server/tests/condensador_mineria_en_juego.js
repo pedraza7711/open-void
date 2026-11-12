@@ -3,7 +3,7 @@
  *
  *     node server/tests/condensador_mineria_en_juego.js
  *
- * Contra un servidor de verdad: se mina un asteroide real de Veldspar (el
+ * Contra un servidor de verdad: se mina un asteroide real de Feldespato (el
  * sistema de inicio no tiene: se salta al mas cercano que lo tenga) hasta
  * que el condensador se hunde, se comprueba que la mineria NUNCA lo baja
  * de la reserva (MINING_CAP_RESERVE), que el aviso `s_mining_halted` con
@@ -21,8 +21,8 @@ const PUERTO = 8094;
 // Espera a que el servidor acabe de cargar el sistema de inicio (~10 s): _mundo.js.
 const M = require('./_mundo');
 const { listo } = M;
-// El asteroide de Veldspar mas cercano al inicio, a un salto.
-const MINA = M.buscaSistema((e) => e.type === 'asteroid' && e.oreType === 'Veldspar', M.Galaxia.RANGO_SALTO);
+// El asteroide de Feldespato mas cercano al inicio, a un salto.
+const MINA = M.buscaSistema((e) => e.type === 'asteroid' && e.oreType === 'Feldespato', M.Galaxia.RANGO_SALTO);
 const ROCA = MINA.entidad.id;
 const RAIZ = path.join(__dirname, '..');
 process.env.NAVES_DATA = fs.mkdtempSync(path.join(os.tmpdir(), 'naves_condensador_'));
@@ -131,7 +131,7 @@ async function main() {
     console.log('');
     console.log('--- Picar hasta que el condensador toque la reserva ---');
     let capMinimoVisto = 100;
-    let veldsparInicial = (yo().cargoHold && yo().cargoHold.Veldspar) || 0;
+    let feldespatoInicial = (yo().cargoHold && yo().cargoHold.Feldespato) || 0;
     const tocoLaReserva = await hasta(() => {
         const mia = yo();
         if (!mia) return false;
@@ -141,9 +141,9 @@ async function main() {
     comprueba('el aviso "sin_condensador" llega en algun momento', tocoLaReserva,
         estado.avisos.join(','));
 
-    const veldsparFinal = (yo().cargoHold && yo().cargoHold.Veldspar) || 0;
-    comprueba('se extrajo Veldspar de verdad mientras tanto',
-        veldsparFinal > veldsparInicial, veldsparInicial + ' -> ' + veldsparFinal);
+    const feldespatoFinal = (yo().cargoHold && yo().cargoHold.Feldespato) || 0;
+    comprueba('se extrajo Feldespato de verdad mientras tanto',
+        feldespatoFinal > feldespatoInicial, feldespatoInicial + ' -> ' + feldespatoFinal);
 
     // 20 de reserva, con tolerancia de un tic (el mundo se actualiza a
     // 10/s y la lectura puede caer justo entre dos tics).
@@ -152,12 +152,12 @@ async function main() {
 
     console.log('');
     console.log('--- Con el condensador exhausto, la mineria sigue viva a ritmo lento ---');
-    const antesDeEsperar = veldsparFinal;
+    const antesDeEsperar = feldespatoFinal;
     await espera(12000);
-    const veldsparTrasEspera = (yo().cargoHold && yo().cargoHold.Veldspar) || 0;
+    const feldespatoTrasEspera = (yo().cargoHold && yo().cargoHold.Feldespato) || 0;
     comprueba('la regeneracion permite seguir extrayendo, mas despacio',
-        veldsparTrasEspera > antesDeEsperar,
-        antesDeEsperar + ' -> ' + veldsparTrasEspera);
+        feldespatoTrasEspera > antesDeEsperar,
+        antesDeEsperar + ' -> ' + feldespatoTrasEspera);
 
     ws.close();
     acaba(fallos === 0 ? 0 : 1);

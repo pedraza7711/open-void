@@ -40,10 +40,6 @@ window/size/window_height_override=720
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
-[editor_plugins]
-
-enabled=PackedStringArray("res://addons/godot-codely/plugin.cfg")
-
 [gui]
 
 theme/custom_font="res://assets/fuentes/Exo2_normal.tres"

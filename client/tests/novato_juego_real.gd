@@ -119,7 +119,7 @@ func _arranca() -> void:
 		await _ayuda_y_wiki()
 		return
 	print("--- Morir protegido ---")
-	_red.send_json({"type": "c_prueba_dote", "mineral": {"Veldspar": 6}})
+	_red.send_json({"type": "c_prueba_dote", "mineral": {"Feldespato": 6}})
 	await _dura(0.8)
 	_red.send_json({"type": "c_test_kill"})
 	comprueba("sale el aviso de la muerte", await _espera(func(): return guia._aviso.visible and guia._aviso_titulo.text.contains("derribado"), 8.0),
@@ -162,12 +162,12 @@ func _ayuda_y_wiki() -> void:
 	comprueba("al volver a abrir en el mismo sitio, sigue en el tema que dejó", ayuda._en("@HITOS"))
 
 	print("--- La wiki: buscar el más cercano ---")
-	ayuda.abre_wiki("Veldspar")
-	comprueba("la ficha de Veldspar tiene el botón de buscar", ayuda._texto.get_parsed_text().contains("Buscar el más cercano"))
+	ayuda.abre_wiki("Feldespato")
+	comprueba("la ficha de Feldespato tiene el botón de buscar", ayuda._texto.get_parsed_text().contains("Buscar el más cercano"))
 	await _foto("4_wiki_buscar")
-	ayuda._al_pulsar_enlace("b:Veldspar")
+	ayuda._al_pulsar_enlace("b:Feldespato")
 	comprueba("al pulsarlo se cierra la ayuda", not ayuda.abierta())
-	comprueba("y el casco recibe el rumbo", await _espera(func(): return str(_main.ruta_id) == "material:Veldspar" and _main.ruta_pos != Vector3.INF, 8.0),
+	comprueba("y el casco recibe el rumbo", await _espera(func(): return str(_main.ruta_id) == "material:Feldespato" and _main.ruta_pos != Vector3.INF, 8.0),
 		str(_main.ruta_nombre))
 	comprueba("con un aviso de a dónde va", await _espera(func(): return guia._aviso.visible and guia._aviso_titulo.text.contains("Rumbo a"), 6.0),
 		guia._aviso_titulo.text)

@@ -92,7 +92,7 @@ func _initialize() -> void:
 	print("")
 	print("--- Un servidor viejo no rompe nada ---")
 	var antiguo := {
-		"id": "antiguo", "tipo": "escasez", "recurso": "Pyroxeres",
+		"id": "antiguo", "tipo": "escasez", "recurso": "Piroxeno",
 		"ciudad": "Puerto Delta", "x": 0.0, "y": 0.0, "z": 0.0,
 		"hasta": Time.get_unix_time_from_system() * 1000.0 + 600000.0,
 	}

@@ -56,10 +56,10 @@ const PRODUCTOS = {
     // ningun contrato: es del piloto, que la vende cuando y donde quiera o la
     // guarda en casa. `mineral` es el nombre del ore en economy.js; el valor
     // NO se fija aqui sino al venderla, con los precios de ese momento.
-    ref_veldspar: { nombre: 'Veldspar refinado', categoria: 'mineral', tallas: ['M'], mineral: 'Veldspar', kg: 96 },
-    ref_scordite: { nombre: 'Scordite refinado', categoria: 'mineral', tallas: ['M'], mineral: 'Scordite', kg: 104 },
+    ref_feldespato: { nombre: 'Feldespato refinado', categoria: 'mineral', tallas: ['M'], mineral: 'Feldespato', kg: 96 },
+    ref_corindon: { nombre: 'Corindón refinado', categoria: 'mineral', tallas: ['M'], mineral: 'Corindón', kg: 104 },
     ref_agua_pesada: { nombre: 'Agua Pesada refinada', categoria: 'mineral', tallas: ['M'], mineral: 'Agua Pesada', kg: 88 },
-    ref_pyroxeres: { nombre: 'Pyroxeres refinado', categoria: 'mineral', tallas: ['M'], mineral: 'Pyroxeres', kg: 118 },
+    ref_piroxeno: { nombre: 'Piroxeno refinado', categoria: 'mineral', tallas: ['M'], mineral: 'Piroxeno', kg: 118 },
     ref_salmuera: { nombre: 'Sales de litio', categoria: 'mineral', tallas: ['M'], mineral: 'Salmuera', kg: 84 },
     ref_cristal_abisal: { nombre: 'Cristal Abisal tallado', categoria: 'mineral', tallas: ['M'], mineral: 'Cristal Abisal', kg: 110 },
     ref_clatrato: { nombre: 'Clatrato estabilizado', categoria: 'mineral', tallas: ['M'], mineral: 'Clatrato de Gas', kg: 92 },

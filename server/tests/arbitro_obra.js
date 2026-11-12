@@ -73,7 +73,7 @@ const total = (m) => Object.values(m || {}).reduce((a, b) => a + (b || 0), 0);
 const clon = (o) => JSON.parse(JSON.stringify(o));
 
 const CAT = Obra.catalogoParaCliente();
-const RICO = { Veldspar: 400, Scordite: 200, Pyroxeres: 300, 'Cristal Abisal': 120, 'Sardina Estelar': 200 };
+const RICO = { Feldespato: 400, Corindón: 200, Piroxeno: 300, 'Cristal Abisal': 120, 'Sardina Estelar': 200 };
 
 function casa(estilo = 'obra', almacen = RICO) {
     return { id: 'casa_arb', ownerToken: 'tok_d', ownerName: 'Dueno', planetId: 'p', nx: 0, ny: 1, nz: 0,
@@ -218,7 +218,7 @@ console.log('=== ENTRADAS HOSTILES ===');
     comprueba('hostil', 'un piso de mueble con basura ni revienta ni se guarda raro', lanz3 === 0 && rarosOk === 0, lanz3 + ' / ' + rarosOk);
     {
         // El giro de la rejilla: basura, sin ser el dueño, y un giro que lo dejaria todo fuera.
-        const c = casa('obra', { Veldspar: 1e6, Pyroxeres: 1e6, 'Cristal Abisal': 1e6, 'Sardina Estelar': 1e6 });
+        const c = casa('obra', { Feldespato: 1e6, Piroxeno: 1e6, 'Cristal Abisal': 1e6, 'Sardina Estelar': 1e6 });
         for (const g of RAROS) Obra.giraRejilla(c, dueno(), g);
         comprueba('hostil', 'el giro de rejilla con basura queda en un numero', c.rejilla === undefined || Number.isFinite(c.rejilla), String(c.rejilla));
         comprueba('hostil', 'solo el dueño gira la rejilla', !Obra.giraRejilla(c, { token: 'otro' }, 1).ok);
@@ -245,7 +245,7 @@ console.log('=== INVARIANTES ===');
     const MUEBLES = Deco.catalogoParaCliente().filter((e) => e.ambito !== 'nave').map((e) => e.id);
     for (let s = 0; s < SEMILLAS; s++) {
         const rnd = mulberry32(100 + s);
-        const c = casa(s % 3 === 0 ? 'basica' : 'obra', { Veldspar: 1e6, Pyroxeres: 1e6, 'Cristal Abisal': 1e6, 'Sardina Estelar': 1e6 });
+        const c = casa(s % 3 === 0 ? 'basica' : 'obra', { Feldespato: 1e6, Piroxeno: 1e6, 'Cristal Abisal': 1e6, 'Sardina Estelar': 1e6 });
         // Con su contador, como si la hubiera puesto Deco.coloca: si no, el primer mueble
         // que se pusiera despues tambien se llamaria d1.
         if (s % 2 === 0) { c.objetos.push({ id: 'd1', tipo: 'fuente', x: 12, z: 6, giro: 0.4, y: 0, sobre: '' }); c.seqDeco = 1; }
@@ -285,7 +285,7 @@ console.log('=== INVARIANTES ===');
     comprueba('invariantes', 'el azar llega a amueblar pisos de arriba', mueblesArriba > 0, String(mueblesArriba));
 
     // El maximo de piezas se respeta aunque se insista.
-    const c = casa('obra', { Veldspar: 1e7 });
+    const c = casa('obra', { Feldespato: 1e7 });
     const max = Ajustes.valor('obra_max_piezas');
     let n = 0;
     for (let i = -5; i <= 5 && n < max + 50; i++) for (let j = -5; j <= 5; j++) for (let p = 0; p < 3; p++) {
@@ -304,7 +304,7 @@ console.log('');
 console.log('=== CONSERVACION ===');
 {
     // Poner y quitar en bucle: el total solo baja.
-    const c = casa('obra', { Veldspar: 500, 'Cristal Abisal': 100 });
+    const c = casa('obra', { Feldespato: 500, 'Cristal Abisal': 100 });
     Almacen.lotesDe(c);
     let sube = 0;
     let t0 = total(c.almacen);
@@ -322,24 +322,24 @@ console.log('=== CONSERVACION ===');
 
     // Lo devuelto es del lote que se pago: no se lava calidad.
     const c2 = casa('obra', {});
-    c2.almacen = { Veldspar: 12 };
-    c2.lotes = { Veldspar: { COMUN: 12 } };
+    c2.almacen = { Feldespato: 12 };
+    c2.lotes = { Feldespato: { COMUN: 12 } };
     const r = Obra.coloca(c2, dueno(), { tipo: 'suelo', acabado: 'piedra', i: 0, j: 0, p: 0 });
     const lotes = (r.pieza && r.pieza.mat || []).map((m) => m.id);
     Obra.quita(c2, r.pieza.id);
-    comprueba('conservacion', 'lo devuelto vuelve al mismo lote', Object.keys(c2.lotes.Veldspar || {}).every((id) => lotes.includes(id)),
+    comprueba('conservacion', 'lo devuelto vuelve al mismo lote', Object.keys(c2.lotes.Feldespato || {}).every((id) => lotes.includes(id)),
         JSON.stringify(c2.lotes));
 
     // El almacen lleno no desborda al devolver.
-    const c3 = casa('obra', { Veldspar: 100 });
+    const c3 = casa('obra', { Feldespato: 100 });
     const r3 = Obra.coloca(c3, dueno(), { tipo: 'pared', acabado: 'piedra', i: 0, j: 0, lado: 'x', p: 0 });
-    c3.almacen.Veldspar = Almacen.capacidad(c3);
+    c3.almacen.Feldespato = Almacen.capacidad(c3);
     Obra.quita(c3, r3.pieza.id);
     comprueba('conservacion', 'devolver no pasa de la capacidad del almacen', Almacen.total(c3) <= Almacen.capacidad(c3),
         Almacen.total(c3) + ' / ' + Almacen.capacidad(c3));
 
     // Desmontar todo tampoco crea nada.
-    const c4 = casa('obra', { Veldspar: 1000, 'Cristal Abisal': 100, Pyroxeres: 300 });
+    const c4 = casa('obra', { Feldespato: 1000, 'Cristal Abisal': 100, Piroxeno: 300 });
     const r4 = mulberry32(9);
     for (let k = 0; k < 400; k++) Obra.coloca(c4, dueno(), propuesta(r4));
     const antes = total(c4.almacen) + c4.piezas.reduce((s, p) => s + (p.mat || []).reduce((a, m) => a + m.n, 0), 0);
@@ -347,14 +347,14 @@ console.log('=== CONSERVACION ===');
     comprueba('conservacion', 'desmontar todo devuelve como mucho lo pagado', total(c4.almacen) <= antes, total(c4.almacen) + ' <= ' + antes);
 
     // El invitado paga con su bodega, y no puede vaciar la del dueño.
-    const c5 = casa('obra', { Veldspar: 300 });
+    const c5 = casa('obra', { Feldespato: 300 });
     c5.llaves = [{ token: 'tok_i', nombre: 'Invitado' }];
-    const inv = { token: 'tok_i', name: 'Invitado', cargoHold: { Veldspar: 7 }, isOnFoot: true };
-    const a5 = c5.almacen.Veldspar;
+    const inv = { token: 'tok_i', name: 'Invitado', cargoHold: { Feldespato: 7 }, isOnFoot: true };
+    const a5 = c5.almacen.Feldespato;
     const p5 = Obra.coloca(c5, inv, { tipo: 'suelo', acabado: 'piedra', i: 0, j: 0, p: 0 });
     const p6 = Obra.coloca(c5, inv, { tipo: 'suelo', acabado: 'piedra', i: 1, j: 0, p: 0 });
     comprueba('conservacion', 'el invitado paga con su bodega y nunca con el almacen ajeno',
-        p5.ok && !p6.ok && c5.almacen.Veldspar === a5 && inv.cargoHold.Veldspar === 1, JSON.stringify({ alm: c5.almacen.Veldspar, bodega: inv.cargoHold }));
+        p5.ok && !p6.ok && c5.almacen.Feldespato === a5 && inv.cargoHold.Feldespato === 1, JSON.stringify({ alm: c5.almacen.Feldespato, bodega: inv.cargoHold }));
 }
 
 // ------------------------------------------------------------
@@ -364,7 +364,7 @@ console.log('');
 console.log('=== PERMISOS ===');
 {
     const c = casa();
-    const extrano = { token: 'tok_x', name: 'X', cargoHold: { Veldspar: 100 }, isOnFoot: true };
+    const extrano = { token: 'tok_x', name: 'X', cargoHold: { Feldespato: 100 }, isOnFoot: true };
     comprueba('permisos', 'un extraño no construye', !Obra.puedeConstruir(extrano, c, {}).ok);
     comprueba('permisos', 'sin sesion no construye', !Obra.puedeConstruir({ token: '' }, c, {}).ok && !Obra.puedeConstruir(null, c, {}).ok);
     comprueba('permisos', 'un extraño no da llaves', !Obra.daLlaves(c, extrano, [{ token: 'tok_x', nombre: 'X' }]).ok && c.llaves.length === 0);
@@ -396,7 +396,7 @@ console.log('=== PERMISOS ===');
 console.log('');
 console.log('=== MUEBLES Y OBRA ===');
 {
-    const rico = { Veldspar: 1e5, 'Cristal Abisal': 1e3 };
+    const rico = { Feldespato: 1e5, 'Cristal Abisal': 1e3 };
     // Una pared levantada en el jardin de una casa hecha.
     const c = casa('basica', rico);
     const pared = Obra.coloca(c, dueno(), { tipo: 'pared', acabado: 'piedra', i: 3, j: 2, lado: 'z', p: 0 });
@@ -446,7 +446,7 @@ console.log('=== MUEBLES Y OBRA ===');
 console.log('');
 console.log('=== COSTE ===');
 {
-    const c = casa('obra', { Veldspar: 1e7, Pyroxeres: 1e6, 'Cristal Abisal': 1e6, 'Sardina Estelar': 1e6 });
+    const c = casa('obra', { Feldespato: 1e7, Piroxeno: 1e6, 'Cristal Abisal': 1e6, 'Sardina Estelar': 1e6 });
     const rnd = mulberry32(3);
     let guardo = 0;
     const guardaReal = Viviendas.guarda;

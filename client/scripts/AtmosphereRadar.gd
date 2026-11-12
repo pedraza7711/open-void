@@ -39,8 +39,8 @@ const ZONA_FUEGO := 3200.0
 const COLOR_OBJETIVO := Color(0.35, 1.0, 0.45, 1.0)
 const COLOR_TEXTO := Color(0.75, 0.95, 0.92, 0.95)
 const COLOR_YACIMIENTO := {
-	"Veldspar": Color(1.0, 0.72, 0.25), "Scordite": Color(0.35, 0.85, 1.0),
-	"Pyroxeres": Color(0.85, 0.4, 1.0), "Agua Pesada": Color(0.5, 0.8, 1.0),
+	"Feldespato": Color(1.0, 0.72, 0.25), "Corindón": Color(0.35, 0.85, 1.0),
+	"Piroxeno": Color(0.85, 0.4, 1.0), "Agua Pesada": Color(0.5, 0.8, 1.0),
 	"Salmuera": Color(1.0, 0.72, 0.86), "Cristal Abisal": Color(0.3, 1.0, 0.72),
 	"Clatrato de Gas": Color(1.0, 0.52, 0.28),
 }

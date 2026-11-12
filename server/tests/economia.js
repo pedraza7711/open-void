@@ -96,7 +96,7 @@ console.log('--- Valoracion de bodega ---');
 // en ningun otro sitio. Es la propiedad que de verdad importa.
 //
 // Ojo: con bodegas MIXTAS no se cumple, y no debe cumplirse. 100 de
-// Veldspar mas 40 de Pyroxeres valen 2800 tanto en refineria como en
+// Feldespato mas 40 de Piroxeno valen 2800 tanto en refineria como en
 // astillero. Es un punto de equilibrio real, y que existan es lo que
 // hace que la decision sea interesante en vez de automatica. La primera
 // version de este banco daba ese empate por fallo.
@@ -112,12 +112,12 @@ for (const ore of E.ORE_TYPES) {
         mejorRol === mejorDe[ore].rol && empatados === 1);
 }
 
-const bodega = { 'Veldspar': 100, 'Pyroxeres': 40 };
-console.log('  equilibrio, 100 Veldspar + 40 Pyroxeres:  refineria '
+const bodega = { 'Feldespato': 100, 'Piroxeno': 40 };
+console.log('  equilibrio, 100 Feldespato + 40 Piroxeno:  refineria '
     + E.valueOfCargo('refineria', bodega).total
     + '   astillero ' + E.valueOfCargo('astillero', bodega).total);
 comprueba('un mineral con cantidad cero no aporta',
-    E.valueOfCargo('puerto', { 'Veldspar': 0 }).total === 0);
+    E.valueOfCargo('puerto', { 'Feldespato': 0 }).total === 0);
 
 console.log('\n--- Reparacion ---');
 const naveRota = { maxArmor: 100, armor: 40, maxHull: 100, hull: 75 };
@@ -147,29 +147,29 @@ function naveDePrueba(extra) {
     return Object.assign({
         maxArmor: 100, armor: 100, maxHull: 100, hull: 100,
         cargoCapacity: 500, cargoUpgrades: 0, credits: 0,
-        cargoHold: { 'Veldspar': 0, 'Scordite': 0, 'Agua Pesada': 0, 'Pyroxeres': 0 },
+        cargoHold: { 'Feldespato': 0, 'Corindón': 0, 'Agua Pesada': 0, 'Piroxeno': 0 },
     }, extra || {});
 }
 
-let n = naveDePrueba({ cargoHold: { 'Veldspar': 100, 'Pyroxeres': 20, 'Scordite': 0, 'Agua Pesada': 0 } });
+let n = naveDePrueba({ cargoHold: { 'Feldespato': 100, 'Piroxeno': 20, 'Corindón': 0, 'Agua Pesada': 0 } });
 let r = E.applySale(n, 'refineria', null);
 comprueba('vender la bodega entera paga y la vacia',
     // Sin lotes, todo es del lote comun (pureza 300): la ciudad paga 0,88.
-    r.ok && n.credits === Math.round(100 * E.priceFor('refineria', 'Veldspar') * 0.88)
-                        + Math.round(20 * E.priceFor('refineria', 'Pyroxeres') * 0.88)
-        && n.cargoHold['Veldspar'] === 0 && n.cargoHold['Pyroxeres'] === 0,
+    r.ok && n.credits === Math.round(100 * E.priceFor('refineria', 'Feldespato') * 0.88)
+                        + Math.round(20 * E.priceFor('refineria', 'Piroxeno') * 0.88)
+        && n.cargoHold['Feldespato'] === 0 && n.cargoHold['Piroxeno'] === 0,
     'creditos ' + n.credits);
 
-n = naveDePrueba({ cargoHold: { 'Veldspar': 100, 'Pyroxeres': 20, 'Scordite': 0, 'Agua Pesada': 0 } });
-r = E.applySale(n, 'astillero', 'Pyroxeres');
+n = naveDePrueba({ cargoHold: { 'Feldespato': 100, 'Piroxeno': 20, 'Corindón': 0, 'Agua Pesada': 0 } });
+r = E.applySale(n, 'astillero', 'Piroxeno');
 comprueba('vender un solo mineral deja el resto en la bodega',
-    r.ok && n.cargoHold['Pyroxeres'] === 0 && n.cargoHold['Veldspar'] === 100);
+    r.ok && n.cargoHold['Piroxeno'] === 0 && n.cargoHold['Feldespato'] === 100);
 
 n = naveDePrueba();
 r = E.applySale(n, 'puerto', null);
 comprueba('con la bodega vacia no se cobra nada', !r.ok && n.credits === 0);
 
-n = naveDePrueba({ cargoHold: { 'Veldspar': 50, 'Scordite': 0, 'Agua Pesada': 0, 'Pyroxeres': 0 } });
+n = naveDePrueba({ cargoHold: { 'Feldespato': 50, 'Corindón': 0, 'Agua Pesada': 0, 'Piroxeno': 0 } });
 E.applySale(n, 'refineria', null);
 const trasPrimera = n.credits;
 E.applySale(n, 'refineria', null);
@@ -202,10 +202,10 @@ comprueba('pasado el tope, la cuarta se rechaza', !r.ok);
 
 // El bucle entero: bodega llena del mineral bueno -> vender donde toca ->
 // poder pagar una mejora. Si esto no cierra, el bucle no engancha.
-n = naveDePrueba({ cargoHold: { 'Pyroxeres': 500, 'Veldspar': 0, 'Scordite': 0, 'Agua Pesada': 0 } });
+n = naveDePrueba({ cargoHold: { 'Piroxeno': 500, 'Feldespato': 0, 'Corindón': 0, 'Agua Pesada': 0 } });
 const enElSitioMalo = E.valueOfCargo('avanzada', n.cargoHold).total;
 E.applySale(n, 'astillero', null);
-console.log('  500 de Pyroxeres:  en una avanzada ' + enElSitioMalo
+console.log('  500 de Piroxeno:  en una avanzada ' + enElSitioMalo
     + ', en el astillero ' + n.credits
     + '   (+' + Math.round((n.credits / enElSitioMalo - 1) * 100) + '%)');
 comprueba('una bodega llena del mineral bueno paga una ampliacion',

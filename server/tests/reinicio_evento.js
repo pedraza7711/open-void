@@ -58,7 +58,7 @@ const r = Eventos.valida({
     tipo: 'descubrimiento',
     sistema: MUNDO.INICIO, planetaId: MUNDO.PRINCIPAL.id,
     ciudadId: 'banco_sin_ciudad', ciudadNombre: 'Ciudad del banco',
-    recurso: 'Pyroxeres',
+    recurso: 'Piroxeno',
     x: 1200, y: 60, z: 900,
     cuantos: 2, mena: 40, impacto: -0.5, semilla: 8181,
     inicio: ahora - 60 * 1000,

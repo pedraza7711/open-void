@@ -3,14 +3,14 @@ extends SceneTree
 # LA REFINERIA DE A BORDO EN EL JUEGO REAL (lado cliente)
 #
 #     NAVES_REFINADO_S=6 NAVES_ENFRIADO_S=3 NAVES_RECALENTAR_S=4 NAVES_PURGA_S=3 \
-#         BODEGA='{"Veldspar":12,"Pyroxeres":6}' SCRIPT=refineria_juego_real \
+#         BODEGA='{"Feldespato":12,"Piroxeno":6}' SCRIPT=refineria_juego_real \
 #         VENTANA=1 FOTOS=<dir> node server/tests/carga_cliente_real.js
 #
 # Main.tscn de verdad, con la Freelancer en el aire sobre un puesto y la
 # bodega de mineral sembrada:
 #   - el boton "⚙ Refinar" del panel de la bodega esta (atajo);
 #   - dentro de la nave, la PALANCA de la maquina refina: baja, las luces
-#     de la bodega parpadean y el mineral (12 Veldspar + 6 Pyroxeres son
+#     de la bodega parpadean y el mineral (12 Feldespato + 6 Piroxeno son
 #     tres cajas; quedan 2 y 1 en bruto) cae por el cristal del conducto;
 #   - se ven las fases: triturado (polvo, temblor de camara), fundido
 #     (chispas, aire que tiembla), y la caja sale AL ROJO: no se coge hasta
@@ -160,7 +160,7 @@ func _arranca() -> void:
 		_fin()
 		return
 	comprueba("la Freelancer trae refineria (bodegas.json)", _red.carga_de_interior("scout").has("refineria"))
-	await _espera(func(): return int(_main.ultimo_cargo_hold.get("Veldspar", 0)) == 12, 5.0)
+	await _espera(func(): return int(_main.ultimo_cargo_hold.get("Feldespato", 0)) == 12, 5.0)
 	var boton: Button = _main.get("_refinar_boton")
 	comprueba("hay boton Refinar en el panel (atajo) y se puede pulsar", boton != null and not boton.disabled, str(_main.ultimo_cargo_hold))
 
@@ -193,9 +193,9 @@ func _arranca() -> void:
 	comprueba("la palanca baja", await _espera(func(): return bool(_ve()["palanca_abajo"]), 2.0))
 	comprueba("las luces de la bodega parpadean", _hangar().luces_bodega_parpadeando())
 	comprueba("el mineral cae por el conducto", int(_ve()["piedras"]) > 0, str(_ve()["piedras"]))
-	await _espera(func(): return int(_main.ultimo_cargo_hold.get("Veldspar", 0)) == 2, 3.0)
-	comprueba("el mineral sale de la bodega en el acto", int(_main.ultimo_cargo_hold.get("Veldspar", -1)) == 2
-		and int(_main.ultimo_cargo_hold.get("Pyroxeres", -1)) == 1, str(_main.ultimo_cargo_hold))
+	await _espera(func(): return int(_main.ultimo_cargo_hold.get("Feldespato", 0)) == 2, 3.0)
+	comprueba("el mineral sale de la bodega en el acto", int(_main.ultimo_cargo_hold.get("Feldespato", -1)) == 2
+		and int(_main.ultimo_cargo_hold.get("Piroxeno", -1)) == 1, str(_main.ultimo_cargo_hold))
 	await _foto("refineria_palanca_abajo")
 	# El cristal del conducto, desde abajo.
 	await _apunta(Vector3(2.2, 0.1, -0.7), Vector3(1.7, 3.4, 2.5))
@@ -239,7 +239,7 @@ func _arranca() -> void:
 	comprueba("sale al rojo", await _espera(func(): return bool(_ve()["al_rojo"]), 2.0))
 	var primera: Dictionary = _en_bandeja()[0] if hay else {}
 	var id := str(primera.get("id", ""))
-	comprueba("es de Veldspar refinado", str(primera.get("mineral", "")) == "Veldspar", str(primera.get("nombre", "")))
+	comprueba("es de Feldespato refinado", str(primera.get("mineral", "")) == "Feldespato", str(primera.get("nombre", "")))
 	var vista: Node3D = bod._cajas[id]["vista"] if bod._cajas.has(id) else null
 	comprueba("lleva el logo", vista != null and vista.find_children("Logo*", "", true, false).size() == 5)
 	_mira(Vector3(4.2, 0.1, 2.15), Vector3(3.08, 0.2, 2.15), -40.0)

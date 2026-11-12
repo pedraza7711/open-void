@@ -65,21 +65,21 @@ Buzon.guardaCatalogo(catalogo);
 // El plan que devolveria la IA para "piratas atacan el astillero".
 const PLAN = {
     titulo: 'Asalto al astillero',
-    resumen: 'Una banda pirata ataca el Astillero Gamma; el combate corta la llegada de Pyroxeres.',
+    resumen: 'Una banda pirata ataca el Astillero Gamma; el combate corta la llegada de Piroxeno.',
     limitaciones: ['El juego no puede destruir el astillero: se representa con la batalla y la escasez.'],
     eventos: [
         {
-            clave: 'ataque', tipo: 'batalla', ciudadId: 'c_ast', recurso: 'Pyroxeres',
+            clave: 'ataque', tipo: 'batalla', ciudadId: 'c_ast', recurso: 'Piroxeno',
             minutosDesdeInicio: 0, duracionMin: 0, recuperacionMin: 0,
             cuantos: 8, mena: 0, volumen: 0, impacto: 0, faccionA: 'guardia', faccionB: 'pirata', bandoA: 4,
             titulo: 'Piratas sobre el astillero', texto: 'Una banda pirata abre fuego sobre el Astillero Gamma. La Guardia responde.',
             porque: 'Es el suceso de la idea.',
         },
         {
-            clave: 'escasez_pyro', tipo: 'escasez', ciudadId: 'c_ast', recurso: 'Pyroxeres',
+            clave: 'escasez_pyro', tipo: 'escasez', ciudadId: 'c_ast', recurso: 'Piroxeno',
             minutosDesdeInicio: 15, duracionMin: 120, recuperacionMin: 0,
             cuantos: 0, mena: 0, volumen: 650, impacto: 0.45, faccionA: '', faccionB: '', bandoA: 0,
-            titulo: 'Falta Pyroxeres', texto: 'Con el combate encima, los cargueros no llegan: el Astillero Gamma paga el Pyroxeres muy por encima de lo normal.',
+            titulo: 'Falta Piroxeno', texto: 'Con el combate encima, los cargueros no llegan: el Astillero Gamma paga el Piroxeno muy por encima de lo normal.',
             porque: 'Consecuencia de la batalla: la ruta de cargueros está cortada.',
         },
     ],
@@ -199,7 +199,7 @@ function respuestaApi(extra) {
 async function pruebaIA() {
     console.log('');
     console.log('--- La llamada a la IA ---');
-    const cola = { programados: [], enCurso: [{ tipo: 'escasez', recurso: 'Veldspar', ciudad: 'Puerto Delta', inicio: AHORA - MIN, finEfecto: AHORA + 60 * MIN }] };
+    const cola = { programados: [], enCurso: [{ tipo: 'escasez', recurso: 'Feldespato', ciudad: 'Puerto Delta', inicio: AHORA - MIN, finEfecto: AHORA + 60 * MIN }] };
 
     const c = falso(respuestaApi());
     const r = await IA.generaPlan({ idea: 'Piratas atacan el astillero', catalogo, cola, ahora: AHORA, cliente: c });
@@ -213,7 +213,7 @@ async function pruebaIA() {
     comprueba('con las instrucciones en cache', p.system && p.system[0].cache_control && p.system[0].cache_control.type === 'ephemeral');
     comprueba('sin parametros que este modelo rechaza', p.temperature === undefined && !(p.thinking && p.thinking.budget_tokens));
     const mensaje = p.messages && p.messages[0].content;
-    comprueba('y le cuenta lo que ya esta pasando en el mundo', /escasez de Veldspar en Puerto Delta/.test(mensaje), '');
+    comprueba('y le cuenta lo que ya esta pasando en el mundo', /escasez de Feldespato en Puerto Delta/.test(mensaje), '');
     // El formato viaja por la red: la funcion `parse` no puede formar parte
     // de lo que se manda, y JSON.stringify la quita.
     comprueba('lo que se manda es JSON puro', !JSON.stringify(p).includes('"parse"'));

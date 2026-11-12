@@ -41,7 +41,7 @@ node tests/contenido_superficie.js
 ## 🛰️ Mando de eventos (app de administración)
 
 Una app **separada del juego** para programar sucesos del mundo. Escribes una idea general
-("una banda pirata ataca el astillero y deja de llegar Pyroxeres") y la IA la desarrolla en
+("una banda pirata ataca el astillero y deja de llegar Piroxeno") y la IA la desarrolla en
 un plan: eventos concretos en una línea de tiempo, con sus textos, números y el porqué de
 cada uno. Lo revisas, lo editas y lo mandas. El juego lo activa **a su hora**.
 

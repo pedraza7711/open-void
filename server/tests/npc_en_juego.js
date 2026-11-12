@@ -64,7 +64,7 @@ const r = Eventos.valida({
     planetaId: MUNDO.PRINCIPAL.id,
     ciudadId: 'banco_sin_ciudad',
     ciudadNombre: 'Ciudad del banco',
-    recurso: 'Pyroxeres',
+    recurso: 'Piroxeno',
     // Cerca del sitio donde entra un jugador nuevo, para que el viaje del
     // banco sea corto. Donde caiga da igual: lo que se mide es el
     // cableado, no la geografia.
@@ -73,7 +73,7 @@ const r = Eventos.valida({
     inicio: ahora - 60 * 1000,
     duracionEfectoMs: 2 * 60 * 60 * 1000,
     duracionRecuperacionMs: 60 * 60 * 1000,
-    texto: 'Veta de Pyroxeres del banco de NPC.',
+    texto: 'Veta de Piroxeno del banco de NPC.',
 }, ahora);
 if (!r.ok) { console.log('el evento no valida: ' + r.razon); restaura(); process.exit(2); }
 fs.writeFileSync(COLA, JSON.stringify({ version: 1, eventos: [r.evento] }, null, 1));

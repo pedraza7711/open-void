@@ -472,7 +472,7 @@ function arranca() {
                                     if (!Number.isFinite(extractAmount)) extractAmount = 0;
                                     asteroid.oreAmount -= extractAmount;
                                 
-                                    const ore = asteroid.oreType || 'Veldspar';
+                                    const ore = asteroid.oreType || 'Feldespato';
                                     ship.cargoHold[ore] = (ship.cargoHold[ore] || 0) + extractAmount;
                                     if (extractAmount > 0) Novato.hito(ship, 'primer_mineral');
                                     // De que lote es (lotes.js): todo un cinturon de
@@ -558,15 +558,15 @@ function arranca() {
 
                             // Item 14.3: sin catch-all. Oceano, Mar de Lava y
                             // encima de una ciudad no encajan en ningun bioma
-                            // de roca -antes caian en el Veldspar por defecto
+                            // de roca -antes caian en el Feldespato por defecto
                             // de aqui abajo, y medio planeta daba mineral sin
                             // querer-. Sin veta, no hay nada que picar.
                             let ore = null;
                             if (ship.comarcaOre) ore = ship.comarcaOre;
-                            else if (ship.currentBiome.includes("Volcánico")) ore = "Pyroxeres";
+                            else if (ship.currentBiome.includes("Volcánico")) ore = "Piroxeno";
                             else if (ship.currentBiome.includes("Glacial")) ore = "Agua Pesada";
-                            else if (ship.currentBiome.includes("Desértico")) ore = "Scordite";
-                            else if (ship.currentBiome.includes("Montañoso")) ore = "Veldspar";
+                            else if (ship.currentBiome.includes("Desértico")) ore = "Corindón";
+                            else if (ship.currentBiome.includes("Montañoso")) ore = "Feldespato";
 
                             // Comprobar si se encuentra posado sobre un
                             // Yacimiento Concentrado de Alta Riqueza. Va ANTES
@@ -1373,11 +1373,11 @@ function arranca() {
                         } else if (latitude > 0.70) {
                             ship.currentBiome = "Glacial (Casquete Polar)";
                         } else if (elevNorm > 0.62) {
-                            ship.currentBiome = "Montañoso (Basalto/Veldspar)";
+                            ship.currentBiome = "Montañoso (Basalto/Feldespato)";
                         } else if (elevNorm < 0.18) {
                             ship.currentBiome = "Volcánico (Cuenca de Lava)";
                         } else {
-                            ship.currentBiome = "Desértico (Mesetas/Scordite)";
+                            ship.currentBiome = "Desértico (Mesetas/Corindón)";
                         }
                         // La comarca de tierra firme (comarcas.js, la misma cuenta que
                         // pinta el cliente): da nombre al sitio y, si es de roca

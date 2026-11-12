@@ -9,7 +9,7 @@
  *    - Cada evento salia suelto. Una batalla no tenia consecuencias y una
  *      escasez no tenia causa: el mundo era una lista de sucesos, no una
  *      historia.
- *    - Sin memoria. Nada impedia tres escaseces de Veldspar seguidas en la
+ *    - Sin memoria. Nada impedia tres escaseces de Feldespato seguidas en la
  *      misma refineria, y en un dia salian decenas de eventos casi iguales.
  *    - Un solo texto por tipo. La quinta patrulla pirata decia exactamente
  *      lo mismo que la primera.

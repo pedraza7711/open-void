@@ -53,7 +53,7 @@ const r = Eventos.valida({
     id: 'ev_restos_banco',
     tipo: 'batalla', sistema: MUNDO.INICIO, planetaId: MUNDO.PRINCIPAL.id,
     ciudadId: 'banco_sin_ciudad', ciudadNombre: 'Ciudad del banco',
-    recurso: 'Pyroxeres',
+    recurso: 'Piroxeno',
     // Lejos de verdad del planeta (radio del planeta + atmosfera): la primera
     // version de este banco lo ponia a ~7700 del origen -apenas por
     // encima de la superficie-, y la ruta de curvatura en linea recta
@@ -194,8 +194,8 @@ async function main() {
             if (!Number.isFinite(cantidad)) corrupto.push(mineral + '=' + cantidad);
         }
         comprueba('la bodega no tiene ningun valor no numerico', corrupto.length === 0, corrupto.join(', '));
-        comprueba('y se ve algo de Pyroxeres de verdad extraido',
-            Number(miaAhora.cargoHold && miaAhora.cargoHold.Pyroxeres) > 0,
+        comprueba('y se ve algo de Piroxeno de verdad extraido',
+            Number(miaAhora.cargoHold && miaAhora.cargoHold.Piroxeno) > 0,
             JSON.stringify(miaAhora.cargoHold));
     }
 

@@ -41,13 +41,13 @@ func _process(_d: float) -> bool:
 
 	if _paso == 3:
 		comprueba("sin noticias no hay panel", _n.en_pantalla() == "")
-		_n.anuncia("Veta abundante de Pyroxeres cerca de Refinería Beta.")
+		_n.anuncia("Veta abundante de Piroxeno cerca de Refinería Beta.")
 		_n.anuncia("Segunda noticia, que no puede perderse.")
 		return false
 
 	if _paso == 4:
 		var t: String = _n.en_pantalla()
-		comprueba("la primera se enseña", t.contains("Pyroxeres"), t)
+		comprueba("la primera se enseña", t.contains("Piroxeno"), t)
 		comprueba("y no la segunda todavia",
 			not t.contains("Segunda"), t)
 		# Se agota el tiempo de la primera a mano.
@@ -68,8 +68,8 @@ func _process(_d: float) -> bool:
 		# paso en que se llama a _process a mano sale transparente.
 		_n._cola.clear()
 		_n._queda = 0.0
-		_n.anuncia("Un prospector informa de una veta abundante de Pyroxeres "
-			+ "cerca de Refinería Beta. El precio del Pyroxeres se desploma en la zona.")
+		_n.anuncia("Un prospector informa de una veta abundante de Piroxeno "
+			+ "cerca de Refinería Beta. El precio del Piroxeno se desploma en la zona.")
 		return false
 
 	if _paso < 9:
@@ -90,7 +90,7 @@ func _process(_d: float) -> bool:
 		print("--- La lista de eventos abiertos ---")
 		# El titular pasa en dieciseis segundos; la lista se queda. Sin
 		# ella el evento existe solo en el instante en que se anuncia.
-		var lejos := {"tipo": "descubrimiento", "recurso": "Pyroxeres",
+		var lejos := {"tipo": "descubrimiento", "recurso": "Piroxeno",
 			"ciudad": "Refinería Beta", "x": 0.0, "y": 0.0, "z": 4000.0}
 		var cerca := {"tipo": "escasez", "recurso": "Agua Pesada",
 			"ciudad": "Puerto Delta", "x": 300.0, "y": 0.0, "z": 0.0}
@@ -127,7 +127,7 @@ func _process(_d: float) -> bool:
 		# bandos y dos fuerzas. La suma no dice nada -no distingue "van
 		# empatados" de "uno ya perdio"- asi que se enseñan los dos.
 		var combate := {
-			"id": "b1", "tipo": "batalla", "recurso": "Pyroxeres",
+			"id": "b1", "tipo": "batalla", "recurso": "Piroxeno",
 			"ciudad": "Astillero Gamma", "x": 0.0, "y": 0.0, "z": 3000.0,
 			"faccionA": "guardia", "faccionB": "pirata",
 			"fuerzaA": 2100, "fuerzaB": 1400, "restante": 3500,

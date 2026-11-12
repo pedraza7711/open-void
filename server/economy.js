@@ -27,18 +27,18 @@ const Sistemas = require('./sistemas_nave');
 // --- Minerales ---
 //
 // El precio base sigue a la rareza REAL en el mundo, no a un numero
-// inventado: Veldspar esta en la mitad de los asteroides y en el bioma
-// montanoso; Pyroxeres sale de un solo asteroide raro y del bioma
+// inventado: Feldespato esta en la mitad de los asteroides y en el bioma
+// montanoso; Piroxeno sale de un solo asteroide raro y del bioma
 // volcanico; Agua Pesada solo del bioma glacial, que ademas obliga a
 // aterrizar en el sitio mas incomodo del planeta.
 //
 // Los tres del mar (yacimientos.js, POR_PROFUNDIDAD) solo salen de
 // yacimientos marinos -no hay bioma que los de-, y cuanto mas hondo, mas
-// valen: la fosa esta lejos de la costa. Van antes del Pyroxeres para que
+// valen: la fosa esta lejos de la costa. Van antes del Piroxeno para que
 // el ultimo siga siendo el mas caro (tests/progresion.js cuenta con ello).
 const ORE_BASE_PRICE = {
-    'Veldspar': 8,
-    'Scordite': 14,
+    'Feldespato': 8,
+    'Corindón': 14,
     'Salmuera': 12,
     'Agua Pesada': 22,
     'Cristal Abisal': 24,
@@ -52,11 +52,11 @@ const ORE_BASE_PRICE = {
     // Los gaseosos (gas.js): se sorben de las nubes con el sifon. El
     // Hidrogeno sale arriba y vale poco; el Helio-3, por debajo de la
     // profundidad que aguanta una nave de serie, y ademas alarga el salto
-    // galactico (juego/salto.js). Antes del Pyroxeres, que sigue siendo el
+    // galactico (juego/salto.js). Antes del Piroxeno, que sigue siendo el
     // ultimo (tests/progresion.js).
     'Hidrógeno': 9,
     'Helio-3': 32,
-    'Pyroxeres': 35,
+    'Piroxeno': 35,
 };
 
 const ORE_TYPES = Object.keys(ORE_BASE_PRICE);
@@ -64,7 +64,7 @@ const ORE_TYPES = Object.keys(ORE_BASE_PRICE);
 // Lo que sale de la ROCA: asteroides y vetas de los eventos. Los del mar y
 // la pesca no: un "cinturon de Salmuera" o una "veta de Atun" no existen, y
 // los eventos y el director sortean el recurso de aqui por eso.
-const ROCA = ['Veldspar', 'Scordite', 'Agua Pesada', 'Pyroxeres'];
+const ROCA = ['Feldespato', 'Corindón', 'Agua Pesada', 'Piroxeno'];
 
 // Lo que se pesca. Va en la bodega y se vende como el mineral, pero no se
 // refina: no hay caja de "Atun prensado".
@@ -142,7 +142,7 @@ const CITY_ROLES = {
         // Tratamiento de mineral industrial a granel.
         blurb: 'Funde mineral común a granel. Repara barato y mejora láseres.',
         // La salmuera es materia prima de refineria: de ella sale el litio.
-        demand: { 'Veldspar': 1.7, 'Scordite': 1.7, 'Agua Pesada': 0.55,
+        demand: { 'Feldespato': 1.7, 'Corindón': 1.7, 'Agua Pesada': 0.55,
             'Salmuera': 1.7, 'Clatrato de Gas': 0.55,
             // Y comedores de turno: el bacalao, para las cuadrillas.
             'Bacalao Polar': 1.7, 'Sardina Estelar': 0.55, 'Calamar Abisal': 0.55,
@@ -164,7 +164,7 @@ const CITY_ROLES = {
         label: 'Astillero',
         blurb: 'Construye cascos. Compra mineral raro, amplía bodegas y monta motores.',
         // El cristal abisal va a las toberas y a los blindajes.
-        demand: { 'Pyroxeres': 1.7, 'Veldspar': 0.55,
+        demand: { 'Piroxeno': 1.7, 'Feldespato': 0.55,
             'Cristal Abisal': 1.7, 'Salmuera': 0.55,
             'Atún de Plata': 1.7, 'Bacalao Polar': 0.55,
             // El Helio-3 alimenta los motores de salto que montan: es SU
@@ -201,7 +201,7 @@ const CITY_ROLES = {
         label: 'Avanzada',
         blurb: 'Aislada y sedienta. Paga el Agua Pesada y el Clatrato como nadie y blinda naves.',
         // Y el clatrato es combustible a mano lejos de todo.
-        demand: { 'Agua Pesada': 1.7, 'Scordite': 0.55,
+        demand: { 'Agua Pesada': 1.7, 'Corindón': 0.55,
             'Clatrato de Gas': 1.7, 'Cristal Abisal': 0.55,
             // Lejos de todo, lo fresco se paga: sardina y calamar.
             'Sardina Estelar': 1.7, 'Calamar Abisal': 1.7, 'Atún de Plata': 0.55 },

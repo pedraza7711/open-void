@@ -20,10 +20,10 @@ K = 4                       # supermuestreo para que los bordes salgan suaves
 S = N * K
 
 MINERALES = {
-    "veldspar": ("VELD", (255, 176, 58)),
-    "scordite": ("SCOR", (60, 230, 190)),
+    "feldespato": ("FELD", (255, 176, 58)),
+    "corindon": ("CORI", (60, 230, 190)),
     "agua_pesada": ("AGUA", (90, 160, 255)),
-    "pyroxeres": ("PYRO", (205, 105, 255)),
+    "piroxeno": ("PIRO", (205, 105, 255)),
     # Los del mar (server/yacimientos.js, POR_PROFUNDIDAD).
     "salmuera": ("SALM", (255, 178, 214)),
     "cristal_abisal": ("CRIS", (66, 242, 173)),
@@ -47,14 +47,14 @@ def simbolo(d, id, c, cx, cy, u):
     """El dibujo de cada mineral, centrado en (cx, cy); u = unidad de tamaño."""
     claro = c + (255,)
     medio = oscuro(c, 0.62)
-    if id == "veldspar":
+    if id == "feldespato":
         # tres pepitas facetadas, como un monton de mineral
         for dx, dy, e in ((-0.55, 0.25, 0.8), (0.55, 0.25, 0.8), (0.0, -0.35, 1.0)):
             x, y = cx + dx * u, cy + dy * u
             w, h = 1.0 * u * e, 1.15 * u * e
             d.polygon(rombo(x, y, w, h), fill=claro)
             d.polygon([(x, y - h / 2), (x + w / 2, y), (x, y + h / 2), (x, y)], fill=medio)
-    elif id == "scordite":
+    elif id == "corindon":
         # dos prismas de cristal, uno alto y otro corto
         for dx, alto, ancho in ((-0.38, 2.0, 0.62), (0.42, 1.45, 0.55)):
             x = cx + dx * u
@@ -76,7 +76,7 @@ def simbolo(d, id, c, cx, cy, u):
             px, py = cx + ax * u, cy + ay * u
             d.ellipse([px - q, py - q, px + q, py + q], fill=claro)
             d.line([(px, py), (cx + ax * 0.5 * u, cy + (ay + 0.35) * u)], fill=claro, width=int(0.09 * u))
-    elif id == "pyroxeres":
+    elif id == "piroxeno":
         # piramide de cristal con destellos (el mineral raro)
         top = cy - 1.25 * u
         base = cy + 0.95 * u

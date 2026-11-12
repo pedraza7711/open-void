@@ -69,8 +69,8 @@ async function pide(c, msg, tipo) {
 const lee = (f) => JSON.parse(fs.readFileSync(path.join(DATOS, f), 'utf8'));
 const CASA = { id: 'casa_M', ownerName: 'Ebanista', ...parcelaCasa(0),
      seed: 1, nivel: 1, objetos: [],
-    almacen: { Scordite: 300, 'Cristal Abisal': 300, Veldspar: 300 },
-    lotes: { Scordite: { LBUENO: 300 }, 'Cristal Abisal': { LCRIS: 300 }, Veldspar: { LVELD: 300 } } };
+    almacen: { Corindón: 300, 'Cristal Abisal': 300, Feldespato: 300 },
+    lotes: { Corindón: { LBUENO: 300 }, 'Cristal Abisal': { LCRIS: 300 }, Feldespato: { LVELD: 300 } } };
 const BUENO = { pur: 880, dur: 900, con: 850, ene: 400, est: 850 };
 const lote = (id, clase) => ({ id, clase, sistema: MUNDO_CASAS.INICIO, nombre: id, attr: BUENO, excepcional: '',
     nace: Date.now() - 1e6, muere: Date.now() + 1e9, reservas: 9000, gastado: 0, descubridor: '' });
@@ -81,7 +81,7 @@ const lote = (id, clase) => ({ id, clase, sistema: MUNDO_CASAS.INICIO, nombre: i
     await espera(400); await mata();
 
     fs.writeFileSync(path.join(DATOS, 'lotes.json'), JSON.stringify({ version: 1, lotes: {
-        LBUENO: lote('LBUENO', 'Scordite'), LCRIS: lote('LCRIS', 'Cristal Abisal'), LVELD: lote('LVELD', 'Veldspar') } }));
+        LBUENO: lote('LBUENO', 'Corindón'), LCRIS: lote('LCRIS', 'Cristal Abisal'), LVELD: lote('LVELD', 'Feldespato') } }));
     const p = lee('players.json');
     const f = p.jugadores[token];
     f.shipModel = 'scout';

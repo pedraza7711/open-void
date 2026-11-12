@@ -25,7 +25,7 @@ var _PANEL: GDScript = null
 # Lo que manda el servidor para un piloto con el laser a 1 y la bodega a 2.
 # Copiado de la forma real de `cityModules`, no aproximado.
 const NAVE := {
-	"cargoHold": {"Veldspar": 8, "Pyroxeres": 4},
+	"cargoHold": {"Feldespato": 8, "Piroxeno": 4},
 	"cargoUsed": 300,
 	"cargoCapacity": 700,
 	"credits": 18215,
@@ -33,7 +33,7 @@ const NAVE := {
 	"hull": 100.0, "maxHull": 100.0,
 }
 
-const PRECIOS := {"Veldspar": 8, "Scordite": 14, "Agua Pesada": 20, "Pyroxeres": 60}
+const PRECIOS := {"Feldespato": 8, "Corindón": 14, "Agua Pesada": 20, "Piroxeno": 60}
 
 var _paso := 0
 var _tiros: Array = []

@@ -1574,12 +1574,12 @@ func _bodega(c: Rect2) -> void:
 	y += U(8)
 	var bodega: Dictionary = datos.get("bodega", {})
 	# Los del mar solo si se llevan: no caben siete filas fijas.
-	for par in [["Veldspar", AMBAR], ["Scordite", CIAN], ["Pyroxeres", Color(0.75, 0.5, 1.0)], ["Agua Pesada", Color(0.4, 0.7, 1.0)],
+	for par in [["Feldespato", AMBAR], ["Corindón", CIAN], ["Piroxeno", Color(0.75, 0.5, 1.0)], ["Agua Pesada", Color(0.4, 0.7, 1.0)],
 			["Salmuera", Color(1.0, 0.72, 0.86)], ["Cristal Abisal", Color(0.3, 1.0, 0.72)], ["Clatrato de Gas", Color(1.0, 0.52, 0.28)],
 			["Sardina Estelar", Color(0.78, 0.84, 0.9)], ["Atún de Plata", Color(0.62, 0.68, 0.78)],
 			["Bacalao Polar", Color(0.75, 0.7, 0.55)], ["Calamar Abisal", Color(0.9, 0.45, 0.6)]]:
 		var v := float(bodega.get(par[0], 0.0))
-		if v <= 0.0 and not (par[0] in ["Veldspar", "Scordite", "Pyroxeres", "Agua Pesada"]):
+		if v <= 0.0 and not (par[0] in ["Feldespato", "Corindón", "Piroxeno", "Agua Pesada"]):
 			continue
 		_t(Vector2(x, y + U(5)), str(par[0]), 4.6, par[1])
 		_t_der(c.end.x - m, y + U(5), tr("%d u") % int(v), 4.6, BLANCO)

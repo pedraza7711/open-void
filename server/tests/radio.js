@@ -87,7 +87,7 @@ const mundo = { ciudades: 16, sistemas: 4, roles: ['refineria', 'astillero', 'pu
 function batalla(id, inicio) {
     return Eventos.valida({
         id: id, tipo: 'batalla', sistema: 'Jita', planetaId: 'p', ciudadId: 'c1', ciudadNombre: 'Refinería Alfa',
-        recurso: 'Veldspar', x: 0, y: 0, z: 0, cuantos: 6, bandoA: 3, faccionA: 'guardia', faccionB: 'pirata',
+        recurso: 'Feldespato', x: 0, y: 0, z: 0, cuantos: 6, bandoA: 3, faccionA: 'guardia', faccionB: 'pirata',
         mena: Batalla.INTEGRIDAD, impacto: 0, semilla: 1, inicio: inicio,
         duracionEfectoMs: 30 * MIN, duracionRecuperacionMs: 10 * MIN,
         texto: 'Les informamos de que la Guardia estelar y los piratas intercambian fuego sobre Refinería Alfa.',
@@ -301,8 +301,8 @@ console.log('--- El boletin del mercado ---');
     const mundoMercado = Object.assign({}, mundo, {
         mercado() {
             llamadas++;
-            return [{ ore: 'Pyroxeres', ciudad: 'Refinería Alfa', sistema: 'Jita', precio: 52, base: 35 },
-                { ore: 'Veldspar', ciudad: 'Puerto Gris', sistema: 'Aura_Prime', precio: 5, base: 8 }];
+            return [{ ore: 'Piroxeno', ciudad: 'Refinería Alfa', sistema: 'Jita', precio: 52, base: 35 },
+                { ore: 'Feldespato', ciudad: 'Puerto Gris', sistema: 'Aura_Prime', precio: 5, base: 8 }];
         },
     });
     const em = new Emisora(bibliotecaFalsa(6), loc, () => cfgBol, azarDe(9));

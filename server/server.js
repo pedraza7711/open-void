@@ -21,6 +21,8 @@
  * Un nombre nuevo que un trozo necesite de aqui se añade a `ctx`; si ademas
  * se reasigna (let), con get/set.
  */
+// Lo primero: poner al dia la partida guardada (nombres cambiados) antes de que nadie la lea.
+require('./migraciones');
 const { WebSocketServer } = require('ws');
 // Limites, IP real detras de Cloudflare y latido: ver proteccion.js.
 const Proteccion = require('./proteccion');
@@ -427,7 +429,7 @@ function createShip(id, name, systemId = Galaxia.SISTEMA_INICIO) {
         miningPulsoS: Ajustes.valor('mineria_pulso_s'),
         // Los cuatro minerales, inicializados. Antes faltaba Agua Pesada
         // y solo aparecia si minabas en bioma glacial.
-        cargoHold: { Veldspar: 0, Scordite: 0, 'Agua Pesada': 0, Pyroxeres: 0 },
+        cargoHold: { Feldespato: 0, Corindón: 0, 'Agua Pesada': 0, Piroxeno: 0 },
         // Los niveles comprados. Vacio es la nave de fabrica; modulos.js
         // convierte esto en capacidad, velocidad, blindaje y escudo.
         modulos: {},
@@ -634,7 +636,7 @@ function initSistema(sysId) {
                 // Paleta, cielo y nubes de un planeta generado. Sin receta
                 // no hay perfil, y el cliente usa las tablas de su tipo.
                 eShip.perfil = ent.perfil || null;
-                eShip.biomes = ["Volcánico (Lava/Pyroxeres)", "Desértico (Cráteres/Scordite)", "Glacial (Polos/Agua)", "Montañoso (Basalto/Veldspar)"];
+                eShip.biomes = ["Volcánico (Lava/Piroxeno)", "Desértico (Cráteres/Corindón)", "Glacial (Polos/Agua)", "Montañoso (Basalto/Feldespato)"];
                 eShip.maxSpeed = 0;
                 // Un gigante gaseoso no tiene suelo: ni ciudades de verdad, ni
                 // puestos, ni ruinas, ni yacimientos, ni casas, y solo se posa

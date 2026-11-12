@@ -37,9 +37,9 @@ const PLANETA_MAX := 55.0
 const FLOTA_SOBRE := 2.2       # m por encima de la roca al perforar
 
 const COLOR_MINERAL := {
-	"Veldspar": Color(1.0, 0.72, 0.25),
-	"Scordite": Color(0.35, 0.85, 1.0),
-	"Pyroxeres": Color(0.85, 0.4, 1.0),
+	"Feldespato": Color(1.0, 0.72, 0.25),
+	"Corindón": Color(0.35, 0.85, 1.0),
+	"Piroxeno": Color(0.85, 0.4, 1.0),
 	"Agua Pesada": Color(0.4, 0.75, 1.0),
 	"Salmuera": Color(1.0, 0.72, 0.86),
 	"Cristal Abisal": Color(0.3, 1.0, 0.72),

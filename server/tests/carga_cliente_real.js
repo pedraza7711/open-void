@@ -120,9 +120,9 @@ function token(nombre) {
     if (process.env.CREDITOS) pj.jugadores[t].credits = Number(process.env.CREDITOS);
     // MODULOS='{"sifon":1}': niveles de modulo con los que entra (modulos.js).
     if (process.env.MODULOS) pj.jugadores[t].modulos = JSON.parse(process.env.MODULOS);
-    // BODEGA='{"Veldspar":12,"Pyroxeres":6}': mineral en la bodega, para la
+    // BODEGA='{"Feldespato":12,"Piroxeno":6}': mineral en la bodega, para la
     // refineria de a bordo (con NAVES_REFINADO_S=3 no hay que esperar 12 s por caja).
-    if (process.env.BODEGA) pj.jugadores[t].cargoHold = Object.assign({ Veldspar: 0, Scordite: 0, 'Agua Pesada': 0, Pyroxeres: 0 },
+    if (process.env.BODEGA) pj.jugadores[t].cargoHold = Object.assign({ Feldespato: 0, Corindón: 0, 'Agua Pesada': 0, Piroxeno: 0 },
         JSON.parse(process.env.BODEGA));
     // COMBATE=1: a 400 m de un Crucero Pirata -el que lanza misiles- en el
     // sistema mas cercano que lo tenga (el de inicio es de alta seguridad: sin
@@ -591,7 +591,7 @@ function token(nombre) {
         const Eventos = require('../eventos.js');
         const ahora = Date.now();
         const r = Eventos.valida({
-            id: 'ev_banco_estacion', tipo: 'derelicto', sistema: INICIO, recurso: 'Veldspar',
+            id: 'ev_banco_estacion', tipo: 'derelicto', sistema: INICIO, recurso: 'Feldespato',
             x: 20000, y: 0, z: 0, nivel: Number(process.env.NIVEL || 2),
             semilla: Number(process.env.SEMILLA || 777), impacto: 0, inicio: ahora - 5000,
             duracionEfectoMs: 60 * 60 * 1000, duracionRecuperacionMs: 0,
@@ -701,13 +701,13 @@ function token(nombre) {
         Object.assign(pj5.jugadores[tv], { systemId: INICIO, x: FORM_POS[0] + dx, y: FORM_POS[1], z: FORM_POS[2] + dz,
             rotY: 0, rotX: 0 });
         if (process.env.COMERCIO) {
-            Object.assign(pj5.jugadores[tv], { credits: 5200, cargoHold: { Veldspar: 0, Scordite: 8, 'Agua Pesada': 0, Pyroxeres: 0 } });
-            Object.assign(pj5.jugadores[t], { credits: 9400, cargoHold: { Veldspar: 14, Scordite: 0, 'Agua Pesada': 0, Pyroxeres: 0 },
+            Object.assign(pj5.jugadores[tv], { credits: 5200, cargoHold: { Feldespato: 0, Corindón: 8, 'Agua Pesada': 0, Piroxeno: 0 } });
+            Object.assign(pj5.jugadores[t], { credits: 9400, cargoHold: { Feldespato: 14, Corindón: 0, 'Agua Pesada': 0, Piroxeno: 0 },
                 inventario: { huecos: [{ id: 'botiquin', n: 3 }, { id: 'celula_energia', n: 36 }], equipado: { arma: 'pistola_ligera', cargador: 0 }, kit: true } });
             // Una caja en cada bodega, en su sitio de estiba (como c_caja_estiba).
             const siembra = `
                 const Cajas = require('./cajas.js'); const Bodegas = require('./bodegas.js');
-                for (const [tok, prod, talla] of [[process.argv[1], 'ref_veldspar', 'M'], [process.argv[2], 'componentes', 'M']]) {
+                for (const [tok, prod, talla] of [[process.argv[1], 'ref_feldespato', 'M'], [process.argv[2], 'componentes', 'M']]) {
                     const caja = { id: '_', talla, kg: 100, categoria: 'normal' };
                     const h = Bodegas.buscaHueco({ shipModel: 'scout' }, Cajas.enBodega(tok), caja);
                     Cajas.crea({ producto: prod, talla, token: tok, origen: process.argv[3] }, { tipo: 'bodega', token: tok,
@@ -719,15 +719,15 @@ function token(nombre) {
         // piloto, otro del piloto a 900 m (su GPS), y mineral para los dos
         // (Vecino pide escolta: _companero_cabina.js). client/tests/misiones_fotos.gd.
         if (process.env.MISIONES) {
-            Object.assign(pj5.jugadores[tv], { credits: 6000, cargoHold: { Veldspar: 60, Scordite: 0, 'Agua Pesada': 0, Pyroxeres: 12 } });
+            Object.assign(pj5.jugadores[tv], { credits: 6000, cargoHold: { Feldespato: 60, Corindón: 0, 'Agua Pesada': 0, Piroxeno: 12 } });
             Object.assign(pj5.jugadores[t], { credits: 9400 });
             const siembra = `
                 const C = require('./contenedores.js'); const Cajas = require('./cajas.js');
                 const [tv, t, x, y, z] = process.argv.slice(1);
-                const caja = Cajas.crea({ producto: 'ref_pyroxeres', token: tv }, { tipo: 'bodega', token: tv, x: 0, y: 0, z: 0 });
-                C.deposito.creaAlMorir({ token: tv, name: 'Vecino', cargoHold: { Veldspar: 45, Scordite: 18 } }, [caja],
+                const caja = Cajas.crea({ producto: 'ref_piroxeno', token: tv }, { tipo: 'bodega', token: tv, x: 0, y: 0, z: 0 });
+                C.deposito.creaAlMorir({ token: tv, name: 'Vecino', cargoHold: { Feldespato: 45, Corindón: 18 } }, [caja],
                     { systemId: process.argv[6], x: Number(x) - 8, y: Number(y) + 6, z: Number(z) + 55 });
-                C.deposito.creaAlMorir({ token: t, name: 'PilotoCarga', cargoHold: { 'Agua Pesada': 22, Veldspar: 9 } }, [],
+                C.deposito.creaAlMorir({ token: t, name: 'PilotoCarga', cargoHold: { 'Agua Pesada': 22, Feldespato: 9 } }, [],
                     { systemId: process.argv[6], x: Number(x) + 700, y: Number(y) - 150, z: Number(z) + 560 });`;
             spawnSync(process.execPath, ['-e', siembra, tv, t, ...FORM_POS.map(String), INICIO], { cwd: RAIZ,
                 env: Object.assign({}, process.env, { NAVES_DATA: DATOS }) });

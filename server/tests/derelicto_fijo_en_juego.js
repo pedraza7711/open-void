@@ -72,7 +72,7 @@ async function hasta(cond, ms) {
     // 2. Una que esta a punto de caducar: cuando caduca, llega otra.
     const d2 = fs.mkdtempSync(path.join(os.tmpdir(), 'naves_der_'));
     const ahora = Date.now();
-    const r = Eventos.valida({ id: 'ev_vieja', tipo: 'derelicto', sistema: MUNDO.INICIO, recurso: 'Veldspar',
+    const r = Eventos.valida({ id: 'ev_vieja', tipo: 'derelicto', sistema: MUNDO.INICIO, recurso: 'Feldespato',
         x: 20000, y: 0, z: 0, nivel: 1, semilla: 5, impacto: 0,
         inicio: ahora - Eventos.DERELICTO_EFECTO_MS + 5000,
         duracionEfectoMs: Eventos.DERELICTO_EFECTO_MS, duracionRecuperacionMs: 0, texto: 'x', anunciado: true }, ahora);

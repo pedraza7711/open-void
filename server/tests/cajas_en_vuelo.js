@@ -79,7 +79,7 @@ async function pide(c, msg, tipo, ms = 3000) {
     const p = lee('players.json');
     // En el espacio del sistema de inicio, lejos de todo planeta.
     Object.assign(p.jugadores[token], { systemId: require('./_mundo').INICIO, x: 9000, y: 300, z: -9000,
-        cargoHold: { Veldspar: 10, Scordite: 0, 'Agua Pesada': 0, Pyroxeres: 0 } });
+        cargoHold: { Feldespato: 10, Corindón: 0, 'Agua Pesada': 0, Piroxeno: 0 } });
     fs.writeFileSync(path.join(DATOS, 'players.json'), JSON.stringify(p));
 
     arranca(); await listo(PUERTO);

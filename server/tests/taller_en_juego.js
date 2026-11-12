@@ -77,12 +77,12 @@ const BUENO = { pur: 880, dur: 900, con: 700, ene: 400, est: 850 };
 
     // Un lote bueno registrado, mineral suyo en la bodega y una casa.
     fs.writeFileSync(path.join(DATOS, 'lotes.json'), JSON.stringify({ version: 1, lotes: {
-        LBUENO: { id: 'LBUENO', clase: 'Veldspar', sistema: MUNDO_CASAS.INICIO, nombre: 'Orvane', attr: BUENO, excepcional: '',
+        LBUENO: { id: 'LBUENO', clase: 'Feldespato', sistema: MUNDO_CASAS.INICIO, nombre: 'Orvane', attr: BUENO, excepcional: '',
             nace: Date.now() - 1e6, muere: Date.now() + 1e9, reservas: 9000, gastado: 0, descubridor: '' } } }));
     const p = lee('players.json');
     const f = p.jugadores[token];
-    f.cargoHold = { Veldspar: 40, Scordite: 0, 'Agua Pesada': 0, Pyroxeres: 0 };
-    f.lotes = { Veldspar: { LBUENO: 30 } };
+    f.cargoHold = { Feldespato: 40, Corindón: 0, 'Agua Pesada': 0, Piroxeno: 0 };
+    f.lotes = { Feldespato: { LBUENO: 30 } };
     f.cargoCapacity = 5000;
     f.taller = { planos: ['comp_placa', 'pz_blindaje'] };
     fs.writeFileSync(path.join(DATOS, 'players.json'), JSON.stringify(p));
@@ -96,7 +96,7 @@ const BUENO = { pur: 880, dur: 900, con: 700, ene: 400, est: 850 };
 
     console.log('--- Lotes ---');
     let r = await pide(c, { type: 'c_lotes' }, 's_lotes');
-    const v = r && r.bodega.Veldspar;
+    const v = r && r.bodega.Feldespato;
     comprueba('la bodega dice de qué lote es', v && v.length === 2 && v[0].nombre === 'Orvane' && v[0].n === 30 && v[1].id === 'COMUN' && v[1].n === 10,
         JSON.stringify(v && v.map((x) => x.nombre + ' ' + x.n)));
 
@@ -105,11 +105,11 @@ const BUENO = { pur: 880, dur: 900, con: 700, ene: 400, est: 850 };
     comprueba('desde la nave no se fabrica', r && !r.ok, r && r.motivo);
     c.ws.send(JSON.stringify(Object.assign({ type: 'c_disembark', escala: 1 }, pose(3)))); await espera(200);
     c.ws.send(JSON.stringify(Object.assign({ type: 'c_foot_pose' }, pose(6)))); await espera(200);
-    r = await pide(c, { type: 'c_home_store', item: 'Veldspar', cantidad: 40, lote: 'LBUENO' }, 's_home_result');
-    comprueba('guardar en el almacén conserva el lote', r && r.ok && r.almacenLotes.Veldspar.find((x) => x.id === 'LBUENO').n === 30,
+    r = await pide(c, { type: 'c_home_store', item: 'Feldespato', cantidad: 40, lote: 'LBUENO' }, 's_home_result');
+    comprueba('guardar en el almacén conserva el lote', r && r.ok && r.almacenLotes.Feldespato.find((x) => x.id === 'LBUENO').n === 30,
         JSON.stringify(r && r.almacenLotes));
     for (let i = 0; i < 3; i++) {
-        r = await pide(c, { type: 'c_taller_empieza', plano: 'comp_placa', elegidas: ['alm|Veldspar|LBUENO'] }, 's_taller');
+        r = await pide(c, { type: 'c_taller_empieza', plano: 'comp_placa', elegidas: ['alm|Feldespato|LBUENO'] }, 's_taller');
         if (i === 0) {
             comprueba('a pie en casa sí', r && r.ok && r.estado.proto, r && r.motivo);
             comprueba('calidad del lote', r && r.estado.proto.stats.dur.base === 0.894, JSON.stringify(r && r.estado.proto.stats));
@@ -139,7 +139,7 @@ const BUENO = { pur: 880, dur: 900, con: 700, ene: 400, est: 850 };
     r = await pide(c, { type: 'c_taller' }, 's_taller');
     comprueba('la pieza sigue montada', r && r.estado.inv.some((x) => x.id === pieza.id && x.montada));
     const casa = lee('viviendas.json').casas[0];
-    comprueba('el almacén guarda sus lotes', casa.lotes && casa.lotes.Veldspar && casa.lotes.Veldspar.COMUN === 10 && !casa.lotes.Veldspar.LBUENO,
+    comprueba('el almacén guarda sus lotes', casa.lotes && casa.lotes.Feldespato && casa.lotes.Feldespato.COMUN === 10 && !casa.lotes.Feldespato.LBUENO,
         JSON.stringify(casa.lotes));
     const lotes = lee('lotes.json');
     comprueba('el registro de lotes sigue', !!lotes.lotes.LBUENO);

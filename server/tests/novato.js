@@ -163,20 +163,20 @@ comprueba('y cobra el hito al entrar', !!ausente.novato.hitos.primera_ayuda && !
 console.log('');
 console.log('--- Buscar el material más cercano ---');
 const planeta = { id: 'p1', entityType: 'planet', systemId: 'Solano', name: '🌍 Solano Prime I (Planeta Gigante 7km)', x: 10000, y: 0, z: 0, radius: 7000,
-    deposits: [{ id: 'd1', oreType: 'Veldspar', name: 'Veta Madre de Veldspar', nx: 0, ny: 1, nz: 0, restante: 50 },
+    deposits: [{ id: 'd1', oreType: 'Feldespato', name: 'Veta Madre de Feldespato', nx: 0, ny: 1, nz: 0, restante: 50 },
         { id: 'd2', oreType: 'Salmuera', name: 'Poza de Salmuera', nx: 1, ny: 0, nz: 0, marino: true, restante: 30 }],
     _bancos: [{ id: 'b1', especie: 'Bacalao Polar', nx: 0, ny: -1, nz: 0, restante: 20 }] };
 ships.set('p1', planeta);
-ships.set('a1', { id: 'a1', entityType: 'asteroid', systemId: 'Solano', name: '🪨 Asteroide de Veldspar (pobre)', oreType: 'Veldspar', oreAmount: 100, x: 500, y: 0, z: 0 });
-ships.set('a2', { id: 'a2', entityType: 'asteroid', systemId: 'Solano', name: 'Agotado', oreType: 'Scordite', oreAmount: 0, x: 50, y: 0, z: 0 });
+ships.set('a1', { id: 'a1', entityType: 'asteroid', systemId: 'Solano', name: '🪨 Asteroide de Feldespato (pobre)', oreType: 'Feldespato', oreAmount: 100, x: 500, y: 0, z: 0 });
+ships.set('a2', { id: 'a2', entityType: 'asteroid', systemId: 'Solano', name: 'Agotado', oreType: 'Corindón', oreAmount: 0, x: 50, y: 0, z: 0 });
 const buscador = nave('Buscador');
-r = Novato.busca(buscador, 'veldspar');
-comprueba('Veldspar: el asteroide, que está más cerca que el yacimiento', r.ok && r.nombre.includes('Asteroide') && r.dist === 500, JSON.stringify(r));
+r = Novato.busca(buscador, 'feldespato');
+comprueba('Feldespato: el asteroide, que está más cerca que el yacimiento', r.ok && r.nombre.includes('Asteroide') && r.dist === 500, JSON.stringify(r));
 r = Novato.busca(buscador, 'Salmuera');
 comprueba('Salmuera: el yacimiento marino, encima del agua', r.ok && r.nombre.includes('Poza') && Math.round(r.x) === 10000 + 7060 && /Amariza/.test(r.como), JSON.stringify(r));
 r = Novato.busca(buscador, 'Bacalao Polar');
 comprueba('Bacalao Polar: el banco', r.ok && r.nombre.includes('Banco'), JSON.stringify(r));
-r = Novato.busca(buscador, 'Scordite');
+r = Novato.busca(buscador, 'Corindón');
 comprueba('una roca agotada no cuenta', !r.ok, r.motivo);
 r = Novato.busca(buscador, 'Agua Pesada');
 comprueba('sin Agua Pesada aquí, dice dónde hay asteroides', !r.ok && /Brecha/.test(r.motivo), r.motivo);

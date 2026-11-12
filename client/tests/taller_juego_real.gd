@@ -149,7 +149,7 @@ func _arranca() -> void:
 	var ops: Array = (est.get("opciones", {}) as Dictionary).get("comp_placa", [[]])[0]
 	comprueba("el almacén da los lotes como ingredientes", ops.size() >= 2, str(ops.map(func(o): return o.get("nombre", ""))))
 	taller._plano_sel = "comp_placa"
-	taller._elegidas["comp_placa"] = ["alm|Veldspar|LORVANE"]
+	taller._elegidas["comp_placa"] = ["alm|Feldespato|LORVANE"]
 	taller._dibuja()
 	await _foto("taller_01_fabricar")
 
@@ -200,7 +200,7 @@ func _arranca() -> void:
 	if not fijados.is_empty():
 		taller._fijado_sel = str(fijados[0].get("id", ""))
 		taller._serie_n = 3
-		taller._elegidas["comp_placa"] = ["alm|Veldspar|LORVANE"]
+		taller._elegidas["comp_placa"] = ["alm|Feldespato|LORVANE"]
 		taller.en_serie()
 		r = await _taller_res()
 		comprueba("tres en cola", ((r.get("estado", {}) as Dictionary).get("cola", []) as Array).size() == 3, str(r.get("motivo", "")))

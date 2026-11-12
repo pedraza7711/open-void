@@ -93,7 +93,7 @@ ok(probados === 3, 'se encontraron planetas con comarcas de roca', `${probados}`
     const d = dirs(4000).find((v) => Terrain.planetElevation(v[0], v[1], v[2], p.terrainSeed, p.radius) > p.seaLevel + 0.01
         && Math.abs(v[1]) < 0.6);
     const t = Yacimientos.tipoEnTierra(p, d);
-    ok(t && ['Veldspar', 'Scordite', 'Pyroxeres', 'Agua Pesada'].includes(t.ore), 'sin comarcas, el mineral del bioma de roca', t && t.ore);
+    ok(t && ['Feldespato', 'Corindón', 'Piroxeno', 'Agua Pesada'].includes(t.ore), 'sin comarcas, el mineral del bioma de roca', t && t.ore);
 }
 
 console.log(fallos ? `\n${fallos} FALLOS` : '\nTODO CORRECTO');

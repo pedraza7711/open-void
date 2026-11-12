@@ -51,7 +51,7 @@ async function main() {
     console.log('--- Un plan de verdad ---');
     const t0 = Date.now();
     const r = await LlamaCpp.generaPlan({
-        idea: 'Una banda pirata ataca la Refinería Beta; mientras dura el combate no llega Veldspar.',
+        idea: 'Una banda pirata ataca la Refinería Beta; mientras dura el combate no llega Feldespato.',
         catalogo,
         cola: { programados: [], enCurso: [] },
         ahora: AHORA,

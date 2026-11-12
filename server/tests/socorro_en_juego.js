@@ -53,7 +53,7 @@ const r = Eventos.valida({
     planetaId: MUNDO.PRINCIPAL.id,
     ciudadId: 'banco_sin_ciudad',
     ciudadNombre: 'Ciudad del banco',
-    recurso: 'Pyroxeres',
+    recurso: 'Piroxeno',
     // Lejos del planeta: la curvatura en linea recta desde el spawn no
     // puede rozar la atmosfera, o la nave nunca llega (visto y corregido
     // ya en el banco de restos de batalla).
@@ -129,7 +129,7 @@ setTimeout(async () => {
     comprueba('con su propio nombre, no el de una veta cualquiera',
         resto.name.includes('deriva'), resto.name);
     comprueba('es minable y lleva la carga completa', resto.entityType === 'asteroid'
-        && resto.oreType === 'Pyroxeres' && resto.oreAmount === 12,
+        && resto.oreType === 'Piroxeno' && resto.oreAmount === 12,
         resto.oreType + ' ' + resto.oreAmount);
 
     console.log('');
@@ -176,8 +176,8 @@ setTimeout(async () => {
 
     const miaAhora = yo();
     if (miaAhora) {
-        comprueba('y lo minado es Pyroxeres de verdad, no NaN',
-            Number.isFinite(miaAhora.cargoHold.Pyroxeres) && miaAhora.cargoHold.Pyroxeres > 0,
+        comprueba('y lo minado es Piroxeno de verdad, no NaN',
+            Number.isFinite(miaAhora.cargoHold.Piroxeno) && miaAhora.cargoHold.Piroxeno > 0,
             JSON.stringify(miaAhora.cargoHold));
     }
 

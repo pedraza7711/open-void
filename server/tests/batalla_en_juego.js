@@ -62,7 +62,7 @@ const r = Eventos.valida({
     planetaId: MUNDO.PRINCIPAL.id,
     ciudadId: 'banco_sin_ciudad',
     ciudadNombre: 'Ciudad del banco',
-    recurso: 'Pyroxeres',
+    recurso: 'Piroxeno',
     // Cerca de donde entra un piloto nuevo, para poder mirarlo de cerca.
     x: 900, y: 40, z: 700,
     cuantos: 2, bandoA: 1, mena: Batalla.INTEGRIDAD,
@@ -175,7 +175,7 @@ listo(PUERTO).then(() => {
             comprueba('y en su sitio quedan restos', !!resto, resto ? resto.name : '-');
             comprueba('que se pueden minar, y llevan carga',
                 resto.entityType === 'asteroid' && resto.oreAmount > 0
-                && resto.oreType === 'Pyroxeres',
+                && resto.oreType === 'Piroxeno',
                 resto.oreAmount + 'u de ' + resto.oreType);
             return;
         }

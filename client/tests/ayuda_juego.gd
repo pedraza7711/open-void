@@ -112,7 +112,7 @@ func _arranca() -> void:
 	ayuda._muestra(ayuda._destinos[ayuda.Wiki.normaliza("Minería")].to_int())
 	await process_frame
 	var crudo: String = ayuda._formatea(str(ayuda.SECCIONES[ayuda._actual][1]))
-	comprueba("en Minería, Veldspar se enlaza solo una vez", crudo.count("[url=w:Veldspar]") == 1, str(crudo.count("[url=w:Veldspar]")))
+	comprueba("en Minería, Feldespato se enlaza solo una vez", crudo.count("[url=w:Feldespato]") == 1, str(crudo.count("[url=w:Feldespato]")))
 
 	await _tecla(KEY_ESCAPE)
 	comprueba("Esc la cierra", not ayuda.abierta())

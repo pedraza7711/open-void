@@ -13,7 +13,7 @@ extends Node
 
 const ALCANCE := 34.0
 const CAPACIDAD_DEFECTO := 2000
-const MINERALES_BASE := ["Veldspar", "Scordite", "Agua Pesada", "Pyroxeres",
+const MINERALES_BASE := ["Feldespato", "Corindón", "Agua Pesada", "Piroxeno",
 	"Salmuera", "Cristal Abisal", "Clatrato de Gas"]
 const TODO := 1000000000
 const MOTIVOS := {

@@ -2,8 +2,8 @@
   "_nota": "Piezas para construir la vivienda a mano (server/vivienda_obra.js). Celda de 3 x 3 m y pisos de 3 m. ranura: celda (suelo/techo de un nivel), volumen (dentro de una celda: escalera, columna), borde (entre dos celdas: paredes), libre (sin rejilla). Las medidas de las libres son su caja; las de rejilla salen de la celda salvo ancho/fondo/alto que se indiquen. coste: unidades por ranura de material; el acabado dice de que clases.",
   "acabados": {
     "madera": { "nombre": "Biocompuesto", "clases": ["Sardina Estelar", "Atún de Plata", "Bacalao Polar", "Calamar Abisal"] },
-    "piedra": { "nombre": "Piedra", "clases": ["Veldspar", "Scordite"] },
-    "metal": { "nombre": "Metal", "clases": ["Pyroxeres", "Scordite", "Veldspar"], "factor": 1.5 }
+    "piedra": { "nombre": "Piedra", "clases": ["Feldespato", "Corindón"] },
+    "metal": { "nombre": "Metal", "clases": ["Piroxeno", "Corindón", "Feldespato"], "factor": 1.5 }
   },
   "vidrio": ["Cristal Abisal", "Salmuera", "Agua Pesada"],
   "piezas": [

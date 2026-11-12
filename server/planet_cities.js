@@ -445,10 +445,10 @@ function generateDeposits(planet) {
     const deposits = [];
 
     const DEPOSIT_TYPES = [
-        { name: "Veta Rica de Pyroxeres Alfa", biome: "Volcánico (Lava/Pyroxeres)", ore: "Pyroxeres", richness: 2.2 },
+        { name: "Veta Rica de Piroxeno Alfa", biome: "Volcánico (Lava/Piroxeno)", ore: "Piroxeno", richness: 2.2 },
         { name: "Yacimiento Puro de Agua Pesada", biome: "Glacial (Polos/Agua)", ore: "Agua Pesada", richness: 2.0 },
-        { name: "Grieta Profunda de Scordite", biome: "Desértico (Cráteres/Scordite)", ore: "Scordite", richness: 1.8 },
-        { name: "Veta Madre de Veldspar", biome: "Montañoso (Basalto/Veldspar)", ore: "Veldspar", richness: 2.5 }
+        { name: "Grieta Profunda de Corindón", biome: "Desértico (Cráteres/Corindón)", ore: "Corindón", richness: 1.8 },
+        { name: "Veta Madre de Feldespato", biome: "Montañoso (Basalto/Feldespato)", ore: "Feldespato", richness: 2.5 }
     ];
 
     for (let i = 0; i < DEPOSIT_TYPES.length; i++) {

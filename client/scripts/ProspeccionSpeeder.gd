@@ -24,7 +24,7 @@ const RECOGER := 7.0            # m: algo menos que el servidor (9), por el retr
 const SONDEO_S := 2.5
 const SONDEO_VEL := 7.0         # m/s: algo menos que el servidor (9)
 const COLOR_MINERAL := {
-	"Veldspar": Color(1.0, 0.62, 0.25), "Scordite": Color(0.7, 0.78, 0.95), "Pyroxeres": Color(0.78, 0.45, 1.0),
+	"Feldespato": Color(1.0, 0.62, 0.25), "Corindón": Color(0.7, 0.78, 0.95), "Piroxeno": Color(0.78, 0.45, 1.0),
 	"Agua Pesada": Color(0.45, 0.85, 1.0), "Salmuera": Color(1.0, 0.85, 0.9), "Cristal Abisal": Color(0.35, 1.0, 0.8),
 	"Clatrato de Gas": Color(1.0, 0.55, 0.4),
 }

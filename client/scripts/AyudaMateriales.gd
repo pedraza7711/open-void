@@ -27,7 +27,7 @@ extends RefCounted
 
 # Las materias primas que el servidor sabe encontrar (server/novato.js, BUSCABLES):
 # su ficha lleva «🧭 Buscar el más cercano».
-const BUSCABLES := ["Veldspar", "Scordite", "Pyroxeres", "Agua Pesada", "Salmuera", "Cristal Abisal",
+const BUSCABLES := ["Feldespato", "Corindón", "Piroxeno", "Agua Pesada", "Salmuera", "Cristal Abisal",
 	"Clatrato de Gas", "Sardina Estelar", "Atún de Plata", "Bacalao Polar", "Calamar Abisal", "Hidrógeno", "Helio-3"]
 
 const CATEGORIAS := ["Guía", "Mineral", "Mar", "Gas", "Pesca", "Caja refinada", "Componente",
@@ -47,12 +47,12 @@ Todo se fabrica en el [[Taller de fabricación|taller de tu casa]] ({N}, a pie j
 {"n": "Grupos de material", "c": "Guía", "k": "metal conductor combustible energia cristal organico ranura receta grupo",
 "t": """
 Las recetas piden un [b]grupo[/b]: vale cualquier material del grupo, y el que elijas decide la calidad.
-Metal | [[Veldspar]], [[Scordite]], [[Pyroxeres]]
-Conductor | [[Scordite]], [[Salmuera]], [[Cristal Abisal]]
+Metal | [[Feldespato]], [[Corindón]], [[Piroxeno]]
+Conductor | [[Corindón]], [[Salmuera]], [[Cristal Abisal]]
 Combustible / Energía | [[Agua Pesada]], [[Clatrato de Gas]], [[Hidrógeno]], [[Helio-3]]
 Cristal | [[Cristal Abisal]], [[Salmuera]], [[Agua Pesada]]
 Orgánico | [[Sardina Estelar]], [[Atún de Plata]], [[Bacalao Polar]], [[Calamar Abisal]]
-!Para empezar: [b]Scordite[/b] vale como Metal y como Conductor, y [b]Agua Pesada[/b] como Combustible y como Cristal. Con esos dos ya haces los cinco componentes.
+!Para empezar: [b]Corindón[/b] vale como Metal y como Conductor, y [b]Agua Pesada[/b] como Combustible y como Cristal. Con esos dos ya haces los cinco componentes.
 """},
 {"n": "Calidad, lotes y atributos", "c": "Guía", "k": "calidad lote atributos pureza dureza conductividad energia estabilidad sondeo excepcional",
 "t": """
@@ -70,8 +70,8 @@ Estabilidad | Lo que aguanta una pieza antes de gastarse
 {"n": "Dónde se vende cada cosa", "c": "Guía", "k": "vender precio ciudad refineria astillero puerto avanzada gasera mercado",
 "t": """
 Cada planeta tiene ciudades con un papel, y cada papel paga [b]×1,7[/b] lo suyo y poco por otras cosas. El papel sale en el mercado al posarte.
-Refinería | Veldspar, Scordite, Salmuera, Hidrógeno, Bacalao Polar
-Astillero | Pyroxeres, Cristal Abisal, Helio-3, Atún de Plata
+Refinería | Feldespato, Corindón, Salmuera, Hidrógeno, Bacalao Polar
+Astillero | Piroxeno, Cristal Abisal, Helio-3, Atún de Plata
 Avanzada | Agua Pesada, Clatrato de Gas, Sardina Estelar, Calamar Abisal
 Puerto | Todo a ×1,15: nunca lo mejor, pero siempre se puede
 Refinería de gas | Solo el gas (en los gigantes gaseosos), lo demás muy barato
@@ -79,7 +79,7 @@ Refinería de gas | Solo el gas (en los gigantes gaseosos), lo demás muy barato
 """},
 
 # ------------------------------------------------------------ MINERALES
-{"n": "Veldspar", "c": "Mineral", "k": "metal roca asteroide montaña cumbre basalto comun barato dureza",
+{"n": "Feldespato", "c": "Mineral", "k": "metal roca asteroide montaña cumbre basalto comun barato dureza",
 "t": """
 Qué es | El metal más común y barato. Duro, pero poco puro
 Dónde | [b]Montañas[/b]: las cumbres altas de cualquier planeta de roca (bioma «Montañoso»)
@@ -88,13 +88,13 @@ Cómo | Posado sobre la montaña ({L}) o con un asteroide fijado: {F1} (láser m
 Se vende | Refinería ×1,7 (precio base 8). El astillero lo paga poco
 Sirve para | Grupo [b]Metal[/b]: placas, bobinas, inyectores y muebles
 Atributo fuerte | Dureza
-* Con {R} encuentras los yacimientos «Veta Madre», «Filón» o «Cresta de Veldspar»: dan mucho más que picar en cualquier sitio.
-* También en las [[Comarcas de roca]] de [b]pedregal[/b] y de [b]coladas de basalto[/b]: allí sale Veldspar a cualquier altura.
-* Alrededor de esos yacimientos asoman [b]cristales[/b] de Veldspar que se recogen con el [[Speeder: cristales|speeder]].
+* Con {R} encuentras los yacimientos «Veta Madre», «Filón» o «Cresta de Feldespato»: dan mucho más que picar en cualquier sitio.
+* También en las [[Comarcas de roca]] de [b]pedregal[/b] y de [b]coladas de basalto[/b]: allí sale Feldespato a cualquier altura.
+* Alrededor de esos yacimientos asoman [b]cristales[/b] de Feldespato que se recogen con el [[Speeder: cristales|speeder]].
 * También lo traen las vetas nuevas que anuncia la radio (los piratas no lo llevan).
-* Refinado: [[Veldspar refinado]].
+* Refinado: [[Feldespato refinado]].
 """},
-{"n": "Scordite", "c": "Mineral", "k": "metal conductor roca asteroide desierto meseta crater conductividad",
+{"n": "Corindón", "c": "Mineral", "k": "metal conductor roca asteroide desierto meseta crater conductividad",
 "t": """
 Qué es | Metal que además conduce bien. El comodín para empezar
 Dónde | [b]Desiertos y mesetas[/b]: la altura media de cualquier planeta de roca (bioma «Desértico»). Es el bioma más extenso
@@ -103,11 +103,11 @@ Cómo | Posado en el desierto o con un asteroide fijado: {F1}
 Se vende | Refinería ×1,7 (precio base 14). La avanzada lo paga poco
 Sirve para | Grupos [b]Metal[/b] y [b]Conductor[/b]: placas, bobinas, celdas, muebles
 Atributo fuerte | Conductividad
-* Yacimientos ricos: «Grieta Profunda», «Hondonada» o «Afloramiento de Scordite» ({R} para encontrarlos). Alrededor, cristales para el speeder.
+* Yacimientos ricos: «Grieta Profunda», «Hondonada» o «Afloramiento de Corindón» ({R} para encontrarlos). Alrededor, cristales para el speeder.
 * También en las [[Comarcas de roca]] de [b]dunas rojas[/b], [b]estratos[/b] de los cañones y [b]llanuras de ceniza[/b].
-* Refinado: [[Scordite refinado]].
+* Refinado: [[Corindón refinado]].
 """},
-{"n": "Pyroxeres", "c": "Mineral", "k": "metal raro caro volcan lava cuenca asteroide pirata pureza estabilidad",
+{"n": "Piroxeno", "c": "Mineral", "k": "metal raro caro volcan lava cuenca asteroide pirata pureza estabilidad",
 "t": """
 Qué es | El metal raro y el mineral más caro (precio base 35). Bueno en todo
 Dónde | [b]Cuencas bajas junto a la lava[/b] (bioma «Volcánico») de cualquier planeta de roca
@@ -116,10 +116,10 @@ Cómo | Posado en la cuenca o con un asteroide fijado: {F1}
 Se vende | Astillero ×1,7
 Sirve para | Grupo [b]Metal[/b], el de mejor calidad: piezas que duran más
 Atributo fuerte | Pureza, Dureza y Estabilidad altas
-* Yacimientos ricos: «Veta Rica», «Chimenea» o «Colada de Pyroxeres».
+* Yacimientos ricos: «Veta Rica», «Chimenea» o «Colada de Piroxeno».
 * También en las [[Comarcas de roca]] de los volcánicos: [b]campos de lava[/b] y [b]campos de azufre[/b].
 * Lo sueltan muchos piratas al caer. Sus restos se minan con el láser.
-* Refinado: [[Pyroxeres refinado]].
+* Refinado: [[Piroxeno refinado]].
 """},
 {"n": "Agua Pesada", "c": "Mineral", "k": "hielo polo glacial casquete combustible cristal energia asteroide peligroso avanzada",
 "t": """
@@ -141,9 +141,9 @@ Atributo fuerte | Energía
 Los planetas tienen [b]comarcas[/b]: regiones de unos 20 km con su propio suelo, plantas y aire (taiga, oasis, pantano...). El HUD dice en cuál estás. Las de [b]roca[/b] traen su propio mineral: allí da igual la altura o la latitud.
 Salar (áridos) | [[Salmuera]]
 Hielo azul, campo de géiseres (helados) | [[Agua Pesada]]
-Campo de lava, campo de azufre (volcánicos) | [[Pyroxeres]]
-Pedregal, coladas de basalto | [[Veldspar]]
-Dunas rojas, estratos, llanura de ceniza | [[Scordite]]
+Campo de lava, campo de azufre (volcánicos) | [[Piroxeno]]
+Pedregal, coladas de basalto | [[Feldespato]]
+Dunas rojas, estratos, llanura de ceniza | [[Corindón]]
 Campo de cristales (exóticos) | [[Cristal Abisal]]
 * Posado en la comarca, {F1} pica su mineral. Sus yacimientos ricos se buscan con {R} como los demás.
 * Las comarcas de plantas (pradera, taiga, oasis, selva luminosa...) no tienen mineral propio: dan el del bioma de roca de debajo.
@@ -275,19 +275,19 @@ La [b]refinería de tu nave[/b] (en la bodega, palanca con {E}) prensa [b]5 unid
 * Se refinan los siete de roca y mar. El [b]gas[/b] y el [b]pescado[/b] no.
 * Más en [[Refinería y cajas]].
 """},
-{"n": "Veldspar refinado", "c": "Caja refinada", "k": "caja refinada veldspar metal", "t": """
-Qué es | Caja de 5 unidades de [[Veldspar]] prensado (96 kg)
-Cómo | Refinería de la nave con Veldspar en la bodega
-Sirve para | Lo mismo que el Veldspar (Metal), y se vende mejor
+{"n": "Feldespato refinado", "c": "Caja refinada", "k": "caja refinada feldespato metal", "t": """
+Qué es | Caja de 5 unidades de [[Feldespato]] prensado (96 kg)
+Cómo | Refinería de la nave con Feldespato en la bodega
+Sirve para | Lo mismo que el Feldespato (Metal), y se vende mejor
 """},
-{"n": "Scordite refinado", "c": "Caja refinada", "k": "caja refinada scordite metal conductor", "t": """
-Qué es | Caja de 5 unidades de [[Scordite]] (104 kg)
-Cómo | Refinería de la nave con Scordite en la bodega
-Sirve para | Metal o Conductor, como el Scordite
+{"n": "Corindón refinado", "c": "Caja refinada", "k": "caja refinada corindon metal conductor", "t": """
+Qué es | Caja de 5 unidades de [[Corindón]] (104 kg)
+Cómo | Refinería de la nave con Corindón en la bodega
+Sirve para | Metal o Conductor, como el Corindón
 """},
-{"n": "Pyroxeres refinado", "c": "Caja refinada", "k": "caja refinada pyroxeres metal", "t": """
-Qué es | Caja de 5 unidades de [[Pyroxeres]] (118 kg)
-Cómo | Refinería de la nave con Pyroxeres en la bodega
+{"n": "Piroxeno refinado", "c": "Caja refinada", "k": "caja refinada piroxeno metal", "t": """
+Qué es | Caja de 5 unidades de [[Piroxeno]] (118 kg)
+Cómo | Refinería de la nave con Piroxeno en la bodega
 Sirve para | Metal de alta calidad
 """},
 {"n": "Agua Pesada refinada", "c": "Caja refinada", "k": "caja refinada agua pesada combustible cristal", "t": """
@@ -315,7 +315,7 @@ Sirve para | Combustible
 {"n": "Placa de casco", "c": "Componente", "k": "componente placa casco metal blindaje reparar",
 "t": """
 Qué es | Plancha metálica. El componente más usado
-Receta | 10 de [b]Metal[/b] ([[Veldspar]], [[Scordite]] o [[Pyroxeres]])
+Receta | 10 de [b]Metal[/b] ([[Feldespato]], [[Corindón]] o [[Piroxeno]])
 Plano | Lo sabes desde el principio
 Sirve para | Láser, motor, blindaje (3), depósito (2), casco de presión (3), parches de traje y [[Averías y reparaciones a bordo|reparar averías]]
 Mide | Dureza y Estabilidad
@@ -324,7 +324,7 @@ Mide | Dureza y Estabilidad
 {"n": "Bobina conductora", "c": "Componente", "k": "componente bobina conductor laser escudo",
 "t": """
 Qué es | Bobinado eléctrico
-Receta | 10 de [b]Conductor[/b] ([[Scordite]], [[Salmuera]] o [[Cristal Abisal]]) + 5 de [b]Metal[/b]
+Receta | 10 de [b]Conductor[/b] ([[Corindón]], [[Salmuera]] o [[Cristal Abisal]]) + 5 de [b]Metal[/b]
 Plano | Lo sabes desde el principio
 Sirve para | Láser de minería (2) y escudo (2)
 Mide | Conductividad y Estabilidad
@@ -493,7 +493,7 @@ Vetas nuevas | La radio y las noticias anuncian «veta abundante de…»: astero
 Nave a la deriva | Señal de socorro: una nave con mineral a bordo que se mina como un asteroide
 Batallas | Las naves caídas dejan restos con carga que se pueden minar
 Otros pilotos | Intercambio directo (/comerciar Nombre): mineral, cajas, objetos y créditos
-* Las vetas nuevas, los socorros y las batallas solo dan minerales de roca: Veldspar, Scordite, Agua Pesada y Pyroxeres.
+* Las vetas nuevas, los socorros y las batallas solo dan minerales de roca: Feldespato, Corindón, Agua Pesada y Piroxeno.
 """},
 ]
 

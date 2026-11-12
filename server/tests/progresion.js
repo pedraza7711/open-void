@@ -48,16 +48,16 @@ console.log('--- La bodega ---');
 comprueba('caben unas veinte unidades', unidades >= 12 && unidades <= 28,
     unidades + ' unidades de ' + Economy.ORE_VOLUME + ' m³');
 comprueba('y la cuenta cuadra: la bodega se puede llenar del todo',
-    Economy.volumeOf({ Veldspar: unidades }) <= BODEGA
-    && Economy.volumeOf({ Veldspar: unidades + 1 }) > BODEGA,
-    Economy.volumeOf({ Veldspar: unidades }) + ' de ' + BODEGA);
+    Economy.volumeOf({ Feldespato: unidades }) <= BODEGA
+    && Economy.volumeOf({ Feldespato: unidades + 1 }) > BODEGA,
+    Economy.volumeOf({ Feldespato: unidades }) + ' de ' + BODEGA);
 comprueba('llena no cabe ni una unidad mas',
-    Economy.unitsThatFit({ Veldspar: unidades }, BODEGA) === 0);
+    Economy.unitsThatFit({ Feldespato: unidades }, BODEGA) === 0);
 comprueba('vacia caben todas',
     Economy.unitsThatFit({}, BODEGA) === unidades);
 // Mezclada: es el caso que se colaba antes, porque se contaban las
 // unidades como si fueran metros cubicos.
-const mezcla = { Veldspar: Math.floor(unidades / 2), Scordite: Math.ceil(unidades / 2) };
+const mezcla = { Feldespato: Math.floor(unidades / 2), Corindón: Math.ceil(unidades / 2) };
 comprueba('y con la bodega mezclada tampoco',
     Economy.unitsThatFit(mezcla, BODEGA) === 0,
     JSON.stringify(mezcla));

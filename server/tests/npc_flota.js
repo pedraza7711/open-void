@@ -59,7 +59,7 @@ function nuevoEvento(campos) {
         planetaId: 'planet_jita_1',
         ciudadId: 'ciudad_banco',
         ciudadNombre: 'Ciudad del banco',
-        recurso: 'Veldspar',
+        recurso: 'Feldespato',
         x: CINTURON.x, y: CINTURON.y, z: CINTURON.z,
         cuantos: 5, mena: 40, impacto: -0.5, semilla: 4242,
         inicio: ahora,
@@ -184,7 +184,7 @@ console.log('--- El ritmo de diseño ---');
         m >= 20, m.toFixed(0) + ' min');
 
     const escasez = nuevoEvento({
-        tipo: 'escasez', recurso: 'Pyroxeres', impacto: 0.5,
+        tipo: 'escasez', recurso: 'Piroxeno', impacto: 0.5,
         duracionEfectoMs: 3 * 60 * 60 * 1000,
     });
     const m2 = Flota.minutosParaAgotar(escasez, 4500);
@@ -276,11 +276,11 @@ let segundosDeVerdad = 0;
     sinEspera();
     const ev = nuevoEvento({ cuantos: 5, mena: 40 });
     const ahora = Date.now();
-    const base = Economy.priceFor('refineria', 'Veldspar');
+    const base = Economy.priceFor('refineria', 'Feldespato');
     const alPrincipio = Eventos.preciosDe([ev], 'refineria', ev.ciudadId, ahora);
     comprueba('mientras la veta esta entera el precio esta hundido',
-        alPrincipio.Veldspar < base * 0.7,
-        alPrincipio.Veldspar + ' frente a ' + base);
+        alPrincipio.Feldespato < base * 0.7,
+        alPrincipio.Feldespato + ' frente a ' + base);
 
     const m = mundo(ev, []);
     let vueltas = 0;
@@ -301,7 +301,7 @@ let segundosDeVerdad = 0;
     comprueba('la ventana del evento sigue abierta', Eventos.enEfecto(ev, Date.now()));
     const alFinal = Eventos.preciosDe([ev], 'refineria', ev.ciudadId, Date.now());
     comprueba('y aun asi el precio ha vuelto a lo normal',
-        alFinal.Veldspar === base, alFinal.Veldspar + ' de ' + base);
+        alFinal.Feldespato === base, alFinal.Feldespato + ' de ' + base);
     comprueba('porque la fuerza del evento la marca el libro, no el reloj',
         Eventos.fuerza(ev, Date.now()) === 0,
         'fuerza ' + Eventos.fuerza(ev, Date.now()));
@@ -523,13 +523,13 @@ console.log('--- La escasez se cubre porque llega carga ---');
 {
     sinEspera();
     const ev = nuevoEvento({
-        tipo: 'escasez', recurso: 'Pyroxeres', impacto: 0.5, volumen: 100,
+        tipo: 'escasez', recurso: 'Piroxeno', impacto: 0.5, volumen: 100,
         duracionEfectoMs: 3 * 60 * 60 * 1000,
     });
-    const base = Economy.priceFor('astillero', 'Pyroxeres');
+    const base = Economy.priceFor('astillero', 'Piroxeno');
     const antes = Eventos.preciosDe([ev], 'astillero', ev.ciudadId, Date.now());
     comprueba('al faltar mineral, la ciudad paga de mas',
-        antes.Pyroxeres > base * 1.3, antes.Pyroxeres + ' frente a ' + base);
+        antes.Piroxeno > base * 1.3, antes.Piroxeno + ' frente a ' + base);
 
     const m = mundo(ev, []);
     let vueltas = 0;
@@ -543,8 +543,8 @@ console.log('--- La escasez se cubre porque llega carga ---');
         ev.movido === ev.volumen, ev.movido + ' de ' + ev.volumen);
     const luego = Eventos.preciosDe([ev], 'astillero', ev.ciudadId, Date.now());
     comprueba('y el precio vuelve a lo normal con la ventana aun abierta',
-        luego.Pyroxeres === base && Eventos.enEfecto(ev, Date.now()),
-        luego.Pyroxeres + ' de ' + base);
+        luego.Piroxeno === base && Eventos.enEfecto(ev, Date.now()),
+        luego.Piroxeno + ' de ' + base);
 }
 
 
@@ -584,7 +584,7 @@ console.log('--- El jugador pica del mismo libro ---');
 // ------------------------------------------------------------
 {
     const ev = nuevoEvento({ cuantos: 2, mena: 40 });
-    const base = Economy.priceFor('refineria', 'Veldspar');
+    const base = Economy.priceFor('refineria', 'Feldespato');
     // Un piloto se lleva la veta entera el solo.
     let saco = 0;
     for (let i = 0; i < 2; i++) {
@@ -594,7 +594,7 @@ console.log('--- El jugador pica del mismo libro ---');
         saco + 'u de ' + ev.volumen);
     const p = Eventos.preciosDe([ev], 'refineria', ev.ciudadId, Date.now());
     comprueba('y hunde el evento igual que lo hundiria la flota',
-        p.Veldspar === base, p.Veldspar + ' de ' + base);
+        p.Feldespato === base, p.Feldespato + ' de ' + base);
 }
 
 

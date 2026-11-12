@@ -154,7 +154,7 @@ async function hasta(cond, ms = 4000) {
     for (const p of [ana, beto, carla]) tp(p, naveA);
     baja(ana, junto); baja(beto, junto); baja(carla, lejos);
     await espera(300);
-    await ana.pide('c_prueba_dote', { creditos: 10000, mineral: { Veldspar: 10 }, objetos: [{ id: 'botiquin', n: 3 }] }, 's_prueba_dote');
+    await ana.pide('c_prueba_dote', { creditos: 10000, mineral: { Feldespato: 10 }, objetos: [{ id: 'botiquin', n: 3 }] }, 's_prueba_dote');
     await beto.pide('c_prueba_dote', { creditos: 2000, mineral: {} }, 's_prueba_dote');
     await carla.pide('c_prueba_dote', { creditos: 500, mineral: {} }, 's_prueba_dote');
     await hasta(() => ana.creditos() === 10000 && beto.creditos() === 2000);
@@ -191,7 +191,7 @@ async function hasta(cond, ms = 4000) {
     comprueba('se abre la mesa para los dos', await hasta(() => ana.trade && ana.trade.estado === 'abierto' && beto.trade && beto.trade.estado === 'abierto'));
     const cartera = ana.cola.filter((x) => x.type === 's_trade_cartera').pop();
     comprueba('la cartera de Ana trae sus cajas libres, no la de contrato', !!cartera && cartera.cajas.some((c) => c.id === caja1)
-        && !cartera.cajas.some((c) => c.id === deContrato) && cartera.mineral.Veldspar === 10,
+        && !cartera.cajas.some((c) => c.id === deContrato) && cartera.mineral.Feldespato === 10,
         cartera ? cartera.cajas.map((c) => c.id).join(',') : 'sin cartera');
 
     console.log('--- Ofertas manipuladas ---');
@@ -209,13 +209,13 @@ async function hasta(cond, ms = 4000) {
     await prueba({ cajas: [caja1, caja1] }, 'ya está en la oferta', 'la misma caja dos veces');
     await prueba({ objetos: [{ id: 'nave_de_guerra', n: 1 }] }, 'no existe', 'un objeto que no existe');
     await prueba({ objetos: [{ id: 'botiquin', n: 50 }] }, 'mochila', 'más botiquines de los que tiene');
-    await prueba({ mineral: { Veldspar: 11 } }, 'mineral', 'más mineral del que tiene');
+    await prueba({ mineral: { Feldespato: 11 } }, 'mineral', 'más mineral del que tiene');
     beto.avisos = [];
     beto.manda('c_trade_oferta', { oferta: { cajas: [caja1] } });
     comprueba('Beto ofrece una caja de Ana', await hasta(() => beto.oyo('no está en tu bodega')), beto.avisos.join(' | '));
 
     console.log('--- Listo, cambios y confirmacion ---');
-    ana.manda('c_trade_oferta', { oferta: { creditos: 3000, mineral: { Veldspar: 5 }, objetos: [{ id: 'botiquin', n: 1 }], cajas: [caja1] } });
+    ana.manda('c_trade_oferta', { oferta: { creditos: 3000, mineral: { Feldespato: 5 }, objetos: [{ id: 'botiquin', n: 1 }], cajas: [caja1] } });
     beto.manda('c_trade_oferta', { oferta: { creditos: 500 } });
     await hasta(() => beto.trade.el.oferta.creditos === 3000 && ana.trade.el.oferta.creditos === 500);
     comprueba('Beto ve la caja de Ana con su detalle', beto.trade.el.oferta.cajas.length === 1 && beto.trade.el.oferta.cajas[0].kg > 0
@@ -242,7 +242,7 @@ async function hasta(cond, ms = 4000) {
     await hasta(() => ana.creditos() === 7400 && beto.creditos() === 4600);
     comprueba('créditos: Ana 10000-3000+400, Beto 2000-400+3000', ana.creditos() === 7400 && beto.creditos() === 4600,
         ana.creditos() + ' / ' + beto.creditos());
-    comprueba('mineral: 5 Veldspar pasan a Beto', Math.round(beto.yo.cargoHold.Veldspar || 0) === 5 && Math.round(ana.yo.cargoHold.Veldspar) === 5,
+    comprueba('mineral: 5 Feldespato pasan a Beto', Math.round(beto.yo.cargoHold.Feldespato || 0) === 5 && Math.round(ana.yo.cargoHold.Feldespato) === 5,
         JSON.stringify(beto.yo.cargoHold));
     const invB = (await beto.pide('c_inventario', {}, 's_inventario')).inv;
     comprueba('el botiquín está en la mochila de Beto', invB.huecos.some((h) => h && h.id === 'botiquin' && h.n === 1));

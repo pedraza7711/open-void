@@ -279,7 +279,7 @@ function celdas(t) {
 function nombreCampo(t, campo) {
     const campos = _campos(t);
     if (campos[campo]) return { nombre: campos[campo][0], unidad: campos[campo][1] };
-    // `prefijo_X`: todos los campos que empiezan por X (p. ej. demand/Veldspar).
+    // `prefijo_X`: todos los campos que empiezan por X (p. ej. demand/Feldespato).
     const partes = campo.split('/');
     if (campos['prefijo_' + partes[0]]) {
         const resto = partes.slice(1).filter((p) => !/^\d+$/.test(p) && p !== 'n').join(' ');

@@ -107,7 +107,7 @@ const HITO = new Map(HITOS.map(([id, nombre, como, premio]) => [id, { id, nombre
 // [id, titulo, texto]. El de la muerte cambia si esta protegido.
 const AVISOS = {
     bodega_llena: ['Bodega llena',
-        'Ya no cabe más. Refina cajas en la bodega (valen más) o véndelo en una ciudad: la Refinería paga ×1,7 el Veldspar y el Scordite; el Astillero, el Pyroxeres. Ampliar la bodega se hace en el TALLER del Astillero o del Puerto.'],
+        'Ya no cabe más. Refina cajas en la bodega (valen más) o véndelo en una ciudad: la Refinería paga ×1,7 el Feldespato y el Corindón; el Astillero, el Piroxeno. Ampliar la bodega se hace en el TALLER del Astillero o del Puerto.'],
     condensador: ['Condensador vacío',
         'El láser gasta el condensador y se ha parado. Espera unos segundos a que se recargue (la barra de abajo) y vuelve a pulsar {F1}.'],
     combustible_bajo: ['Poco combustible',
@@ -148,7 +148,7 @@ const MOMENTO_AVISO = {
 };
 
 // Las materias primas que se pueden buscar, y donde.
-const MINERALES_ROCA = ['Veldspar', 'Scordite', 'Pyroxeres', 'Agua Pesada'];
+const MINERALES_ROCA = ['Feldespato', 'Corindón', 'Piroxeno', 'Agua Pesada'];
 const MINERALES_MAR = ['Salmuera', 'Cristal Abisal', 'Clatrato de Gas'];
 const PECES = ['Sardina Estelar', 'Atún de Plata', 'Bacalao Polar', 'Calamar Abisal'];
 const GASES = ['Hidrógeno', 'Helio-3'];

@@ -34,15 +34,15 @@ function comprueba(nombre, cond, detalle = '') {
 
 const LB = { pur: 900, dur: 900, con: 900, ene: 900, est: 900 };
 fs.writeFileSync(path.join(process.env.NAVES_DATA, 'lotes.json'), JSON.stringify({ version: 1, lotes: {
-    SCOR: { id: 'SCOR', clase: 'Scordite', nombre: 'Scor', attr: LB, muere: Date.now() + 1e9, reservas: 1e6, gastado: 0 },
+    SCOR: { id: 'SCOR', clase: 'Corindón', nombre: 'Scor', attr: LB, muere: Date.now() + 1e9, reservas: 1e6, gastado: 0 },
     CRIS: { id: 'CRIS', clase: 'Cristal Abisal', nombre: 'Cris', attr: LB, muere: Date.now() + 1e9, reservas: 1e6, gastado: 0 },
 } }));
 Lotes.carga();
 
 const nave = () => ({ name: 'Pedraza', token: 'tok', credits: 50000, modulos: {}, shield: 100, armor: 100,
     maxShield: 100, maxArmor: 100, cargoHold: {}, shipModel: 'scout' });
-const casa = () => ({ id: 'casa1', objetos: [], almacen: { Scordite: 200, 'Cristal Abisal': 200 },
-    lotes: { Scordite: { SCOR: 200 }, 'Cristal Abisal': { CRIS: 200 } } });
+const casa = () => ({ id: 'casa1', objetos: [], almacen: { Corindón: 200, 'Cristal Abisal': 200 },
+    lotes: { Corindón: { SCOR: 200 }, 'Cristal Abisal': { CRIS: 200 } } });
 const catalogo = Deco.catalogoParaCliente();
 const deCat = (cat) => catalogo.filter((e) => e.categoria === cat).sort((a, b) => M.material(a.id) - M.material(b.id));
 
@@ -112,9 +112,9 @@ console.log('\nFabricar un mueble');
         Taller.empieza(s, c, 'deco_iluminacion', [], deCat('almacenaje')[0].id).motivo === 'modelo_no_es_de_ese_plano');
     const luces = deCat('iluminacion');
     const grande = luces[luces.length - 1].id;
-    const antes = c.almacen.Scordite + c.almacen['Cristal Abisal'];
+    const antes = c.almacen.Corindón + c.almacen['Cristal Abisal'];
     let r = Taller.empieza(s, c, 'deco_iluminacion', [], grande);
-    const gastado = antes - c.almacen.Scordite - c.almacen['Cristal Abisal'];
+    const gastado = antes - c.almacen.Corindón - c.almacen['Cristal Abisal'];
     comprueba('pide el material de su tamaño', r.ok && Math.abs(gastado - M.material(grande)) <= 1, gastado + ' de ' + M.material(grande));
     const fin = Taller.termina(s, true, '');
     comprueba('sale un mueble con calidad', fin.ok && fin.item.tipo === 'deco' && fin.item.modelo === grande && fin.item.calidad > 0.8,
@@ -122,9 +122,9 @@ console.log('\nFabricar un mueble');
     comprueba('no ocupa sitio en el taller', s.taller.inv.length === 0);
     comprueba('el fijado recuerda el modelo', fin.fijado && fin.fijado.modelo === grande);
     const chica = luces[0].id;
-    const antes2 = c.almacen.Scordite + c.almacen['Cristal Abisal'];
+    const antes2 = c.almacen.Corindón + c.almacen['Cristal Abisal'];
     Taller.empieza(s, c, 'deco_iluminacion', [], chica);
-    comprueba('la pequeña gasta menos', antes2 - c.almacen.Scordite - c.almacen['Cristal Abisal'] < gastado);
+    comprueba('la pequeña gasta menos', antes2 - c.almacen.Corindón - c.almacen['Cristal Abisal'] < gastado);
     Taller.abandona(s);
     const se = Taller.serie(s, c, fin.fijado.id, 2, [], 1000);
     comprueba('en serie', se.ok && se.hechos === 2);

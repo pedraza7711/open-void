@@ -543,7 +543,7 @@ alta seguridad, coherentes con los niveles ya anunciados en los nombres de siste
 > **COMPLETADO.** Amamake tiene ahora un planeta volcánico propio (`planet_amamake_1`,
 > semilla 7.2, 4 ciudades) y un cinturón con minerales que Aura Prime NO vende -Agua
 > Pesada, hasta ahora solo picable arriesgando un aterrizaje en bioma glacial, más
-> Pyroxeres-: sin Veldspar ni Scordite, que siguen siendo la especialidad de Aura. Rens
+> Piroxeno-: sin Feldespato ni Corindón, que siguen siendo la especialidad de Aura. Rens
 > tiene un planeta terrestre propio (`planet_rens_1`, semilla 19.4, 4 ciudades) sin
 > cinturón -no es un sistema minero, es el mercado secundario-. Verificado con un
 > cliente de verdad: se generan las 4 ciudades en cada planeta y los asteroides
@@ -568,13 +568,13 @@ la ruta comercial tenga sentido.
 
 ### 10. [x] Asteroides en Jita
 
-> **COMPLETADO.** Dos asteroides de Veldspar (150 unidades cada uno, la mitad que los
+> **COMPLETADO.** Dos asteroides de Feldespato (150 unidades cada uno, la mitad que los
 > de Aura Prime a propósito: es el cinturón pobre del que se sale, no al que se vuelve)
 > cerca del punto de entrada. Verificado en el mundo real al arrancar el servidor.
 
 Jita es el sistema de entrada (`server/server.js:1245-1247`) y no tiene un solo
 asteroide: el jugador nuevo aparece sin nada que hacer hasta que descubre la puerta a
-Aura Prime. Un cinturón pobre de Veldspar en Jita da los primeros créditos y enseña el
+Aura Prime. Un cinturón pobre de Feldespato en Jita da los primeros créditos y enseña el
 bucle de minería.
 
 - Dificultad: **Baja**
@@ -584,7 +584,7 @@ bucle de minería.
 
 > **COMPLETADO.** Yacimientos de alta riqueza y Puntos de Interés / Ruinas en la superficie planetaria.
 > 
-> - **Yacimientos Mineros Ricos (`server/planet_cities.js` & `server/server.js`):** Generación determinista de vetas de alta concentración por planeta (Pyroxeres rico, Agua Pesada pura, Grieta de Scordite, Veldspar madre). Minar posado sobre un yacimiento multiplica la tasa de extracción de 1.8x a 2.5x.
+> - **Yacimientos Mineros Ricos (`server/planet_cities.js` & `server/server.js`):** Generación determinista de vetas de alta concentración por planeta (Piroxeno rico, Agua Pesada pura, Grieta de Corindón, Feldespato madre). Minar posado sobre un yacimiento multiplica la tasa de extracción de 1.8x a 2.5x.
 > - **Restos y Estructuras de Exploración:** Generación de ruinas, silos abandonados y restos de cargueros naufragados en la superficie planetaria.
 > - **Visualización en el Cliente (`client/scripts/PlanetCity.gd`):** Marcadores flotantesSci-Fi en 3D con nombre, tipo de yacimiento y multiplicador de riqueza visible desde la aproximación atmosférica.
 > - **Pruebas:** `server/tests/contenido_superficie.js` (probado y verificado con 100% de éxito).
@@ -665,14 +665,14 @@ todavía**.
   altitud < 600 (`server/server.js:411`, umbral en 38 y 854). Se mina a 599 m de altura.
 - **Vaciar un asteroide castiga con 30 s de espera** (`server/server.js:388-397`). Hacerlo
   bien produce tiempo muerto.
-- **Fallback de Veldspar**: océano, mar de lava y sobrevolar una ciudad no casan con
+- **Fallback de Feldespato**: océano, mar de lava y sobrevolar una ciudad no casan con
   ninguna rama de bioma (`server/server.js:418-422` contra las etiquetas de 871-884) y
-  caen en el `Veldspar` por defecto de la línea 418. Medio planeta da mineral sin querer.
+  caen en el `Feldespato` por defecto de la línea 418. Medio planeta da mineral sin querer.
 - **⚠️ El desequilibrio es el problema más grave.** La superficie domina al cinturón en
   todos los ejes a la vez: 25 u cada 2,5 s frente a 20 (`server.js:427` contra `368`),
   infinita frente a agotable, sin respawn, y con acceso al mineral más caro. Con
   `ORE_BASE_PRICE` (`server/economy.js:26-31`) y el multiplicador 1,7 del astillero (60),
-  **una bodega de 500 de Pyroxeres son ~30.000 créditos por unos 50 s sobre una cuenca de
+  **una bodega de 500 de Piroxeno son ~30.000 créditos por unos 50 s sobre una cuenca de
   lava**, mientras que **las tres ampliaciones de bodega del juego entero cuestan 15.000**
   (`server/economy.js:184-198`). Consecuencia doble: el cinturón de Aura Prime queda
   obsoleto en cuanto el jugador aprende a bajar a un planeta, y la única progresión que
@@ -932,8 +932,8 @@ sea mejor que volver a vender.
 > saturando en `PENDIENTE_REF = 0.7` para que la ladera más empinada del
 > planeta siga siendo aterrizable, solo que más exigente.
 >
-> **Fallback de Veldspar arreglado de paso**, tal como preveía este punto:
-> océano, mar de lava y estar sobre una ciudad ya no caen en el `Veldspar` por
+> **Fallback de Feldespato arreglado de paso**, tal como preveía este punto:
+> océano, mar de lava y estar sobre una ciudad ya no caen en el `Feldespato` por
 > defecto -ahora paran la extracción con motivo `sin_yacimiento`-, salvo que
 > haya un yacimiento rico (`planet.deposits`) que imponga su propio mineral.
 >
@@ -951,7 +951,7 @@ sea mejor que volver a vender.
 > de código y por el banco unitario de la geometría, no contra un aterrizaje
 > real cronometrado.
 >
-> **Queda fuera a propósito**: el Pyroxeres -el mineral más caro- sigue
+> **Queda fuera a propósito**: el Piroxeno -el mineral más caro- sigue
 > asignado al bioma volcánico, que es el terreno más bajo y llano del
 > planeta (`elevNorm < 0.18`); la pendiente no lo toca porque ese
 > desequilibrio de UBICACIÓN es cosa de 14.4/14.10, no de 14.3.
@@ -961,7 +961,7 @@ incómodas, cerca de los límites ya existentes (`LANDING_SPEED_LIMIT` 14,
 `TOUCHDOWN_ALTITUDE` 14, `server/server.js:42-46`). *Decisión:* cuánto arriesgas el casco
 por bajar donde está lo bueno. Convierte el vuelo atmosférico y el relieve —lo mejor
 construido del proyecto— en la prueba de la minería. De paso arregla el fallback de
-Veldspar.
+Feldespato.
 
 *Añadido a considerar dentro de esta misma propuesta:* que **la pendiente del terreno
 estreche el límite de contacto**, de modo que posarse en cuesta sea de verdad más difícil.
@@ -975,7 +975,7 @@ ambiental resuelve mejor el mismo problema —que el mineral caro esté en terre
 Reparto de responsabilidades: **pendiente = dificultad de ejecución, calor (14.10) = peaje
 del sitio, yacimientos (14.4) = dónde está el mineral.**
 
-*Problema que esto arregla, aparte:* hoy el Pyroxeres, el mineral más caro, está en el
+*Problema que esto arregla, aparte:* hoy el Piroxeno, el mineral más caro, está en el
 bioma volcánico, que es `elevNorm < 0,18` — **las cuencas, el terreno más bajo y plano del
 planeta**. El mejor mineral está en el sitio más fácil, y eso es parte del desequilibrio
 del diagnóstico.
@@ -1015,7 +1015,7 @@ valor a la información. *Dificultad:* Media. *Archivos:* `server/server.js` (38
 
 **14.7 — La demanda de una ciudad se satura**
 
-Volcar 500 de Veldspar en una refinería le hunde el precio un rato. *Decisión:* repartir
+Volcar 500 de Feldespato en una refinería le hunde el precio un rato. *Decisión:* repartir
 la carga entre ciudades y sistemas o tragarse la bajada; convierte los cuatro roles en un
 problema de ruta en vez de una tabla que se consulta una vez. *Dificultad:* Media.
 *Archivos:* `server/economy.js` (26-160), `server/server.js` (1473-1509),
@@ -1135,7 +1135,7 @@ la lava signifique algo.
 **⚠️ Tercer freno sobre la misma actividad.** La 14.2 le cobra condensador, la 14.3 le
 cobra 25-30 s de posado y esto le pone techo por viaje. **Piden una sola pasada de
 equilibrio conjunta, no tres ajustes independientes.** Lo que la salva es el precio: el
-Pyroxeres vale 60 por unidad en astillero contra 14 del Veldspar, así que aunque rinda
+Piroxeno vale 60 por unidad en astillero contra 14 del Feldespato, así que aunque rinda
 menos por viaje compensa de largo. Calibrar para que **quepa una bodega justa en un solo
 aterrizaje**, no dos.
 

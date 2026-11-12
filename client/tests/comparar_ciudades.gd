@@ -22,14 +22,14 @@ func _process(_d: float) -> bool:
 		aire.resize(1128, 634)
 		_imagen(aire, 26, 66, fondo)
 
-		_texto("La misma bodega, dos ciudades: 180 Veldspar, 60 Scordite, 95 Pyroxeres",
+		_texto("La misma bodega, dos ciudades: 180 Feldespato, 60 Corindón, 95 Piroxeno",
 			24, 26, 726, fondo)
 		# Solo el panel, recortado de la captura de 900x620.
 		var reg := Rect2i(455, 8, 430, 300)
 		_imagen(Image.load_from_file(_dir + "/mercado_1.png").get_region(reg), 26, 766, fondo)
 		_imagen(Image.load_from_file(_dir + "/mercado_2.png").get_region(reg), 620, 766, fondo)
-		_texto("Veldspar a 14, Pyroxeres a 35", 17, 30, 1090, fondo)
-		_texto("Veldspar a 4, Pyroxeres a 60", 17, 624, 1090, fondo)
+		_texto("Feldespato a 14, Piroxeno a 35", 17, 30, 1090, fondo)
+		_texto("Feldespato a 4, Piroxeno a 60", 17, 624, 1090, fondo)
 		_texto("El mineral raro vale un 71 % más en el astillero; el común, un 71 % menos.",
 			18, 26, 1130, fondo)
 	if _paso == 20:

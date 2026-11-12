@@ -194,7 +194,7 @@ func _process(_d: float) -> bool:
 	var red := get_root().get_node_or_null("NetworkManager")
 	if red != null:
 		red.eventos_activos = [{
-			"id": "ev_1", "tipo": "descubrimiento", "recurso": "Pyroxeres",
+			"id": "ev_1", "tipo": "descubrimiento", "recurso": "Piroxeno",
 			"hasta": (Time.get_unix_time_from_system() + 3600.0) * 1000.0,
 			"x": derecha.x * 40000.0, "y": derecha.y * 40000.0,
 			"z": derecha.z * 40000.0,
@@ -211,7 +211,7 @@ func _process(_d: float) -> bool:
 		# Uno caducado no puede seguir marcando: mandaria al piloto a un
 		# sitio donde ya no hay nada.
 		red.eventos_activos = [{
-			"id": "ev_2", "tipo": "descubrimiento", "recurso": "Pyroxeres",
+			"id": "ev_2", "tipo": "descubrimiento", "recurso": "Piroxeno",
 			"hasta": (Time.get_unix_time_from_system() - 60.0) * 1000.0,
 			"x": 1000.0, "y": 0.0, "z": 0.0,
 		}]

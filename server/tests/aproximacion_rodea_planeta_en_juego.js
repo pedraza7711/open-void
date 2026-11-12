@@ -84,7 +84,7 @@ const r = Eventos.valida({
     planetaId: M.PRINCIPAL.id,
     ciudadId: 'banco_sin_ciudad',
     ciudadNombre: 'Ciudad del banco',
-    recurso: 'Pyroxeres',
+    recurso: 'Piroxeno',
     x: DESTINO.x, y: DESTINO.y, z: DESTINO.z,
     mena: 12, impacto: 0, semilla: 4242,
     inicio: ahora - 1000,

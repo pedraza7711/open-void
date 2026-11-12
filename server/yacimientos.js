@@ -50,12 +50,12 @@ const INTENTOS = 400;
 const POR_BIOMA = {
     glacial: { biome: 'Glacial (Polos/Agua)', ore: 'Agua Pesada',
         nombres: ['Bolsa de Agua Pesada', 'Glaciar Fósil de Agua Pesada', 'Lente de Hielo Pesado'] },
-    montanoso: { biome: 'Montañoso (Basalto/Veldspar)', ore: 'Veldspar',
-        nombres: ['Veta Madre de Veldspar', 'Filón de Veldspar', 'Cresta de Veldspar'] },
-    volcanico: { biome: 'Volcánico (Lava/Pyroxeres)', ore: 'Pyroxeres',
-        nombres: ['Veta Rica de Pyroxeres', 'Chimenea de Pyroxeres', 'Colada de Pyroxeres'] },
-    desertico: { biome: 'Desértico (Cráteres/Scordite)', ore: 'Scordite',
-        nombres: ['Grieta Profunda de Scordite', 'Hondonada de Scordite', 'Afloramiento de Scordite'] },
+    montanoso: { biome: 'Montañoso (Basalto/Feldespato)', ore: 'Feldespato',
+        nombres: ['Veta Madre de Feldespato', 'Filón de Feldespato', 'Cresta de Feldespato'] },
+    volcanico: { biome: 'Volcánico (Lava/Piroxeno)', ore: 'Piroxeno',
+        nombres: ['Veta Rica de Piroxeno', 'Chimenea de Piroxeno', 'Colada de Piroxeno'] },
+    desertico: { biome: 'Desértico (Cráteres/Corindón)', ore: 'Corindón',
+        nombres: ['Grieta Profunda de Corindón', 'Hondonada de Corindón', 'Afloramiento de Corindón'] },
 };
 
 // Del fondo que hay bajo la lamina al mineral: lo que se forma en un bajio

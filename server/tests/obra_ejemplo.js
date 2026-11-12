@@ -24,7 +24,7 @@ let fallos = 0;
 
 function casa(estilo) {
     return { id: 'casa_foto', ownerToken: 't', platformRadius: 20, estilo, objetos: [], piezas: [], llaves: [],
-        almacen: { Veldspar: 1e6, Pyroxeres: 1e6, 'Cristal Abisal': 1e6, 'Sardina Estelar': 1e6 } };
+        almacen: { Feldespato: 1e6, Piroxeno: 1e6, 'Cristal Abisal': 1e6, 'Sardina Estelar': 1e6 } };
 }
 function pon(c, d) {
     const r = Obra.coloca(c, dueno, Object.assign({ acabado: 'piedra', p: 0, giro: 0 }, d));

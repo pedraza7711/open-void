@@ -43,7 +43,7 @@ const cola = { programados: [], enCurso: [] };
 const PLAN_BUENO = {
     titulo: 'x', resumen: 'x', limitaciones: [],
     eventos: [{
-        clave: 'ataque', tipo: 'batalla', ciudadId: 'c_ast', recurso: 'Pyroxeres',
+        clave: 'ataque', tipo: 'batalla', ciudadId: 'c_ast', recurso: 'Piroxeno',
         minutosDesdeInicio: 0, duracionMin: 0, recuperacionMin: 0,
         cuantos: 8, mena: 0, volumen: 0, impacto: 0, faccionA: 'guardia', faccionB: 'pirata', bandoA: 4,
         titulo: 't', texto: 't', porque: 'p',

@@ -487,51 +487,51 @@ layout_mode = 2
 max_value = 100.0
 show_percentage = false
 
-[node name="RowVeldspar" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+[node name="RowFeldespato" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowVeldspar"]
+[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowFeldespato"]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 13
-text = "🔶 Veldspar"
+text = "🔶 Feldespato"
 
-[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowVeldspar"]
+[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowFeldespato"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)
 text = "0 u"
 horizontal_alignment = 2
 
-[node name="RowScordite" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+[node name="RowCorindón" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowScordite"]
+[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowCorindón"]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 13
-text = "🔷 Scordite"
+text = "🔷 Corindón"
 
-[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowScordite"]
+[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowCorindón"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)
 text = "0 u"
 horizontal_alignment = 2
 
-[node name="RowPyroxeres" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
+[node name="RowPiroxeno" type="HBoxContainer" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox"]
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowPyroxeres"]
+[node name="Name" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowPiroxeno"]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 13
-text = "🟣 Pyroxeres"
+text = "🟣 Piroxeno"
 
-[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowPyroxeres"]
+[node name="Val" type="Label" parent="CanvasLayer/HUD/CargoPanel/Margin/VBox/RowPiroxeno"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 theme_override_colors/font_color = Color(0.75, 0.84, 0.92, 1)

@@ -105,7 +105,7 @@ const desc = Estaciones.genera(SEMILLA, 3);
             equipado: { arma: 'blaster', cargador: 8 }, kit: true } });
     fs.writeFileSync(path.join(DATOS, 'players.json'), JSON.stringify(pj));
     const ahora = Date.now();
-    const r = Eventos.valida({ id: 'ev_pel', tipo: 'derelicto', sistema: MUNDO.INICIO, recurso: 'Veldspar',
+    const r = Eventos.valida({ id: 'ev_pel', tipo: 'derelicto', sistema: MUNDO.INICIO, recurso: 'Feldespato',
         x: 20000, y: 0, z: 0, nivel: 3, semilla: SEMILLA, impacto: 0, inicio: ahora - 5000,
         duracionEfectoMs: 60 * 60 * 1000, duracionRecuperacionMs: 0, texto: 'x', anunciado: true }, ahora);
     fs.writeFileSync(path.join(DATOS, 'eventos.json'), JSON.stringify({ version: 1, eventos: [r.evento] }));

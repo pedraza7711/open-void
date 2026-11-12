@@ -97,7 +97,7 @@ async function hasta(cond, ms) {
 
     const ahora = Date.now();
     const r = Eventos.valida({
-        id: 'ev_estacion_banco', tipo: 'derelicto', sistema: MUNDO.INICIO, recurso: 'Veldspar',
+        id: 'ev_estacion_banco', tipo: 'derelicto', sistema: MUNDO.INICIO, recurso: 'Feldespato',
         x: EST[0], y: EST[1], z: EST[2], nivel: 2, semilla: 777, impacto: 0,
         inicio: ahora - 10 * 1000,
         duracionEfectoMs: 60 * 1000, duracionRecuperacionMs: 0,

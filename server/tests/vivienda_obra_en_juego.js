@@ -103,7 +103,7 @@ const casaObra = (tok) => {
         id: 'casa_obra', ownerToken: tok, ownerName: 'Obrero', systemId: MUNDO.INICIO, planetId: MUNDO.PRINCIPAL.id,
         nx: p.nx, ny: p.ny, nz: p.nz, platformRadius: p.platformRadius, talud: p.talud,
         deckRadius: p.deckRadius, baseRadius: p.baseRadius, seed: 1, nivel: 1, estilo: 'obra',
-        objetos: [], piezas: [], llaves: [], almacen: { Veldspar: 200 }, createdAt: Date.now(),
+        objetos: [], piezas: [], llaves: [], almacen: { Feldespato: 200 }, createdAt: Date.now(),
     };
 };
 
@@ -127,7 +127,7 @@ async function main() {
     const pl = MUNDO.PRINCIPAL.id;
     let r = await pide(a, { type: 'c_obra_poner', tipo: 'suelo', acabado: 'piedra', i: 3, j: 2, p: 0 });
     comprueba('pone un suelo', r && r.ok, r && r.motivo);
-    comprueba('el almacen baja', r && r.almacen && r.almacen.Veldspar === 194, r && JSON.stringify(r.almacen));
+    comprueba('el almacen baja', r && r.almacen && r.almacen.Feldespato === 194, r && JSON.stringify(r.almacen));
     r = await pide(a, { type: 'c_obra_poner', tipo: 'pared', acabado: 'piedra', i: 3, j: 2, p: 0, lado: 'x' });
     comprueba('pone una pared', r && r.ok, r && r.motivo);
     await espera(300);

@@ -2541,13 +2541,13 @@ func configure_as_asteroid() -> void:
 	var metallic := 0.06
 	var roughness := 0.95
 
-	if ore_type == "Scordite":
+	if ore_type == "Corindón":
 		rock_col = Color(0.30, 0.26, 0.18)
 		ore_col = Color(0.86, 0.68, 0.28)
 		coverage = 0.30
 		metallic = 0.75
 		roughness = 0.42
-	elif ore_type == "Pyroxeres":
+	elif ore_type == "Piroxeno":
 		rock_col = Color(0.24, 0.13, 0.12)
 		ore_col = Color(0.85, 0.28, 0.12)
 		emis_col = Color(1.0, 0.32, 0.08)
@@ -2555,7 +2555,7 @@ func configure_as_asteroid() -> void:
 		coverage = 0.26
 		metallic = 0.35
 		roughness = 0.60
-	else: # Veldspar
+	else: # Feldespato
 		rock_col = Color(0.34, 0.32, 0.30)
 		ore_col = Color(0.55, 0.58, 0.62)
 		coverage = 0.22

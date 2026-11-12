@@ -184,11 +184,11 @@ function suspende(c, segundos) {
     comprueba('y el sonar lo dice', c.est.nave && c.est.nave.pesca === 'pairo', c.est.nave && c.est.nave.pesca);
 
     console.log('--- Bodega llena');
-    // Se llena la bodega con lo que haya hueco, de Veldspar, y se sigue pescando.
+    // Se llena la bodega con lo que haya hueco, de Feldespato, y se sigue pescando.
     const hueco = Economy.unitsThatFit(c.est.nave.cargoHold, c.est.nave.cargoCapacity);
     c.ws.close(); await mata();
     const dentro = Object.values(c.est.nave.cargoHold || {}).reduce((a, n) => a + n, 0);
-    ficha(token, { cargoHold: { Veldspar: hueco + dentro } });
+    ficha(token, { cargoHold: { Feldespato: hueco + dentro } });
     arranca(); await listo(PUERTO);
     c = await conecta();
     await hasta(() => c.est.bancos, 8000);

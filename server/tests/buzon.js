@@ -66,11 +66,11 @@ function carta(extra) {
         tipo: 'escasez',
         sistema: 'Jita',
         ciudadId: 'c_ast',
-        recurso: 'Pyroxeres',
+        recurso: 'Piroxeno',
         volumen: 600,
         impacto: 0.5,
         inicio: AHORA + 30 * MIN,
-        texto: 'Falta Pyroxeres en el Astillero Gamma.',
+        texto: 'Falta Piroxeno en el Astillero Gamma.',
         titulo: 'Escasez en el astillero',
         campana: 'camp_1',
     }, extra || {});
@@ -206,12 +206,12 @@ console.log('--- Programado quiere decir inerte ---');
     const antes = AHORA + 10 * MIN;
     const durante = AHORA + 31 * MIN;
     comprueba('antes de su hora no esta en efecto', !Eventos.enEfecto(ev, antes));
-    comprueba('no toca el precio', Eventos.modificadorPrecio([ev], 'c_ast', 'Pyroxeres', antes) === 1.0);
+    comprueba('no toca el precio', Eventos.modificadorPrecio([ev], 'c_ast', 'Piroxeno', antes) === 1.0);
     comprueba('no es un sitio al que ir', !Eventos.navegable(ev, antes));
     comprueba('pero esta vivo: hay que guardarlo', Eventos.vivo(ev, antes));
     comprueba('y no cuenta para el tope del sorteo', Eventos.enCurso([ev], antes).length === 0);
     comprueba('a su hora, si', Eventos.enEfecto(ev, durante) && Eventos.enCurso([ev], durante).length === 1);
-    comprueba('y ahi hunde el precio', Eventos.modificadorPrecio([ev], 'c_ast', 'Pyroxeres', durante) < 1.0);
+    comprueba('y ahi hunde el precio', Eventos.modificadorPrecio([ev], 'c_ast', 'Piroxeno', durante) < 1.0);
 }
 
 

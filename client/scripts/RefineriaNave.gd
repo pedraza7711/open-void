@@ -50,9 +50,9 @@ const FIN_FUNDIDO := 0.9
 # Hasta donde se nota el temblor de la prensa en la camara.
 const ALCANCE_TEMBLOR := 4.5
 const COLORES_MINERAL := {
-	"Veldspar": Color(0.78, 0.55, 0.28),
-	"Scordite": Color(0.48, 0.52, 0.58),
-	"Pyroxeres": Color(0.58, 0.40, 0.74),
+	"Feldespato": Color(0.78, 0.55, 0.28),
+	"Corindón": Color(0.48, 0.52, 0.58),
+	"Piroxeno": Color(0.58, 0.40, 0.74),
 	"Agua Pesada": Color(0.62, 0.84, 0.98),
 	"Salmuera": Color(0.92, 0.8, 0.86),
 	"Cristal Abisal": Color(0.36, 0.78, 0.66),

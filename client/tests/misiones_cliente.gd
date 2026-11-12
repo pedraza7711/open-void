@@ -113,15 +113,15 @@ func _ejecuta() -> void:
 
 	# --- contenedores ---
 	nm.emit_signal("misiones", {"type": "s_contenedores", "refugio": false,
-		"mios": [{"id": "K901", "clave": "4821-QX", "mineral": {"Veldspar": 30}, "cajas": 1, "restanteMs": 5400000,
+		"mios": [{"id": "K901", "clave": "4821-QX", "mineral": {"Feldespato": 30}, "cajas": 1, "restanteMs": 5400000,
 			"estado": "flotando", "sistema": "Jita", "x": 1500, "y": 0, "z": 0},
-			{"id": "K902", "clave": "1111-AB", "mineral": {"Scordite": 4}, "cajas": 0, "restanteMs": 3600000, "estado": "robado"}],
+			{"id": "K902", "clave": "1111-AB", "mineral": {"Corindón": 4}, "cajas": 0, "restanteMs": 3600000, "estado": "robado"}],
 		"llevo": [{"id": "K77", "dueño": "Kira", "mio": false, "abierto": false, "nCajas": 2, "estado": "a_bordo"}]})
 	mis.abre_panel(0)
 	await _frames(2)
 	var t: String = _textos(mis._col_conts)
 	comprueba("F7: tu contenedor con su clave, el GPS y la vida", t.contains("K901") and t.contains("4821-QX")
-		and t.contains("flotando en Jita") and t.contains("30 u de Veldspar") and t.contains("1 h 30 min"), t)
+		and t.contains("flotando en Jita") and t.contains("30 u de Feldespato") and t.contains("1 h 30 min"), t)
 	comprueba("...a qué distancia está", t.contains("a 1.5 km"), t)
 	comprueba("el robado: sin GPS", t.contains("K902") and t.contains("EN MANOS DE ALGUIEN"), t)
 	comprueba("el ajeno que llevas: cerrado, con la clave y Soltar", t.contains("K77 de Kira") and t.contains("cerrado con clave")
@@ -142,15 +142,15 @@ func _ejecuta() -> void:
 	# El tuyo, abierto: elegir.
 	mis.botin("cont_K901")
 	nm.emit_signal("misiones", {"type": "s_contenedor", "libre": 20, "contenedor": {"id": "K901", "mio": true, "abierto": true,
-		"dueño": "Yo", "restanteMs": 5400000, "mineral": {"Veldspar": 30, "Scordite": 4},
-		"cajas": [{"id": "C1", "nombre": "Veldspar refinado", "talla": "M", "kg": 96, "valor": 0}]}})
+		"dueño": "Yo", "restanteMs": 5400000, "mineral": {"Feldespato": 30, "Corindón": 4},
+		"cajas": [{"id": "C1", "nombre": "Feldespato refinado", "talla": "M", "kg": 96, "valor": 0}]}})
 	await _frames(2)
 	v = _textos(mis._ventana)
 	var sp: Array = _spins(mis._ventana)
 	var vs := []
 	for s in sp:
 		vs.append(int(s.value))
-	comprueba("el tuyo: mineral con lo que cabe y las cajas para marcar", v.contains("Tu contenedor K901") and v.contains("Veldspar (30 u)")
+	comprueba("el tuyo: mineral con lo que cabe y las cajas para marcar", v.contains("Tu contenedor K901") and v.contains("Feldespato (30 u)")
 		and v.contains("[C1]") and v.contains("Pasar a la bodega") and vs.has(20) and vs.has(4), v + str(vs))
 	nm.emit_signal("misiones", {"type": "s_contenedor_result", "accion": "saca", "ok": true, "vacio": true,
 		"texto": "Pasas a la bodega 34 u de mineral. El contenedor queda vacío y desaparece."})

@@ -50,8 +50,8 @@ func _process(_d: float) -> bool:
 		_panel.actualiza({
 			"isLanded": true,
 			"landedCityId": c.get("id", ""),
-			"cargoHold": { "Veldspar": 180, "Scordite": 60,
-				"Agua Pesada": 0, "Pyroxeres": 95 },
+			"cargoHold": { "Feldespato": 180, "Corindón": 60,
+				"Agua Pesada": 0, "Piroxeno": 95 },
 			"cargoUsed": 335, "cargoCapacity": 500, "credits": 12480,
 			"armor": 62.0, "maxArmor": 100.0, "hull": 88.0, "maxHull": 100.0,
 		})
@@ -66,7 +66,7 @@ func _process(_d: float) -> bool:
 			"isLanded": true,
 			"landedCityId": "",
 			"townCityId": str(_ciudades[1].get("id", "")),
-			"cargoHold": { "Veldspar": 180 }, "cargoUsed": 180,
+			"cargoHold": { "Feldespato": 180 }, "cargoUsed": 180,
 			"cargoCapacity": 500, "credits": 12480,
 		})
 		return false

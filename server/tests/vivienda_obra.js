@@ -26,7 +26,7 @@ function comprueba(nombre, cond, detalle = '') {
 function casaNueva(estilo = 'obra') {
     return { id: 'casa_o', ownerToken: 'tok_dueno', ownerName: 'D', planetId: 'p', nx: 0, ny: 1, nz: 0,
         platformRadius: 20, deckRadius: 7040, baseRadius: 7030, estilo, objetos: [], piezas: [],
-        almacen: { Veldspar: 1000, 'Cristal Abisal': 50 }, llaves: [] };
+        almacen: { Feldespato: 1000, 'Cristal Abisal': 50 }, llaves: [] };
 }
 const dueno = { token: 'tok_dueno', name: 'D', cargoHold: {} };
 const pon = (casa, d, quien = dueno) => Obra.coloca(casa, quien, Object.assign({ acabado: 'piedra', p: 0 }, d));
@@ -43,7 +43,7 @@ console.log('=== Rejilla ===');
 let casa = casaNueva();
 let r = pon(casa, { tipo: 'suelo', i: 4, j: 0 });
 comprueba('un suelo en la parcela se pone', r.ok, r.motivo || '');
-comprueba('se cobra del almacen', casa.almacen.Veldspar === 994, String(casa.almacen.Veldspar));
+comprueba('se cobra del almacen', casa.almacen.Feldespato === 994, String(casa.almacen.Feldespato));
 comprueba('lleva calidad del lote', r.ok && r.pieza.cal > 0, r.ok ? String(r.pieza.cal) : '');
 r = pon(casa, { tipo: 'suelo', i: 4, j: 0 });
 comprueba('dos piezas en la misma ranura no', !r.ok && r.motivo === 'ocupado', r.motivo);
@@ -146,16 +146,16 @@ comprueba('una columna sobre una fuente no', !r.ok && r.motivo === 'mueble', r.m
 console.log('');
 console.log('=== Material ===');
 casa = casaNueva();
-casa.almacen = { Veldspar: 5 };
+casa.almacen = { Feldespato: 5 };
 r = pon(casa, { tipo: 'suelo', i: 0, j: 0 });
 comprueba('sin material suficiente no', !r.ok && r.motivo === 'faltan_materiales', r.motivo);
-comprueba('y no se saca nada', casa.almacen.Veldspar === 5);
-casa.almacen = { Veldspar: 100 };
+comprueba('y no se saca nada', casa.almacen.Feldespato === 5);
+casa.almacen = { Feldespato: 100 };
 r = pon(casa, { tipo: 'pared_ventana', i: 0, j: 0, lado: 'x' });
 comprueba('una ventana pide vidrio', !r.ok && r.motivo === 'faltan_materiales' && r.falta === 'Vidrio', r.falta || r.motivo);
-casa.almacen = { Veldspar: 100, Pyroxeres: 100 };
+casa.almacen = { Feldespato: 100, Piroxeno: 100 };
 r = pon(casa, { tipo: 'suelo', i: 0, j: 0, acabado: 'metal' });
-comprueba('el metal cuesta mas', r.ok && 200 - casa.almacen.Veldspar - casa.almacen.Pyroxeres === 9,
+comprueba('el metal cuesta mas', r.ok && 200 - casa.almacen.Feldespato - casa.almacen.Piroxeno === 9,
     JSON.stringify(casa.almacen));
 r = Obra.quita(casa, r.pieza.id);
 comprueba('al quitarla vuelve la mitad', r.ok && Object.values(r.vuelto).reduce((a, b) => a + b, 0) === 4, JSON.stringify(r.vuelto || {}));
@@ -163,16 +163,16 @@ comprueba('al quitarla vuelve la mitad', r.ok && Object.values(r.vuelto).reduce(
 console.log('');
 console.log('=== Llaves ===');
 casa = casaNueva();
-const amigo = { token: 'tok_amigo', name: 'Amigo', cargoHold: { Veldspar: 30 }, isOnFoot: true };
+const amigo = { token: 'tok_amigo', name: 'Amigo', cargoHold: { Feldespato: 30 }, isOnFoot: true };
 comprueba('sin llave no construye', !Obra.puedeConstruir(amigo, casa, {}).ok);
 r = Obra.daLlaves(casa, amigo, [{ token: 'tok_amigo', nombre: 'Amigo' }]);
 comprueba('solo el dueño da llaves', !r.ok && r.motivo === 'no_es_tuya');
 r = Obra.daLlaves(casa, dueno, [{ token: 'tok_amigo', nombre: 'Amigo' }, { token: 'tok_dueno', nombre: 'D' }]);
 comprueba('el dueño se la da (y no a si mismo)', r.ok && r.dadas === 1 && casa.llaves.length === 1);
 comprueba('con llave construye', Obra.puedeConstruir(amigo, casa, {}).ok);
-const antes = casa.almacen.Veldspar;
+const antes = casa.almacen.Feldespato;
 r = pon(casa, { tipo: 'suelo', i: 1, j: 1 }, amigo);
-comprueba('el invitado paga con su bodega', r.ok && amigo.cargoHold.Veldspar === 24 && casa.almacen.Veldspar === antes,
+comprueba('el invitado paga con su bodega', r.ok && amigo.cargoHold.Feldespato === 24 && casa.almacen.Feldespato === antes,
     JSON.stringify(amigo.cargoHold));
 const pc = Viviendas.paraCliente(casa, 'tok_amigo');
 comprueba('el invitado ve que tiene llave y no ve el almacen', pc.llave === true && !pc.almacen && pc.piezas.length === 1);
@@ -188,17 +188,17 @@ pon(casa, { tipo: 'pared', i: 0, j: 0, lado: 'x' });
 pon(casa, { tipo: 'suelo', i: 0, j: 0, p: 1 });
 r = Viviendas.cambiaEstilo(casa, { token: 'tok_dueno', credits: 1e6 }, 'basica');
 comprueba('no cae una casa hecha encima de la obra', !r.ok && r.motivo === 'obra_estorba', r.motivo);
-const almacenAntes = casa.almacen.Veldspar;
+const almacenAntes = casa.almacen.Feldespato;
 r = Obra.desmontaTodo(casa);
 comprueba('desmontarlo todo deja la parcela vacia', r.ok && casa.piezas.length === 0 && r.ids.length === 3);
-comprueba('y devuelve material', casa.almacen.Veldspar === almacenAntes + 9, String(casa.almacen.Veldspar - almacenAntes));
+comprueba('y devuelve material', casa.almacen.Feldespato === almacenAntes + 9, String(casa.almacen.Feldespato - almacenAntes));
 
 console.log('');
 console.log('=== Muebles en el piso de arriba ===');
 {
     const Deco = require('../decoracion');
     casa = casaNueva();
-    casa.almacen = { Veldspar: 1e5, 'Cristal Abisal': 1e3 };
+    casa.almacen = { Feldespato: 1e5, 'Cristal Abisal': 1e3 };
     const filas = [-1, 0, 1];
     for (const i of filas) for (const j of filas) pon(casa, { tipo: 'suelo', i, j });
     for (const i of filas) { pon(casa, { tipo: 'pared', i, j: 1, lado: 'z' }); pon(casa, { tipo: 'pared', i, j: -2, lado: 'z' }); }

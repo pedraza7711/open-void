@@ -109,10 +109,10 @@ const CASA = { id: 'casa_R', ownerName: 'Refinador', ...parcelaCasa(0),
     let c = await conecta('Refinador'); const token = c.st.token; c.ws.close();
     await espera(400); await mata();
 
-    // Mineral para 21 cajas de Veldspar y una de Pyroxeres: mas de lo que
+    // Mineral para 21 cajas de Feldespato y una de Piroxeno: mas de lo que
     // aguanta de peso la bodega de la Freelancer (1500 kg, 96 por caja).
     const p = lee('players.json');
-    p.jugadores[token].cargoHold = { Veldspar: 107, Scordite: 3, 'Agua Pesada': 0, Pyroxeres: 5 };
+    p.jugadores[token].cargoHold = { Feldespato: 107, Corindón: 3, 'Agua Pesada': 0, Piroxeno: 5 };
     p.jugadores[token].cargoCapacity = 5000;
     fs.writeFileSync(path.join(DATOS, 'players.json'), JSON.stringify(p));
     fs.writeFileSync(path.join(DATOS, 'viviendas.json'), JSON.stringify({ version: 1, casas: [Object.assign({ ownerToken: token }, CASA)] }));
@@ -128,13 +128,13 @@ const CASA = { id: 'casa_R', ownerName: 'Refinador', ...parcelaCasa(0),
     let r = await pide(c, { type: 'c_refineria_purga' }, 's_refineria');
     comprueba('purgar sin hacer falta, no', r && r.purga === false && r.motivo === 'no_hace_falta_purgar', r && r.motivo);
     r = await pide(c, { type: 'c_refinar' }, 's_refineria');
-    comprueba('arranca el horno en frio y dice que mineral entra', r && r.arranca === true && r.entra && r.entra.Veldspar === 75,
+    comprueba('arranca el horno en frio y dice que mineral entra', r && r.arranca === true && r.entra && r.entra.Feldespato === 75,
         r && JSON.stringify(r.entra));
     comprueba('refina 15 cajas (las que caben de peso) y avisa del resto', r && r.ok && r.hechas === 15 && r.motivo === 'bodega_sin_peso',
         r && JSON.stringify({ ok: r.ok, hechas: r.hechas, motivo: r.motivo }));
     await espera(250);
-    comprueba('el mineral sale de la bodega en el acto', c.st.yo && c.st.yo.cargoHold.Veldspar === 32 && c.st.yo.cargoHold.Pyroxeres === 5
-        && c.st.yo.cargoHold.Scordite === 3, JSON.stringify(c.st.yo && c.st.yo.cargoHold));
+    comprueba('el mineral sale de la bodega en el acto', c.st.yo && c.st.yo.cargoHold.Feldespato === 32 && c.st.yo.cargoHold.Piroxeno === 5
+        && c.st.yo.cargoHold.Corindón === 3, JSON.stringify(c.st.yo && c.st.yo.cargoHold));
     r = await pide(c, { type: 'c_refinar' }, 's_refineria');
     comprueba('volver a refinar con la cola llena de peso, no', r && !r.ok && r.motivo === 'bodega_sin_peso', r && r.motivo);
 
@@ -146,8 +146,8 @@ const CASA = { id: 'casa_R', ownerName: 'Refinador', ...parcelaCasa(0),
     comprueba('recien salida esta al rojo: no se levanta', r && !r.ok && r.motivo === 'caliente', r && r.motivo);
     comprueba('y la maquina dice cuanto le queda', c.st.refineria && c.st.refineria.caliente > 0 && c.st.refineria.enfriadoS === ENFRIADO_S,
         c.st.refineria && String(c.st.refineria.caliente));
-    comprueba('es mineral refinado: 5 u de Veldspar, sin valor fijo', primera && primera.mineral === 'Veldspar' && primera.unidades === 5
-        && primera.producto === 'ref_veldspar' && primera.mia, primera && JSON.stringify([primera.nombre, primera.unidades, primera.kg]));
+    comprueba('es mineral refinado: 5 u de Feldespato, sin valor fijo', primera && primera.mineral === 'Feldespato' && primera.unidades === 5
+        && primera.producto === 'ref_feldespato' && primera.mia, primera && JSON.stringify([primera.nombre, primera.unidades, primera.kg]));
     await espera(REFINADO_S * 2000 + 400);
     comprueba('con la bandeja ocupada no sale otra', enBandeja(c).length === 1 && enBodega(c).length === 1, String(enBodega(c).length));
     comprueba('y la maquina dice que espera', c.st.refineria && c.st.refineria.esperando && c.st.refineria.cola === 14,
@@ -217,7 +217,7 @@ const CASA = { id: 'casa_R', ownerName: 'Refinador', ...parcelaCasa(0),
     // puerto_industrial paga como una refineria; sin ventas previas, sin oferta local.
     // La caja sale del lote comun (pureza 300) y la refineria la deja en 330
     // (lotes.js, cajas.js): se paga por esa pureza.
-    const esperado = Economy.valorRefinado({ mineral: 'Veldspar', unidades: 5, estado: 100, attr: { pur: 330 } },
+    const esperado = Economy.valorRefinado({ mineral: 'Feldespato', unidades: 5, estado: 100, attr: { pur: 330 } },
         Economy.priceTable('refineria'), Economy.ENTREGA_A_MANO);
     comprueba('se vende en la bahia', r && r.ok && r.caja.ubicacion.tipo === 'vendida' && r.venta && r.venta.total === esperado,
         r && (r.ok ? `${r.venta && r.venta.total} cr (esperado ${esperado})` : r.motivo));

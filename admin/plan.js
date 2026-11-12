@@ -211,7 +211,7 @@ function eventoVacio(catalogo, ciudadId) {
         clave: 'escasez',
         tipo: 'escasez',
         ciudadId: ciudadId || '',
-        recurso: (catalogo && catalogo.recursos && catalogo.recursos[0]) || 'Veldspar',
+        recurso: (catalogo && catalogo.recursos && catalogo.recursos[0]) || 'Feldespato',
         minutosDesdeInicio: 0,
         duracionMin: 0,
         recuperacionMin: 0,

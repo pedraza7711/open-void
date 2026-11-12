@@ -102,11 +102,11 @@ var active_ships := {}
 	get_root().add_child(_main)
 	var nave_esc := load("res://scenes/Ship.tscn") as PackedScene
 	var rocas := [
-		["ast_veldspar_1", "Veldspar", Vector3(60, 5, 40)],
-		["ast_veldspar_2", "Veldspar", Vector3(-75, -15, 65)],
-		["ast_scordite_1", "Scordite", Vector3(90, 15, -30)],
-		["ast_scordite_2", "Scordite", Vector3(-95, 10, -55)],
-		["ast_pyroxeres_1", "Pyroxeres", Vector3(120, -25, 95)],
+		["ast_feldespato_1", "Feldespato", Vector3(60, 5, 40)],
+		["ast_feldespato_2", "Feldespato", Vector3(-75, -15, 65)],
+		["ast_corindon_1", "Corindón", Vector3(90, 15, -30)],
+		["ast_corindon_2", "Corindón", Vector3(-95, 10, -55)],
+		["ast_piroxeno_1", "Piroxeno", Vector3(120, -25, 95)],
 	]
 	# El yacimiento se aparta del origen para que la estacion no lo tape.
 	var desvio := Vector3(1800, 0, 900)
@@ -144,7 +144,7 @@ var active_ships := {}
 		["09_destello_tapado", desvio + Vector3(60, 5, 40) - sol * 60.0, desvio + Vector3(60, 5, 40) + sol * 10.0],
 		# Las rocas minables de cerca, con el sol de lado (asteroides de RockForm).
 		["10_minable_cerca", desvio + Vector3(60, 5, 40) + sol.cross(Vector3.UP).normalized() * 34.0 + Vector3(0, 8, 0), desvio + Vector3(60, 5, 40)],
-		["11_minable_pyroxeres", desvio + Vector3(120, -25, 95) + (sol + sol.cross(Vector3.UP).normalized()).normalized() * 36.0, desvio + Vector3(120, -25, 95)],
+		["11_minable_piroxeno", desvio + Vector3(120, -25, 95) + (sol + sol.cross(Vector3.UP).normalized()).normalized() * 36.0, desvio + Vector3(120, -25, 95)],
 		# Un metro de grava y medianas a tiro de piedra, sol de lado.
 		["12_rocas_cerca", desvio + Vector3(-300, 40, 200), desvio + Vector3(-300, 40, 200) + sol.cross(Vector3.UP).normalized() * 200.0],
 	]

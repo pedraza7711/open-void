@@ -29,10 +29,10 @@ function comprueba(nombre, cond, detalle = '') {
 const LB = { pur: 900, dur: 900, con: 900, ene: 900, est: 900 };
 const LM = { pur: 100, dur: 100, con: 100, ene: 100, est: 100 };
 fs.writeFileSync(path.join(process.env.NAVES_DATA, 'lotes.json'), JSON.stringify({ version: 1, lotes: {
-    BUENO: { id: 'BUENO', clase: 'Veldspar', nombre: 'Bueno', attr: LB, muere: Date.now() + 1e9, reservas: 1e6, gastado: 0 },
-    MALO: { id: 'MALO', clase: 'Veldspar', nombre: 'Malo', attr: LM, muere: Date.now() + 1e9, reservas: 1e6, gastado: 0 },
+    BUENO: { id: 'BUENO', clase: 'Feldespato', nombre: 'Bueno', attr: LB, muere: Date.now() + 1e9, reservas: 1e6, gastado: 0 },
+    MALO: { id: 'MALO', clase: 'Feldespato', nombre: 'Malo', attr: LM, muere: Date.now() + 1e9, reservas: 1e6, gastado: 0 },
     CRIS: { id: 'CRIS', clase: 'Cristal Abisal', nombre: 'Cris', attr: LB, muere: Date.now() + 1e9, reservas: 1e6, gastado: 0 },
-    SCOR: { id: 'SCOR', clase: 'Scordite', nombre: 'Scor', attr: LB, muere: Date.now() + 1e9, reservas: 1e6, gastado: 0 },
+    SCOR: { id: 'SCOR', clase: 'Corindón', nombre: 'Scor', attr: LB, muere: Date.now() + 1e9, reservas: 1e6, gastado: 0 },
 } }));
 Lotes.carga();
 
@@ -41,8 +41,8 @@ function nave() {
         maxShield: 100, maxArmor: 100, cargoHold: {} };
 }
 function casa() {
-    return { id: 'casa1', almacen: { Veldspar: 40, 'Cristal Abisal': 20, Scordite: 30 },
-        lotes: { Veldspar: { BUENO: 20, MALO: 20 }, 'Cristal Abisal': { CRIS: 20 }, Scordite: { SCOR: 30 } } };
+    return { id: 'casa1', almacen: { Feldespato: 40, 'Cristal Abisal': 20, Corindón: 30 },
+        lotes: { Feldespato: { BUENO: 20, MALO: 20 }, 'Cristal Abisal': { CRIS: 20 }, Corindón: { SCOR: 30 } } };
 }
 const fijo = (v) => () => v;
 
@@ -50,14 +50,14 @@ console.log('\nCalidad desde los lotes');
 {
     const s = nave(), c = casa();
     const ops = Taller.opciones(s, c, 'comp_placa')[0];
-    comprueba('el almacén da una opción por lote', ops.filter((o) => o.clase === 'Veldspar').length === 2, ops.map((o) => o.id).join(', '));
-    let r = Taller.empieza(s, c, 'comp_placa', ['alm|Veldspar|BUENO']);
+    comprueba('el almacén da una opción por lote', ops.filter((o) => o.clase === 'Feldespato').length === 2, ops.map((o) => o.id).join(', '));
+    let r = Taller.empieza(s, c, 'comp_placa', ['alm|Feldespato|BUENO']);
     comprueba('empezar con el lote bueno', r.ok, JSON.stringify(r.proto && r.proto.stats));
     comprueba('calidad alta', r.proto.stats.dur.base === 0.9);
-    comprueba('se gastan los ingredientes', c.almacen.Veldspar === 30 && c.lotes.Veldspar.BUENO === 10);
+    comprueba('se gastan los ingredientes', c.almacen.Feldespato === 30 && c.lotes.Feldespato.BUENO === 10);
     comprueba('no se puede empezar otro', Taller.empieza(s, c, 'comp_placa', []).motivo === 'ya_hay_prototipo');
     Taller.termina(s, false);
-    r = Taller.empieza(s, c, 'comp_placa', ['alm|Veldspar|MALO']);
+    r = Taller.empieza(s, c, 'comp_placa', ['alm|Feldespato|MALO']);
     comprueba('con el malo, calidad baja', r.proto.stats.dur.base === 0.1);
     Taller.abandona(s);
     comprueba('sin mineral no se fabrica', Taller.empieza(s, { id: 'x', almacen: {}, lotes: {} }, 'comp_placa', []).motivo === 'faltan_ingredientes');
@@ -66,7 +66,7 @@ console.log('\nCalidad desde los lotes');
 console.log('\nExperimentar');
 {
     const s = nave(), c = casa();
-    Taller.empieza(s, c, 'comp_placa', ['alm|Veldspar|BUENO']);
+    Taller.empieza(s, c, 'comp_placa', ['alm|Feldespato|BUENO']);
     const pr = Taller.probabilidades(s.taller.proto, 'dur');
     comprueba('las probabilidades se ven antes', pr.exito > 0.5 && pr.critico === 0.02, JSON.stringify(pr));
     let r = Taller.experimenta(s, 'dur', fijo(0.5));
@@ -75,7 +75,7 @@ console.log('\nExperimentar');
     comprueba('fallo resta 0,01', r.resultado === 'fallo' && s.taller.proto.stats.dur.mejora === 0.01);
     r = Taller.experimenta(s, 'est', fijo(0.001));
     comprueba('el crítico rompe el prototipo', r.resultado === 'roto' && !s.taller.proto);
-    Taller.empieza(s, c, 'comp_placa', ['alm|Veldspar|BUENO']);
+    Taller.empieza(s, c, 'comp_placa', ['alm|Feldespato|BUENO']);
     const puntos = s.taller.proto.puntos;
     for (let i = 0; i < 20; i++) Taller.experimenta(s, 'dur', fijo(0.5));
     comprueba('no se pasa de los puntos', s.taller.proto.usados === puntos, puntos + ' puntos');
@@ -89,7 +89,7 @@ console.log('\nPiezas y serie');
 {
     const s = nave(), c = casa();
     // Componentes: 3 placas buenas.
-    for (let i = 0; i < 3; i++) { Taller.empieza(s, c, 'comp_placa', ['alm|Veldspar|BUENO', ]); Taller.termina(s, false); }
+    for (let i = 0; i < 3; i++) { Taller.empieza(s, c, 'comp_placa', ['alm|Feldespato|BUENO', ]); Taller.termina(s, false); }
     comprueba('el blindaje no se sabe al principio', Taller.empieza(s, c, 'pz_blindaje', []).motivo === 'no_sabes_ese_plano');
     comprueba('aprender el plano', Taller.aprende(s, 'pz_blindaje').ok);
     const r = Taller.empieza(s, c, 'pz_blindaje', []);
@@ -122,14 +122,14 @@ console.log('\nPiezas y serie');
     comprueba('averiada no da nada', s.maxArmor === antes);
     // Reparar: necesita un componente.
     comprueba('reparar sin componentes no', Taller.repara(s, p.id).motivo === 'sin_componentes');
-    Taller.empieza(s, c, 'comp_placa', ['alm|Veldspar|MALO']); Taller.termina(s, false);
+    Taller.empieza(s, c, 'comp_placa', ['alm|Feldespato|MALO']); Taller.termina(s, false);
     const rp = Taller.repara(s, p.id);
     comprueba('reparar pierde un 10 %', rp.ok && p.aguanteMax === Math.round(Math.round((4 + 16 * p.stats.aguante) * 3600) * 0.9) && p.aguante === p.aguanteMax);
     // Serie con el fijado de una placa.
-    Taller.empieza(s, c, 'comp_placa', ['alm|Veldspar|BUENO']);
+    Taller.empieza(s, c, 'comp_placa', ['alm|Feldespato|BUENO']);
     const f = Taller.termina(s, true).fijado;
     const ahora = Date.now();
-    const se = Taller.serie(s, c, f.id, 2, ['alm|Scordite|SCOR'], ahora);
+    const se = Taller.serie(s, c, f.id, 2, ['alm|Corindón|SCOR'], ahora);
     comprueba('en serie', se.ok && se.hechos === 2 && s.taller.cola.length === 2);
     comprueba('nada sale antes de tiempo', Taller.avanza(s, ahora + 5000).length === 0);
     const hechos = Taller.avanza(s, ahora + 25000);
@@ -141,7 +141,7 @@ console.log('\nCajas refinadas');
 {
     const s = nave(), c = { id: 'casa2', almacen: {}, lotes: {} };
     for (let i = 0; i < 2; i++) {
-        Cajas.crea({ producto: 'ref_veldspar', token: 'tok', attr: { pur: 990, dur: 800, con: 100, ene: 100, est: 700 }, lote: 'BUENO' },
+        Cajas.crea({ producto: 'ref_feldespato', token: 'tok', attr: { pur: 990, dur: 800, con: 100, ene: 100, est: 700 }, lote: 'BUENO' },
             { tipo: 'casa', token: 'tok', casaId: 'casa2' });
     }
     const ops = Taller.opciones(s, c, 'comp_placa')[0];

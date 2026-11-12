@@ -96,10 +96,10 @@
 	"Escolta cerrada.": "Escort closed.", " Cobras {{0}} cr.": " You get {{0}} cr.", " No cobras.": " You get nothing.", "Hecho.": "Done.",
 
 	"Glacial (Polos/Agua)": "Glacial (Poles/Water)", "Bolsa de Agua Pesada": "Heavy Water Pocket", "Glaciar Fósil de Agua Pesada": "Heavy Water Fossil Glacier",
-	"Lente de Hielo Pesado": "Heavy Ice Lens", "Veta Madre de Veldspar": "Veldspar Mother Vein", "Filón de Veldspar": "Veldspar Lode", "Cresta de Veldspar": "Veldspar Ridge",
-	"Volcánico (Lava/Pyroxeres)": "Volcanic (Lava/Pyroxeres)", "Veta Rica de Pyroxeres": "Pyroxeres Rich Vein", "Chimenea de Pyroxeres": "Pyroxeres Chimney",
-	"Desértico (Cráteres/Scordite)": "Desert (Craters/Scordite)", "Grieta Profunda de Scordite": "Scordite Deep Rift", "Hondonada de Scordite": "Scordite Hollow",
-	"Afloramiento de Scordite": "Scordite Outcrop", "Océano (Bajío)": "Ocean (Shoal)", "Lente de Salmuera de Litio": "Lithium Brine Lens", "Poza de Salmuera": "Brine Pool",
+	"Lente de Hielo Pesado": "Heavy Ice Lens", "Veta Madre de Feldespato": "Feldspar Mother Vein", "Filón de Feldespato": "Feldspar Lode", "Cresta de Feldespato": "Feldspar Ridge",
+	"Volcánico (Lava/Piroxeno)": "Volcanic (Lava/Pyroxene)", "Veta Rica de Piroxeno": "Pyroxene Rich Vein", "Chimenea de Piroxeno": "Pyroxene Chimney",
+	"Desértico (Cráteres/Corindón)": "Desert (Craters/Corundum)", "Grieta Profunda de Corindón": "Corundum Deep Rift", "Hondonada de Corindón": "Corundum Hollow",
+	"Afloramiento de Corindón": "Corundum Outcrop", "Océano (Bajío)": "Ocean (Shoal)", "Lente de Salmuera de Litio": "Lithium Brine Lens", "Poza de Salmuera": "Brine Pool",
 	"Bajío Salino": "Salt Shoal", "Océano (Plataforma)": "Ocean (Shelf)", "Arrecife de Cristal Abisal": "Abyssal Crystal Reef", "Lecho de Cristal Abisal": "Abyssal Crystal Bed",
 	"Pradera de Cristal Abisal": "Abyssal Crystal Meadow", "Océano (Fosa)": "Ocean (Trench)", "Bolsa de Clatrato": "Clathrate Pocket", "Fumarola de Clatrato": "Clathrate Vent",
 	"Campo de Clatrato de Gas": "Gas Clathrate Field"

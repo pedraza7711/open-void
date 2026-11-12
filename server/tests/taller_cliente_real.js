@@ -50,16 +50,16 @@ const mata = (s) => new Promise((res) => {
     const lote = (id, clase, nombre, attr, excepcional = '') => ({ id, clase, sistema: MUNDO_CASAS.INICIO, nombre, attr, excepcional,
         nace: ahora - 3 * 864e5, muere: ahora + 9 * 864e5, reservas: 9000, gastado: 1200, descubridor: 'Forjadora' });
     fs.writeFileSync(path.join(DATOS, 'lotes.json'), JSON.stringify({ version: 1, lotes: {
-        LORVANE: lote('LORVANE', 'Veldspar', 'Orvane', { pur: 820, dur: 910, con: 260, ene: 180, est: 760 }, 'dur'),
-        LKESSA: lote('LKESSA', 'Veldspar', 'Kessamir', { pur: 340, dur: 420, con: 120, ene: 90, est: 380 }),
-        LSALIR: lote('LSALIR', 'Scordite', 'Salir', { pur: 610, dur: 330, con: 780, ene: 240, est: 520 }),
+        LORVANE: lote('LORVANE', 'Feldespato', 'Orvane', { pur: 820, dur: 910, con: 260, ene: 180, est: 760 }, 'dur'),
+        LKESSA: lote('LKESSA', 'Feldespato', 'Kessamir', { pur: 340, dur: 420, con: 120, ene: 90, est: 380 }),
+        LSALIR: lote('LSALIR', 'Corindón', 'Salir', { pur: 610, dur: 330, con: 780, ene: 240, est: 520 }),
         LCRIS: lote('LCRIS', 'Cristal Abisal', 'Tenvel', { pur: 900, dur: 260, con: 850, ene: 300, est: 640 }),
     } }));
     const pj = JSON.parse(fs.readFileSync(path.join(DATOS, 'players.json'), 'utf8'));
     Object.assign(pj.jugadores[token], {
         credits: 40000,
-        cargoHold: { Veldspar: 14, Scordite: 6, 'Agua Pesada': 0, Pyroxeres: 0 },
-        lotes: { Veldspar: { LORVANE: 8 }, Scordite: { LSALIR: 6 } },
+        cargoHold: { Feldespato: 14, Corindón: 6, 'Agua Pesada': 0, Piroxeno: 0 },
+        lotes: { Feldespato: { LORVANE: 8 }, Corindón: { LSALIR: 6 } },
         taller: { planos: ['comp_placa', 'comp_bobina', 'comp_inyector', 'comp_celda', 'comp_filtro', 'cons_botiquin', 'pz_blindaje', 'pz_laser'] },
     });
     fs.writeFileSync(path.join(DATOS, 'players.json'), JSON.stringify(pj));
@@ -67,8 +67,8 @@ const mata = (s) => new Promise((res) => {
         id: 'casa_real', ownerToken: token, ownerName: 'Forjadora', ...parcelaCasa(0),
         
         seed: 1, nivel: 1, seqDeco: 1, createdAt: ahora, objetos: [],
-        almacen: { Veldspar: 80, Scordite: 40, 'Cristal Abisal': 30 },
-        lotes: { Veldspar: { LORVANE: 50, LKESSA: 30 }, Scordite: { LSALIR: 40 }, 'Cristal Abisal': { LCRIS: 30 } },
+        almacen: { Feldespato: 80, Corindón: 40, 'Cristal Abisal': 30 },
+        lotes: { Feldespato: { LORVANE: 50, LKESSA: 30 }, Corindón: { LSALIR: 40 }, 'Cristal Abisal': { LCRIS: 30 } },
     }] }));
     s = arranca(); await listo(PUERTO);
     const args = ['--path', CLIENTE, '--script', 'tests/taller_juego_real.gd'];

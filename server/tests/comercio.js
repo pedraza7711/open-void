@@ -88,15 +88,15 @@ ok('ofertas manipuladas: se rechazan enteras', () => {
         { objetos: [{ id: 'botiquin', n: 2.5 }] }, { objetos: [{ id: 'nave_entera', n: 1 }] },
         { objetos: [{ id: 'botiquin' }] }, { objetos: 'botiquin' },
         { objetos: new Array(30).fill({ id: 'botiquin', n: 1 }) },
-        { mineral: { Veldspar: -5 } }, { mineral: { Veldspar: 0.5 } }, { mineral: [5] },
+        { mineral: { Feldespato: -5 } }, { mineral: { Feldespato: 0.5 } }, { mineral: [5] },
         { cajas: ['C1', 'C1'] }, { cajas: [7] }, { cajas: new Array(20).fill(0).map((_, i) => 'C' + i) },
         null, 'todo', 42,
     ];
     for (const b of malas) assert(!C.normalizaOferta(b).ok, 'deberia rechazar ' + JSON.stringify(b));
     const r = C.normalizaOferta({ creditos: 250, objetos: [{ id: 'botiquin', n: 2 }, { id: 'botiquin', n: 1 }],
-        mineral: { Veldspar: 10, Scordite: 0 }, cajas: ['C5'] });
+        mineral: { Feldespato: 10, Corindón: 0 }, cajas: ['C5'] });
     assert(r.ok);
-    assert.deepStrictEqual(r.oferta, { creditos: 250, objetos: [{ id: 'botiquin', n: 3 }], mineral: { Veldspar: 10 }, cajas: ['C5'] });
+    assert.deepStrictEqual(r.oferta, { creditos: 250, objetos: [{ id: 'botiquin', n: 3 }], mineral: { Feldespato: 10 }, cajas: ['C5'] });
 });
 
 ok('lo ofrecido tiene que estar en la cartera', () => {
@@ -105,14 +105,14 @@ ok('lo ofrecido tiene que estar en la cartera', () => {
     const cajaLibre = { id: 'C1', contratoId: '' };
     const cajaContrato = { id: 'C2', contratoId: '#4701' };
     const cajaRescate = { id: 'C3', contratoId: '#4702', rescate: true };
-    const cartera = { creditos: 500.7, inv, carga: { Veldspar: 20.9 }, cajas: [cajaLibre, cajaContrato, cajaRescate],
+    const cartera = { creditos: 500.7, inv, carga: { Feldespato: 20.9 }, cajas: [cajaLibre, cajaContrato, cajaRescate],
         encima: (c) => c.id === 'C9' };
     const of = (x) => Object.assign(C.ofertaVacia(), x);
     assert.strictEqual(C.faltaEnCartera(of({ creditos: 500 }), cartera), '');
     assert.strictEqual(C.faltaEnCartera(of({ creditos: 501 }), cartera), 'sin_creditos');
     assert.strictEqual(C.faltaEnCartera(of({ objetos: [{ id: 'botiquin', n: 4 }] }), cartera), 'sin_objetos');
-    assert.strictEqual(C.faltaEnCartera(of({ mineral: { Veldspar: 20 } }), cartera), '');
-    assert.strictEqual(C.faltaEnCartera(of({ mineral: { Veldspar: 21 } }), cartera), 'sin_mineral');
+    assert.strictEqual(C.faltaEnCartera(of({ mineral: { Feldespato: 20 } }), cartera), '');
+    assert.strictEqual(C.faltaEnCartera(of({ mineral: { Feldespato: 21 } }), cartera), 'sin_mineral');
     assert.strictEqual(C.faltaEnCartera(of({ mineral: { Iridio: 1 } }), cartera), 'sin_mineral');
     assert.strictEqual(C.faltaEnCartera(of({ cajas: ['C1', 'C3'] }), cartera), '');
     assert.strictEqual(C.faltaEnCartera(of({ cajas: ['C2'] }), cartera), 'caja_de_contrato');
@@ -130,9 +130,9 @@ ok('lo que se recibe tiene que caber (contando lo que sale)', () => {
     assert.strictEqual(Inventario.cuenta(s, 'botiquin'), 5);
     assert.strictEqual(Inventario.cuenta(inv, 'pistola_ligera'), Inventario.HUECOS, 'la simulacion no toca la mochila de verdad');
     // 25 m³ por unidad (economy.js): en 500 m³ caben 20.
-    assert.strictEqual(C.simulaCarga({ Veldspar: 18 }, 500, {}, { Scordite: 3 }), null);
-    assert.deepStrictEqual(C.simulaCarga({ Veldspar: 18 }, 500, { Veldspar: 8 }, { Scordite: 10 }), { Veldspar: 10, Scordite: 10 });
-    assert(C.simulaCarga({ Veldspar: 50 }, 500, { Veldspar: 1 }, {}), 'sobrecargado de antes, puede dar sin recibir');
+    assert.strictEqual(C.simulaCarga({ Feldespato: 18 }, 500, {}, { Corindón: 3 }), null);
+    assert.deepStrictEqual(C.simulaCarga({ Feldespato: 18 }, 500, { Feldespato: 8 }, { Corindón: 10 }), { Feldespato: 10, Corindón: 10 });
+    assert(C.simulaCarga({ Feldespato: 50 }, 500, { Feldespato: 1 }, {}), 'sobrecargado de antes, puede dar sin recibir');
 });
 
 ok('las cajas ofrecidas quedan bloqueadas mientras la mesa esta abierta', () => {
@@ -167,7 +167,7 @@ const pl = { id: 'planeta_x', systemId: 'Jita', x: 0, y: 0, z: 0, radius: 7000 }
 const origen = { puesto: { id: 'P_ORIGEN', nombre: 'Origen', tipo: 'puerto_industrial', nx: 1, ny: 0, nz: 0 }, planeta: pl };
 const destino = { puesto: { id: 'P_DESTINO', nombre: 'Destino', tipo: 'puerto_industrial', nx: 0, ny: 1, nz: 0 }, planeta: pl };
 const mundo = { puestos: [origen, destino], saltos: () => 1 };
-const nuevaCaja = (tok) => Cajas.crea({ producto: 'ref_veldspar', token: tok }, { tipo: 'bodega', token: tok, x: 1, y: 0.08, z: 1, giro: 0 });
+const nuevaCaja = (tok) => Cajas.crea({ producto: 'ref_feldespato', token: tok }, { tipo: 'bodega', token: tok, x: 1, y: 0.08, z: 1, giro: 0 });
 const huecos = (k) => new Array(k).fill(0).map((_, i) => ({ ranura: i + 1, nivel: 0 }));
 
 ok('encargo: la garantia sale al publicar y vuelve al retirar', () => {

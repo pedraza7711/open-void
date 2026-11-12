@@ -73,7 +73,7 @@ const CASA = { id: 'casa_A', ownerName: 'Almacenista', systemId: M.INICIO, plane
     await espera(400); await mata();
 
     const p = lee('players.json');
-    p.jugadores[token].cargoHold = { Veldspar: 15, Scordite: 4, 'Agua Pesada': 0, Pyroxeres: 0 };
+    p.jugadores[token].cargoHold = { Feldespato: 15, Corindón: 4, 'Agua Pesada': 0, Piroxeno: 0 };
     p.jugadores[token].cargoCapacity = 5000;
     fs.writeFileSync(path.join(DATOS, 'players.json'), JSON.stringify(p));
     fs.writeFileSync(path.join(DATOS, 'viviendas.json'), JSON.stringify({ version: 1, casas: [Object.assign({ ownerToken: token }, CASA)] }));
@@ -86,28 +86,28 @@ const CASA = { id: 'casa_A', ownerName: 'Almacenista', systemId: M.INICIO, plane
     const suma = (r) => Object.values(r.cargoHold).reduce((a, b) => a + b, 0) + Object.values(r.almacen).reduce((a, b) => a + b, 0);
 
     console.log('--- Permisos ---');
-    let r = await pide(c, { type: 'c_home_store', item: 'Veldspar', cantidad: 5 });
+    let r = await pide(c, { type: 'c_home_store', item: 'Feldespato', cantidad: 5 });
     comprueba('desde la nave no', r && !r.ok && r.motivo === 'no_estas_a_pie', r && r.motivo);
     c.ws.send(JSON.stringify(Object.assign({ type: 'c_disembark', escala: 1 }, pose(3)))); await espera(200);
     c.ws.send(JSON.stringify(Object.assign({ type: 'c_foot_pose' }, pose(300)))); await espera(200);
-    r = await pide(c, { type: 'c_home_store', item: 'Veldspar', cantidad: 5 });
+    r = await pide(c, { type: 'c_home_store', item: 'Feldespato', cantidad: 5 });
     comprueba('a 300 m no', r && !r.ok && r.motivo === 'estas_lejos', r && r.motivo);
     c.ws.send(JSON.stringify(Object.assign({ type: 'c_foot_pose' }, pose(6)))); await espera(200);
 
     console.log('--- Guardar y sacar por la red ---');
-    r = await pide(c, { type: 'c_home_store', item: 'Veldspar', cantidad: 10 });
-    comprueba('guarda 10', r && r.ok && r.movido === 10 && r.almacen.Veldspar === 10 && r.cargoHold.Veldspar === 5, JSON.stringify(r && r.almacen));
-    r = await pide(c, { type: 'c_home_store', item: 'Scordite', cantidad: 1e9 });
-    comprueba('"todo" de Scordite', r && r.ok && r.movido === 4 && r.almacen.Scordite === 4 && r.cargoHold.Scordite === 0);
+    r = await pide(c, { type: 'c_home_store', item: 'Feldespato', cantidad: 10 });
+    comprueba('guarda 10', r && r.ok && r.movido === 10 && r.almacen.Feldespato === 10 && r.cargoHold.Feldespato === 5, JSON.stringify(r && r.almacen));
+    r = await pide(c, { type: 'c_home_store', item: 'Corindón', cantidad: 1e9 });
+    comprueba('"todo" de Corindón', r && r.ok && r.movido === 4 && r.almacen.Corindón === 4 && r.cargoHold.Corindón === 0);
     r = await pide(c, { type: 'c_home_store', item: 'Oro', cantidad: 1 });
     comprueba('un mineral inventado se rechaza', r && !r.ok && r.motivo === 'objeto_desconocido');
-    r = await pide(c, { type: 'c_home_take', item: 'Veldspar', cantidad: 4 });
-    comprueba('saca 4', r && r.ok && r.movido === 4 && r.almacen.Veldspar === 6 && r.cargoHold.Veldspar === 9);
+    r = await pide(c, { type: 'c_home_take', item: 'Feldespato', cantidad: 4 });
+    comprueba('saca 4', r && r.ok && r.movido === 4 && r.almacen.Feldespato === 6 && r.cargoHold.Feldespato === 9);
     comprueba('total conservado (19)', r && suma(r) === 19, String(r && suma(r)));
     const disco = lee('viviendas.json').casas[0].almacen;
-    comprueba('la casa lo tiene en disco', disco.Veldspar === 6 && disco.Scordite === 4, JSON.stringify(disco));
+    comprueba('la casa lo tiene en disco', disco.Feldespato === 6 && disco.Corindón === 4, JSON.stringify(disco));
     const ficha = lee('players.json').jugadores[token].cargoHold;
-    comprueba('y la ficha del piloto tambien', ficha.Veldspar === 9 && ficha.Scordite === 0, JSON.stringify(ficha));
+    comprueba('y la ficha del piloto tambien', ficha.Feldespato === 9 && ficha.Corindón === 0, JSON.stringify(ficha));
 
     console.log('--- Privacidad ---');
     ext = await conecta('Extrano', tokE);
@@ -115,7 +115,7 @@ const CASA = { id: 'casa_A', ownerName: 'Almacenista', systemId: M.INICIO, plane
     comprueba('un extrano ve la casa', !!casaVista);
     comprueba('pero no su almacen', casaVista && !('almacen' in casaVista));
     comprueba('ni ningun token', !ext.est.crudos.some((t) => t.includes(token)));
-    ext.ws.send(JSON.stringify({ type: 'c_home_take', item: 'Veldspar', cantidad: 6 })); await espera(300);
+    ext.ws.send(JSON.stringify({ type: 'c_home_take', item: 'Feldespato', cantidad: 6 })); await espera(300);
     const rx = ext.est.res[ext.est.res.length - 1];
     comprueba('y no puede sacar nada', rx && !rx.ok && (rx.motivo === 'no_es_tuya' || rx.motivo === 'no_tienes_casa'), rx && rx.motivo);
     ext.ws.close();
@@ -125,8 +125,8 @@ const CASA = { id: 'casa_A', ownerName: 'Almacenista', systemId: M.INICIO, plane
     arranca(); await listo(PUERTO);
     c = await conecta('Almacenista', token);
     const mia = c.est.casas.find((h) => h.id === 'casa_A');
-    comprueba('el almacen sigue ahi al reconectar', mia && mia.mio && mia.almacen && mia.almacen.Veldspar === 6 && mia.almacen.Scordite === 4, JSON.stringify(mia && mia.almacen));
-    comprueba('y la bodega tambien', c.est.yo && c.est.yo.cargoHold.Veldspar === 9, JSON.stringify(c.est.yo && c.est.yo.cargoHold));
+    comprueba('el almacen sigue ahi al reconectar', mia && mia.mio && mia.almacen && mia.almacen.Feldespato === 6 && mia.almacen.Corindón === 4, JSON.stringify(mia && mia.almacen));
+    comprueba('y la bodega tambien', c.est.yo && c.est.yo.cargoHold.Feldespato === 9, JSON.stringify(c.est.yo && c.est.yo.cargoHold));
     c.ws.close();
     await fin();
 })().catch(async (e) => { console.log('ERROR ' + e.message); fallos++; await fin(); });

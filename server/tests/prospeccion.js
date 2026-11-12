@@ -71,7 +71,7 @@ P.limpiaSondeos(ship, () => false);
 comprueba('las balizas de los agotados se quitan', Object.keys(ship.sondeos).length === 0);
 
 console.log('--- Descarga en la bodega');
-const nave = { cargoHold: { Veldspar: 0 }, cargoCapacity: 500, speederCarga: { Scordite: 25, Veldspar: 10 } };
+const nave = { cargoHold: { Feldespato: 0 }, cargoCapacity: 500, speederCarga: { Corindón: 25, Feldespato: 10 } };
 const d = P.descarga(nave);
 const metido = Object.values(d.movido).reduce((s, n) => s + n, 0);
 comprueba('mete lo que cabe (25 m3 por unidad: 20)', metido === 20, JSON.stringify(d));

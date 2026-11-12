@@ -62,7 +62,7 @@ const r = Eventos.valida({
     planetaId: MUNDO.PRINCIPAL.id,
     ciudadId: 'banco_sin_ciudad',
     ciudadNombre: 'Ciudad del banco',
-    recurso: 'Pyroxeres',
+    recurso: 'Piroxeno',
     // Lejos (unos 6 km) de la patrulla de seguridad del sistema de inicio,
     // que esta junto a la llegada y le dispararia a cualquier pirata: aqui se
     // prueba que NO se dan entre ellas. Al piloto se le pone a 400 m (dentro

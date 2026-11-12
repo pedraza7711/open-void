@@ -24,7 +24,7 @@ function arranca(salida) { return spawn(process.execPath, [path.join(RAIZ, 'serv
     s.kill(); await espera(800);
     // Un poco de mineral en la bodega para probar el almacen.
     const pj = JSON.parse(fs.readFileSync(path.join(DATOS, 'players.json'), 'utf8'));
-    pj.jugadores[token].cargoHold = { Veldspar: 12, Scordite: 5, 'Agua Pesada': 0, Pyroxeres: 0 };
+    pj.jugadores[token].cargoHold = { Feldespato: 12, Corindón: 5, 'Agua Pesada': 0, Piroxeno: 0 };
     pj.jugadores[token].credits = 2000;   // para probar la tienda de decoracion
     fs.writeFileSync(path.join(DATOS, 'players.json'), JSON.stringify(pj));
     fs.writeFileSync(path.join(DATOS, 'viviendas.json'), JSON.stringify({ version: 1, casas: [{

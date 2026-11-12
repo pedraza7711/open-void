@@ -101,14 +101,14 @@ func _ejecuta() -> void:
 	nm.emit_signal("comercio", {"type": "s_trade", "id": "T1", "estado": "abierto", "version": 1, "otro": "Kira",
 		"yo": {"oferta": vacia, "listo": false, "confirma": false}, "el": {"oferta": vacia, "listo": false, "confirma": false}})
 	nm.emit_signal("comercio", {"type": "s_trade_cartera", "creditos": 7400, "capacidad": 500,
-		"objetos": [{"id": "botiquin", "n": 3, "nombre": "Botiquín"}], "mineral": {"Veldspar": 12},
+		"objetos": [{"id": "botiquin", "n": 3, "nombre": "Botiquín"}], "mineral": {"Feldespato": 12},
 		"cajas": [{"id": "C101", "nombre": "Componentes industriales", "categoria": "normal", "talla": "M", "kg": 124, "estado": 100}]})
 	await _frames(2)
 	comprueba("se abre la ventana del intercambio", inter.abierto and inter._ventana.visible)
 	comprueba("con el nombre del otro", inter._titulo.text.contains("KIRA"), inter._titulo.text)
 	var tengo: String = _textos(inter._col_tengo)
 	comprueba("lo que tienes: créditos, objetos, mineral y cajas", tengo.contains("7.400 cr") and tengo.contains("3× Botiquín")
-		and tengo.contains("12 u de Veldspar") and tengo.contains("Componentes industriales"), tengo)
+		and tengo.contains("12 u de Feldespato") and tengo.contains("Componentes industriales"), tengo)
 	comprueba("el tope de créditos es lo que tienes", inter._creditos.max_value == 7400.0)
 	# Poner un botiquin y la caja (sin servidor, la oferta local cambia).
 	inter._pon_objeto("botiquin", 1)
@@ -117,8 +117,8 @@ func _ejecuta() -> void:
 	# El servidor confirma la mesa con las dos ofertas.
 	var mia := {"creditos": 0, "objetos": [{"id": "botiquin", "n": 1, "nombre": "Botiquín"}], "mineral": {},
 		"cajas": [{"id": "C101", "nombre": "Componentes industriales", "categoria": "normal", "talla": "M", "kg": 124, "estado": 100}]}
-	var suya := {"creditos": 2500, "objetos": [], "mineral": {"Scordite": 5},
-		"cajas": [{"id": "C202", "nombre": "Veldspar refinado", "categoria": "mineral", "talla": "M", "kg": 96, "estado": 88, "unidades": 5}]}
+	var suya := {"creditos": 2500, "objetos": [], "mineral": {"Corindón": 5},
+		"cajas": [{"id": "C202", "nombre": "Feldespato refinado", "categoria": "mineral", "talla": "M", "kg": 96, "estado": 88, "unidades": 5}]}
 	nm.emit_signal("comercio", {"type": "s_trade", "id": "T1", "estado": "abierto", "version": 2, "otro": "Kira",
 		"yo": {"oferta": mia, "listo": false, "confirma": false}, "el": {"oferta": suya, "listo": true, "confirma": false}})
 	await _frames(2)
@@ -128,8 +128,8 @@ func _ejecuta() -> void:
 	comprueba("tu oferta con el botiquín y la caja, y para quitarlos", mesa.contains("1× Botiquín") and mesa.contains("[C101]")
 		and mesa.contains("Quitar"), mesa)
 	var el: String = _textos(inter._col_el)
-	comprueba("la suya: créditos, mineral y la caja con su detalle", el.contains("2.500 cr") and el.contains("5 u de Scordite")
-		and el.contains("Veldspar refinado") and el.contains("96 kg") and el.contains("88 %") and el.contains("5 u"), el)
+	comprueba("la suya: créditos, mineral y la caja con su detalle", el.contains("2.500 cr") and el.contains("5 u de Corindón")
+		and el.contains("Feldespato refinado") and el.contains("96 kg") and el.contains("88 %") and el.contains("5 u"), el)
 	comprueba("se ve que el otro está listo", _textos(inter._col_el.get_parent().get_parent()).contains("✔ LISTO"))
 	comprueba("sin los dos listos no se confirma", inter._btn_confirma.disabled)
 	comprueba("y te lo dice", inter._estado.text.contains("Kira está listo"), inter._estado.text)

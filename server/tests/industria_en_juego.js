@@ -88,9 +88,9 @@ const sobreCiudad = (alto) => {
     const r = ciudad.deckRadius + alto;
     return { x: C[0] + ciudad.nx * r, y: C[1] + ciudad.ny * r, z: C[2] + ciudad.nz * r };
 };
-// Un asteroide de Veldspar del sistema mas cercano que lo tenga (el de inicio
+// Un asteroide de Feldespato del sistema mas cercano que lo tenga (el de inicio
 // no tiene cinturon); Minera empieza alli y el sistema se apunta como visitado.
-const MINA = MUNDO.buscaSistema((e) => e.type === 'asteroid' && e.oreType === 'Veldspar');
+const MINA = MUNDO.buscaSistema((e) => e.type === 'asteroid' && e.oreType === 'Feldespato');
 const ROCA = MINA.entidad;
 
 const ATTR = { pur: 900, dur: 900, con: 900, ene: 900, est: 900 };

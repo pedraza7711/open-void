@@ -96,20 +96,20 @@ async function foto(cdp, nombre, ancho, movil) {
 const MONTA = `(async () => {
   const cat = estado.catalogo;
   const astillero = ciudades().find((c) => c.rol === 'astillero') || ciudades()[0];
-  document.querySelector('#idea').value = 'Una banda pirata ataca el ' + astillero.nombre + ' y, mientras dura el combate, no llega Pyroxeres. Después queda chatarra flotando.';
+  document.querySelector('#idea').value = 'Una banda pirata ataca el ' + astillero.nombre + ' y, mientras dura el combate, no llega Piroxeno. Después queda chatarra flotando.';
   document.querySelector('#inicio').value = aLocal(Date.now() + 60 * 60000);
   estado.plan = {
     titulo: 'Asalto al ' + astillero.nombre,
-    resumen: 'Una banda pirata ataca el astillero; la Guardia responde. Mientras dura el combate los cargueros no llegan y el Pyroxeres escasea.',
+    resumen: 'Una banda pirata ataca el astillero; la Guardia responde. Mientras dura el combate los cargueros no llegan y el Piroxeno escasea.',
     limitaciones: ['El juego no puede dañar el astillero: el ataque se representa con la batalla y su escasez.'],
     eventos: [
-      { clave: 'ataque', tipo: 'batalla', ciudadId: astillero.id, recurso: 'Pyroxeres', minutosDesdeInicio: 0, duracionMin: 0, recuperacionMin: 0,
+      { clave: 'ataque', tipo: 'batalla', ciudadId: astillero.id, recurso: 'Piroxeno', minutosDesdeInicio: 0, duracionMin: 0, recuperacionMin: 0,
         cuantos: 8, mena: 0, volumen: 0, impacto: 0, faccionA: 'guardia', faccionB: 'pirata', bandoA: 4,
         titulo: 'Piratas sobre el astillero', texto: 'Una banda pirata abre fuego sobre el ' + astillero.nombre + '. La Guardia de Jita sale a su encuentro y los cargueros dan media vuelta.',
         porque: 'Es el suceso de la idea. Sobre la ciudad, para que corte la ruta de los cargueros.' },
-      { clave: 'escasez_pyro', tipo: 'escasez', ciudadId: astillero.id, recurso: 'Pyroxeres', minutosDesdeInicio: 15, duracionMin: 90, recuperacionMin: 0,
+      { clave: 'escasez_pyro', tipo: 'escasez', ciudadId: astillero.id, recurso: 'Piroxeno', minutosDesdeInicio: 15, duracionMin: 90, recuperacionMin: 0,
         cuantos: 0, mena: 0, volumen: 650, impacto: 0.9, faccionA: '', faccionB: '', bandoA: 0,
-        titulo: 'Falta Pyroxeres en el astillero', texto: 'Con el combate encima de la plataforma, los cargueros no llegan: el ' + astillero.nombre + ' paga el Pyroxeres muy por encima de lo normal.',
+        titulo: 'Falta Piroxeno en el astillero', texto: 'Con el combate encima de la plataforma, los cargueros no llegan: el ' + astillero.nombre + ' paga el Piroxeno muy por encima de lo normal.',
         porque: 'Consecuencia de la batalla: con la ruta cortada, la escasez no la cubre nadie hasta que acabe el combate.' },
     ],
   };

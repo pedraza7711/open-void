@@ -57,7 +57,7 @@ function nuevaBatalla(campos) {
     const r = Eventos.valida(Object.assign({
         tipo: 'batalla', sistema: 'Jita', planetaId: 'planet_jita_1',
         ciudadId: 'ciudad_banco', ciudadNombre: 'Ciudad del banco',
-        recurso: 'Pyroxeres',
+        recurso: 'Piroxeno',
         x: 0, y: 0, z: 0,
         cuantos: 6, bandoA: 3, mena: Batalla.INTEGRIDAD,
         faccionA: 'guardia', faccionB: 'pirata',
@@ -315,7 +315,7 @@ let vueltasSolas = 0;
     comprueba('con carga que se puede rascar',
         m.restos.length > 0
         && m.restos.every(function (r) { return r.oreAmount > 0; })
-        && m.restos[0].oreType === 'Pyroxeres',
+        && m.restos[0].oreType === 'Piroxeno',
         m.restos.length ? (m.restos[0].oreAmount + 'u de ' + m.restos[0].oreType)
             : 'no cayo nadie');
     comprueba('y con fecha de caducidad: la chatarra se dispersa',
@@ -438,7 +438,7 @@ console.log('--- La flota civil no cruza un tiroteo ---');
     const escasez = Eventos.valida({
         tipo: 'escasez', sistema: 'Jita', planetaId: 'planet_jita_1',
         ciudadId: 'ciudad_banco', ciudadNombre: 'Ciudad del banco',
-        recurso: 'Pyroxeres', x: ciudad.x, y: ciudad.y, z: ciudad.z,
+        recurso: 'Piroxeno', x: ciudad.x, y: ciudad.y, z: ciudad.z,
         impacto: 0.5, volumen: 100, semilla: 7,
         inicio: ahora, duracionEfectoMs: 3 * 60 * 60 * 1000,
         duracionRecuperacionMs: 60 * 60 * 1000, texto: 'Escasez del banco.',

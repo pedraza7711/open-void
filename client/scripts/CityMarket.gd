@@ -22,7 +22,7 @@ const ANCHO := 430.0
 
 # Orden de presentacion. Fijo, para que la lista no baile entre visitas.
 # Los tres ultimos solo salen de yacimientos submarinos (server/yacimientos.js).
-const MINERALES := ["Veldspar", "Scordite", "Agua Pesada", "Pyroxeres",
+const MINERALES := ["Feldespato", "Corindón", "Agua Pesada", "Piroxeno",
 	"Salmuera", "Cristal Abisal", "Clatrato de Gas"]
 # La pesca (server/cardumenes.js): sale en la tabla solo si se lleva.
 const PESCADO := ["Sardina Estelar", "Atún de Plata", "Bacalao Polar", "Calamar Abisal"]

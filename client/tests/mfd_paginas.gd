@@ -33,7 +33,7 @@ func _datos() -> Dictionary:
 	return {
 		"velocidad": 84.0, "altura": 312.0, "cabeceo": 6.0, "alabeo": -12.0, "rumbo": 47.0,
 		"casco": 92.0, "escudo": 64.0, "blindaje": 100.0, "capacitor": 18.0,
-		"bodega": {"Veldspar": 120, "Scordite": 40}, "usado": 310.0, "capacidad": 500.0, "creditos": 1254300,
+		"bodega": {"Feldespato": 120, "Corindón": 40}, "usado": 310.0, "capacidad": 500.0, "creditos": 1254300,
 		"sitio": "Desértico (Mesetas)", "objetivo": "Mercante Kaan", "objetivo_id": "n1", "objetivo_tipo": "ship",
 		"distancia": 1840.0, "posada": false, "subiendo": false, "posando": false, "puede_posar": true,
 		"en_atmosfera": true, "perdida": false, "motores": true, "g": 1.4,
@@ -49,7 +49,7 @@ func _datos() -> Dictionary:
 		"lista_contactos": [
 			{"id": "n1", "nombre": "Mercante Kaan", "dist": 1840.0, "tipo": "ship", "color": Color(0.65, 0.65, 0.65)},
 			{"id": "n2", "nombre": "Pirata Voss", "dist": 2300.0, "tipo": "ship", "color": Color(1, 0.4, 0.35)},
-			{"id": "a1", "nombre": "Asteroide Veldspar", "dist": 4100.0, "tipo": "asteroid", "color": Color.WHITE}],
+			{"id": "a1", "nombre": "Asteroide Feldespato", "dist": 4100.0, "tipo": "asteroid", "color": Color.WHITE}],
 		"destinos": [
 			{"id": "p:1", "nombre": "Puerto Industrial 01", "tipo": "puesto", "dist": 3200.0, "rumbo_rel": 30.0},
 			{"id": "c:1", "nombre": "Colonia Vega", "tipo": "ciudad", "dist": 18500.0, "rumbo_rel": -110.0},
@@ -62,11 +62,11 @@ func _datos() -> Dictionary:
 		"eventos": [
 			{"id": "e:ev1", "nombre": "Estación abandonada N2", "dist": 4200.0, "rumbo_rel": 35.0,
 				"evento": {"tipo": "derelicto", "ciudad": "Refinería Gamma", "planeta": "Kelrium IV", "nivel": 2}},
-			{"id": "e:ev2", "nombre": "Escasez de Veldspar", "dist": 820.0, "rumbo_rel": -3.0,
+			{"id": "e:ev2", "nombre": "Escasez de Feldespato", "dist": 820.0, "rumbo_rel": -3.0,
 				"evento": {"tipo": "escasez", "ciudad": "Refinería Gamma", "planeta": "Toroslu VI", "resto": 0.6}},
 			{"id": "e:ev3", "nombre": "Combate", "dist": 15300.0, "rumbo_rel": -120.0,
 				"evento": {"tipo": "batalla", "ciudad": "Puerto Alfa", "planeta": "Toroslu VI", "fuerzaA": 3, "fuerzaB": 4}},
-			{"id": "e:ev4", "nombre": "Convoy de Pyroxeres", "otro_sistema": "Kapra Mayor",
+			{"id": "e:ev4", "nombre": "Convoy de Piroxeno", "otro_sistema": "Kapra Mayor",
 				"evento": {"tipo": "convoy", "ciudad": "Astillero Alfa", "planeta": "Rosros VII"}}],
 		"cajas": [{"producto": "componentes", "talla": "L", "kg": 420, "contratoId": "C-12", "amarrada": true},
 			{"producto": "alimentos", "talla": "M", "kg": 180, "contratoId": "C-12"}],
